@@ -23,7 +23,13 @@ for(const [pose,rec] of Object.entries(authority.poses)){
   requireRegistryRecord(pose,rec.drive_file_id,rec.sha256);
 }
 
+const expressions=authority.expression_overlays;
+assert(expressions.version==="1.0" && expressions.asset_id==="SDOH-OBJ-000014", "Expression version drift");
+requireRegistryRecord("Expression source",expressions.drive_file_id,expressions.sha256);
+assert(Object.keys(expressions.expressions).sort().join(",")==="E01,E02,E03,E04,E05,E06,E07,E08", "Expression IDs drift");
+assert(Object.values(expressions.expressions).every(hash=>/^[a-f0-9]{64}$/.test(hash)), "Expression hash invalid");
 const p=authority.sage_default_visual_plan;
+assert(p.expression_route===undefined,"Default expression route forbidden");
 assert(
   JSON.stringify(p.pose_route)===JSON.stringify(["P02","P03","P05","P06","P07"]),
   "Sage default pose route drift"
@@ -53,6 +59,9 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
   assert(Array.isArray(plan.pose_route) && plan.pose_route.length === 5, `${contentId} pose route invalid`);
   for (const pose of plan.pose_route) {
     assert(authority.poses[pose], `${contentId} references unknown pose ${pose}`);
+  }
+  if (plan.expression_route !== undefined) {
+    assert(Array.isArray(plan.expression_route) && plan.expression_route.length === 5 && plan.expression_route.some(id=>id!==null) && plan.expression_route.every(id=>id===null || (typeof id==="string" && Object.hasOwn(expressions.expressions,id))), contentId+" invalid expression route");
   }
   if (plan.wrap_mode !== undefined) {
     assert(plan.wrap_mode === "balanced_3", `${contentId} wrap mode invalid`);
