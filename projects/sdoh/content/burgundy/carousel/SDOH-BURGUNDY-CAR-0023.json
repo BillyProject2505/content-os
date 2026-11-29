@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0023",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "setelah mengetahui status HIV, mungkin ada perasaan yang sulit dinamai"
+    },
+    {
+      "slide": 2,
+      "copy": "mungkin kamu takut pada hal yang belum kamu ketahui"
+    },
+    {
+      "slide": 3,
+      "copy": "mungkin kamu marah atau merasa kehilangan rasa aman"
+    },
+    {
+      "slide": 4,
+      "copy": "mungkin kamu lega akhirnya memiliki jawaban, atau justru merasa kosong"
+    },
+    {
+      "slide": 5,
+      "copy": "apa pun yang muncul, kamu boleh memahaminya tanpa menghakimi diri"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Mengetahui status HIV dapat menghadirkan berbagai perasaan. Ada yang takut, marah, lega, bingung, atau tidak merasakan banyak hal. Tidak ada urutan emosi yang wajib kamu lalui.",
+    "Coba tanyakan pada dirimu apa yang sedang kurasakan dan dukungan apa yang kubutuhkan hari ini. Bila perasaan itu mengganggu keseharian, pertimbangkan berbicara dengan konselor atau tenaga kesehatan.",
+    "Simpan ketika kamu membutuhkan kata-kata untuk memahami perasaanmu.",
+    "World AIDS Day 2026"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "perasaan yang sulit dinamai"
+        ],
+        [
+          "takut"
+        ],
+        [
+          "marah"
+        ],
+        [
+          "lega"
+        ],
+        [
+          "tanpa menghakimi diri"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "HIV pasti sembuh",
+        "hentikan obat HIV",
+        "HIV adalah hukuman",
+        "wajib membuka status HIV kepada semua orang",
+        "ODHIV tidak berharga"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "perasaan yang sulit dinamai"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "takut"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "marah"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "lega"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "tanpa menghakimi diri"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "67ef1a130594ed35851f23b7297daf993ff1bf16f68ec2bf0d4a9d3b6890140a"
+}
