@@ -584,6 +584,20 @@
       "seasonal": {
         "campaign": "WAD2026",
         "publication_date": "2026-12-04"
+      },
+      "wad_line_wrap_overrides": {
+        "3": [
+          "kerahasiaan: informasi",
+          "pribadimu harus dijaga",
+          "sesuai ketentuan",
+          "yang berlaku"
+        ],
+        "4": [
+          "konseling: dapatkan",
+          "penjelasan; hasil",
+          "pemeriksaan harus",
+          "akurat dan terverifikasi"
+        ]
       }
     },
     "SDOH-BURGUNDY-CAR-0024": {
@@ -609,6 +623,14 @@
       "seasonal": {
         "campaign": "WAD2026",
         "publication_date": "2026-12-06"
+      },
+      "wad_line_wrap_overrides": {
+        "4": [
+          "kamu tidak perlu",
+          "mengetahui seluruh",
+          "jawaban untuk mengambil",
+          "langkah berikutnya"
+        ]
       }
     },
     "SDOH-SAGE-CAR-0024": {
@@ -634,6 +656,14 @@
       "seasonal": {
         "campaign": "WAD2026",
         "publication_date": "2026-12-08"
+      },
+      "wad_line_wrap_overrides": {
+        "5": [
+          "jika sulit menghubungi",
+          "layanan, mintalah",
+          "bantuan pendamping",
+          "yang kamu percaya"
+        ]
       }
     },
     "SDOH-BURGUNDY-CAR-0025": {
@@ -659,6 +689,13 @@
       "seasonal": {
         "campaign": "WAD2026",
         "publication_date": "2026-12-10"
+      },
+      "wad_line_wrap_overrides": {
+        "5": [
+          "menjaga privasi tidak berarti",
+          "kamu harus menghadapi",
+          "semuanya sendirian"
+        ]
       }
     },
     "SDOH-SAGE-CAR-0025": {
@@ -709,6 +746,14 @@
       "seasonal": {
         "campaign": "WAD2026",
         "publication_date": "2026-12-13"
+      },
+      "wad_line_wrap_overrides": {
+        "1": [
+          "ketika seseorang",
+          "menceritakan status",
+          "HIV, cobalah hadir",
+          "dengan cara ini"
+        ]
       }
     }
   },
