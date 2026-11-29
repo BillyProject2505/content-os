@@ -87,8 +87,15 @@ runs:
           download_drive "$file_id" "$char_dir/$filename" "$expected_sha" "$pose"
         done
 
-        if jq -e 'any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
+        if jq -e '(.seasonal != null) or any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
           download_drive "$(jq -r '.expression_overlays.drive_file_id' "$cfg")" "$root/expressions.zip" "$(jq -r '.expression_overlays.sha256' "$cfg")" "Expression overlays v1.0"
+        fi
+
+        if jq -e '.seasonal != null' "$MANIFEST" >/dev/null; then
+          wad="projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json"
+          theme="$(jq -er '.theme | select(. == "SAGE" or . == "BURGUNDY")' "$MANIFEST")"
+          jq -e '.seasonal.campaign == "WAD2026"' "$MANIFEST" >/dev/null
+          download_drive "$(jq -er --arg t "$theme" '.themes[$t].drive_file_id' "$wad")" "$root/wad-background.png" "$(jq -er --arg t "$theme" '.themes[$t].sha256' "$wad")" "WAD2026 background"
         fi
 
         mkdir -p "$root/renderer"
@@ -119,6 +126,10 @@ runs:
         GOOGLE_ACCESS_TOKEN: ${{ inputs.google_access_token }}
       run: |
         set -euo pipefail
+        jq -e '.seasonal == null' "${{ inputs.manifest }}" >/dev/null || {
+          echo "::error::November and December seasonal modes cannot be combined"
+          exit 1
+        }
         if [ "$SEASONAL_CONFIG" != "projects/sdoh/runtime/seasonal-color/2026-11-trans-awareness.json" ] ||
            [ "$SEASONAL_QA_ACK" != "QA_ONLY_NO_PUBLICATION" ]; then
           echo "::error::Seasonal override requires fixed config and QA_ONLY_NO_PUBLICATION acknowledgement"
@@ -163,12 +174,16 @@ runs:
         set -euo pipefail
         root="$RUNNER_TEMP/render-input"
         mkdir -p "$OUT_DIR"
-        if jq -e 'any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
+        seasonal_args=()
+        if jq -e '.seasonal != null' "$MANIFEST" >/dev/null; then
+          seasonal_args=(--seasonal-config projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json --seasonal-background "$root/wad-background.png")
+        fi
+        if jq -e '(.seasonal != null) or any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
           python projects/sdoh/runtime/automated-content-production/scripts/render-with-expressions.py \
             --renderer "$root/renderer/bus49_v060canonical/renderer.py" \
             --authority projects/sdoh/runtime/automated-content-production/render-runtime/carousel-v060-authority.json \
             --bundle "$root/expressions.zip" --content "$MANIFEST" \
-            --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR"
+            --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR" "${seasonal_args[@]}"
         else
           python "$root/renderer/bus49_v060canonical/renderer.py" --content "$MANIFEST" --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR"
         fi
