@@ -1,6 +1,6 @@
 {
   "schema": "sdoh-wad2026-editorial-plan-v1",
-  "status": "STRATEGY_OWNER_APPROVED_COPY_DRAFT",
+  "status": "OWNER_COPY_APPROVED_PENDING_VISUAL_REVIEW",
   "campaign": "WAD2026",
   "official_theme": "Ending AIDS starts with access",
   "period": {
@@ -9,7 +9,7 @@
     "timezone": "Asia/Makassar"
   },
   "format": "CAROUSEL_5_SLIDES",
-  "content_ids_allocated": false,
+  "content_ids_allocated": true,
   "publication_authorized": false,
   "sources": {
     "WAD_WHO": "https://www.who.int/campaigns/world-aids-day/2026",
@@ -43,7 +43,7 @@
         "E06",
         "E08"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-01",
       "save_trigger": "EMOTIONAL_REASSURANCE",
       "reuse_context": "Saat mulai meragukan harga diri setelah diagnosis.",
@@ -77,11 +77,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan untuk hari ketika kamu mulai meragukan nilai dirimu.",
-      "content_id": null,
+      "content_id": "SDOH-SAGE-CAR-0022",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "ff9ea20b36425999f9003a105cfb014ddb0fb94198017828ac0505b5506ebf6d",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -103,7 +111,7 @@
         "E01",
         "E06"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-02",
       "save_trigger": "SELF_RECOGNITION",
       "reuse_context": "Ketika emosi setelah diagnosis sulit diberi nama.",
@@ -137,11 +145,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan ketika kamu membutuhkan kata-kata untuk memahami perasaanmu.",
-      "content_id": null,
+      "content_id": "SDOH-BURGUNDY-CAR-0023",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "67ef1a130594ed35851f23b7297daf993ff1bf16f68ec2bf0d4a9d3b6890140a",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -162,7 +178,7 @@
         "E07",
         "E06"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-03",
       "save_trigger": "PRACTICAL_UTILITY",
       "reuse_context": "Sebelum atau ketika menjalani tes HIV.",
@@ -196,11 +212,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan sebagai pengingat sebelum menjalani tes HIV.",
-      "content_id": null,
+      "content_id": "SDOH-SAGE-CAR-0023",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "136105cc6852153fcd051659d84fef787b3ffada7569a65327acc53d410a3b31",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -222,7 +246,7 @@
         "E06",
         "E07"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-04",
       "save_trigger": "COGNITIVE_REFRAMING",
       "reuse_context": "Ketika masa depan terasa menakutkan setelah diagnosis.",
@@ -256,11 +280,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan untuk hari ketika masa depan terasa menakutkan.",
-      "content_id": null,
+      "content_id": "SDOH-BURGUNDY-CAR-0024",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "8fa6a7fd10be9c73697bac9c4c5a9e9c56424fd60566b11d1654a359f45f9ded",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -282,7 +314,7 @@
         "E06",
         "E07"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-05",
       "save_trigger": "ACTION_PLANNING",
       "reuse_context": "Jika terapi ARV terputus atau sulit diakses.",
@@ -316,11 +348,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan jika suatu hari kamu membutuhkan panduan untuk kembali.",
-      "content_id": null,
+      "content_id": "SDOH-SAGE-CAR-0024",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "d5cafd7950138ca5dc95ed783755267edb992f42084ae77db9920819a2f9a978",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -342,7 +382,7 @@
         "E07",
         "E01"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-06",
       "save_trigger": "COMMUNICATION_AID",
       "reuse_context": "Saat seseorang meminta informasi status HIV dan audiens belum siap.",
@@ -376,11 +416,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan. Kamu boleh menggunakan kalimat ini ketika diperlukan.",
-      "content_id": null,
+      "content_id": "SDOH-BURGUNDY-CAR-0025",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "3170fe4126ceb1509cbf0815056288a45d335e573dd8ef3726b5e5461d4d21c4",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -401,7 +449,7 @@
         "E06",
         "E07"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-07",
       "save_trigger": "EMOTIONAL_REGULATION",
       "reuse_context": "Ketika merasa kewalahan dan membutuhkan orientasi kembali ke saat ini.",
@@ -435,11 +483,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan untuk hari-hari yang terasa berat.",
-      "content_id": null,
+      "content_id": "SDOH-SAGE-CAR-0025",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "97bf7a9cc80d89d8dd4c8041d0de5ca89b9585ea7c787041e43dc103c7ed8396",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     },
@@ -461,7 +517,7 @@
         "E07",
         "E08"
       ],
-      "status": "COPY_DRAFT",
+      "status": "COPY_APPROVED",
       "slot_id": "WAD2026-08",
       "save_trigger": "SOCIAL_SUPPORT",
       "reuse_context": "Ketika seseorang mempercayakan informasi status HIV kepada audiens.",
@@ -495,11 +551,19 @@
         "World AIDS Day 2026"
       ],
       "save_cta": "Simpan agar kamu tahu bagaimana hadir untuk seseorang.",
-      "content_id": null,
+      "content_id": "SDOH-BURGUNDY-CAR-0026",
       "quality_review": {
-        "status": "PENDING_OWNER_COPY_APPROVAL",
-        "criteria": null,
-        "copy_fingerprint": null
+        "status": "OWNER_APPROVED",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        },
+        "copy_fingerprint": "0a7734f305a8fb78d650b6c6aead195dc1860bdf43ad8b8a6d0bb008fd463070",
+        "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review."
       },
       "publication_authorized": false
     }
@@ -553,5 +617,13 @@
     ],
     "campaign_line": "World AIDS Day 2026",
     "campaign_line_placement": "last caption body paragraph before project signature"
+  },
+  "approval": {
+    "source_commit": "d2ec9fa7ae0a4d2f2d90fcd23aa081c929403e60",
+    "source_blob": "68e7d49b53daf2378350e7aa29e9ffd42226eda3",
+    "owner_approval_date": "2026-11-29",
+    "approval_ref": "Owner conversation 2026-11-29: Saya approve seluruh copy dan caption World AIDS Day 2026 Save-First Pilot. Alokasikan Content ID, jalankan seluruh editorial gate, dan lanjutkan ke batch production untuk visual review.",
+    "scope": "exact 40 slides and eight caption bodies; no visual or publication approval",
+    "collision_check": "November schedule, GitHub copy paths + visual plans, Linear issues and Drive search; full legacy register bodies unavailable; no full duplication audit claim"
   }
 }

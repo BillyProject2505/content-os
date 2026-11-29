@@ -31,6 +31,7 @@ assert(Object.values(expressions.expressions).every(hash=>/^[a-f0-9]{64}$/.test(
 const p=authority.sage_default_visual_plan;
 assert(p.expression_route===undefined,"Default expression route forbidden");
 assert(p.seasonal===undefined,"Default seasonal route forbidden");
+assert(p.wad_line_wrap_overrides===undefined,"Default WAD wrap override forbidden");
 assert(
   JSON.stringify(p.pose_route)===JSON.stringify(["P02","P03","P05","P06","P07"]),
   "Sage default pose route drift"
@@ -66,6 +67,10 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
   }
   if(plan.seasonal !== undefined) {
     assert(plan.seasonal?.campaign==="WAD2026" && typeof plan.seasonal.publication_date==="string" && /^2026-12-(0[1-9]|1[0-4])$/.test(plan.seasonal.publication_date),contentId+" invalid WAD2026 binding");
+  }
+  if (plan.wad_line_wrap_overrides !== undefined) {
+    assert(plan.seasonal?.campaign==="WAD2026",contentId+" WAD override outside campaign");
+    assert(Object.entries(plan.wad_line_wrap_overrides).length>0 && Object.entries(plan.wad_line_wrap_overrides).every(([n,lines])=>/^[1-5]$/.test(n) && Array.isArray(lines) && lines.length>=3 && lines.length<=4 && lines.every(line=>typeof line==="string" && line.trim()===line && line.length>0 && !/[\r\n\t]/.test(line))),contentId+" invalid WAD line wrap override");
   }
   if (plan.wrap_mode !== undefined) {
     assert(plan.wrap_mode === "balanced_3", `${contentId} wrap mode invalid`);

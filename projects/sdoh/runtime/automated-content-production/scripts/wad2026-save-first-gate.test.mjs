@@ -1,17 +1,27 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import fs from "node:fs";
+import {validateApprovedCopy,runApprovedCopyGates,sealCopyFingerprint,assertManifestMatchesCopy} from "./approved-copy-contract.mjs";
+import {buildCarouselRenderManifest} from "./carousel-manifest.mjs";
 import {assertSaveFirstDraft,assertSaveFirstGate,CRITERIA} from "./wad2026-save-first-gate.mjs";
 const source=JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-world-aids-day-editorial-draft.json",import.meta.url)));
-test("all eight draft packages are complete, unique and not approved",()=>{
+test("all eight exact Owner-approved packages pass existing editorial and Save-First gates",()=>{
   assert.equal(source.strategy.name,"SAVE_FIRST");
   assert.equal(source.items.length,8);
   assert.equal(new Set(source.items.map(i=>i.save_trigger)).size,8);
   for(const item of source.items){
     assertSaveFirstDraft(item,source);
-    assert.equal(item.status,"COPY_DRAFT");
-    assert.equal(item.content_id,null);
-    assert.equal(item.quality_review.status,"PENDING_OWNER_COPY_APPROVAL");
+    assert.equal(item.status,"COPY_APPROVED");
+    const file=new URL("../../../content/"+item.theme.toLowerCase()+"/carousel/"+item.content_id+".json",import.meta.url);
+    // runtime/automated-content-production/scripts -> runtime -> sdoh content
+    const copy=validateApprovedCopy(JSON.parse(fs.readFileSync(file,"utf8")),{expectedContentId:item.content_id});
+    assert.equal(sealCopyFingerprint(copy),item.quality_review.copy_fingerprint);
+    runApprovedCopyGates(copy);
+    const authority=JSON.parse(fs.readFileSync(new URL("../render-runtime/carousel-v060-authority.json",import.meta.url),"utf8"));
+    const manifest=buildCarouselRenderManifest({contentId:copy.content_id,theme:copy.theme,slides:copy.slides,authority});
+    assertManifestMatchesCopy(manifest,copy);
+    assert.equal(assertSaveFirstGate({copy,manifest,plan:source}).version,"1.0");
+    assert.equal(item.quality_review.status,"OWNER_APPROVED");
     assert.equal(item.publication_authorized,false);
   }
 });

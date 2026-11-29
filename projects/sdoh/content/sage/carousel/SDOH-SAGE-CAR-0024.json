@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0024",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "jika pengobatan HIV sempat terhenti, masih ada jalan kembali"
+    },
+    {
+      "slide": 2,
+      "copy": "hubungi layanan HIV atau tenaga kesehatan secepat yang kamu bisa"
+    },
+    {
+      "slide": 3,
+      "copy": "ceritakan hambatanmu dan obat terakhir yang kamu gunakan"
+    },
+    {
+      "slide": 4,
+      "copy": "diskusikan cara melanjutkan pengobatan dengan aman bersama tenaga kesehatan"
+    },
+    {
+      "slide": 5,
+      "copy": "jika sulit menghubungi layanan, mintalah bantuan pendamping yang kamu percaya"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Pengobatan yang terhenti bisa berkaitan dengan banyak hambatan, termasuk akses obat, biaya perjalanan, rasa takut, atau keadaan hidup. Kamu tetap layak disambut tanpa penghakiman.",
+    "Hubungi layanan HIV sesegera mungkin. Sampaikan kapan pengobatan terhenti dan obat yang terakhir digunakan. Jangan mengganti regimen atau mengatur dosis sendiri; mintalah arahan tenaga kesehatan untuk melanjutkan perawatan dengan aman.",
+    "Simpan jika suatu hari kamu membutuhkan panduan untuk kembali.",
+    "World AIDS Day 2026"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "pengobatan HIV sempat terhenti"
+        ],
+        [
+          "hubungi layanan HIV"
+        ],
+        [
+          "obat terakhir"
+        ],
+        [
+          "dengan aman"
+        ],
+        [
+          "pendamping"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "HIV pasti sembuh",
+        "hentikan obat HIV",
+        "HIV adalah hukuman",
+        "wajib membuka status HIV kepada semua orang",
+        "ODHIV tidak berharga"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "pengobatan HIV sempat terhenti"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "hubungi layanan HIV"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "obat terakhir"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "dengan aman"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "pendamping"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "d5cafd7950138ca5dc95ed783755267edb992f42084ae77db9920819a2f9a978"
+}

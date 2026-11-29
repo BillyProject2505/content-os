@@ -96,7 +96,19 @@ function assertVisualPlan(plan, label) {
     if (plan.seasonal?.campaign !== "WAD2026" || typeof date !== "string" ||
         !/^2026-12-(0[1-9]|1[0-4])$/.test(date)) throw new Error(label + " invalid WAD2026 binding");
   }
+  if (plan.wad_line_wrap_overrides !== undefined) {
+    const entries=Object.entries(plan.wad_line_wrap_overrides ?? {});
+    if (plan.seasonal?.campaign !== "WAD2026" || !entries.length || !entries.every(([n,lines]) =>
+      /^[1-5]$/.test(n) && Array.isArray(lines) && lines.length>=3 && lines.length<=4 &&
+      lines.every(line=>typeof line==="string" && line.trim()===line && line.length>0 && !/[\r\n\t]/.test(line))))
+      throw new Error(label + " invalid WAD line wrap override");
+  }
   return plan;
+}
+
+function wadWrap(copy,lines) {
+  if (lines.join(" ") !== copy) throw new Error("WAD line wrap differs from approved copy");
+  return lines.join("\n");
 }
 
 function wrapBurgundyCopy(copy) {
@@ -172,7 +184,9 @@ export function buildCarouselRenderManifest({ contentId, theme, slides, authorit
     ...(plan.seasonal ? {seasonal: plan.seasonal} : {}),
     slides: slides.map((slide, index) => ({
       slide_number: slide.slide,
-      copy: theme === "BURGUNDY" &&
+      copy: plan.wad_line_wrap_overrides?.[slide.slide]
+        ? wadWrap(slide.copy,plan.wad_line_wrap_overrides[slide.slide])
+        : theme === "BURGUNDY" &&
         contentId === "SDOH-BURGUNDY-CAR-0018" &&
         slide.slide === 2
         ? wrapBurgundy0018Slide2(slide.copy)
