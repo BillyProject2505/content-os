@@ -86,6 +86,11 @@ function assertVisualPlan(plan, label) {
   ) {
     throw new Error(`${label} visual plan mismatch`);
   }
+  if (plan.expression_route !== undefined && (
+    !Array.isArray(plan.expression_route) || plan.expression_route.length !== 5 ||
+    !plan.expression_route.some(id => id !== null) ||
+    plan.expression_route.some(id => id !== null && (typeof id !== "string" || !/^E0[1-8]$/.test(id)))
+  )) throw new Error(label + " invalid expression route");
   return plan;
 }
 
@@ -177,6 +182,7 @@ export function buildCarouselRenderManifest({ contentId, theme, slides, authorit
         anchor: plan.anchor,
         scale: plan.scale,
         ground_mode: plan.ground_mode,
+        ...(plan.expression_route?.[index] ? {expression_id: plan.expression_route[index]} : {}),
       },
     })),
   };

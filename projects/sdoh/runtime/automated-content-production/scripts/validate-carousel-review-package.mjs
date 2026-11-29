@@ -74,6 +74,18 @@ for (const [index, output] of report.outputs.entries()) {
   assert(output.character?.scale === manifestSlide.character?.scale, `Scale mismatch S${slide}`);
   assert(output.character?.ground_mode === manifestSlide.character?.ground_mode, `Ground mode mismatch S${slide}`);
   assert(output.character?.sha256 === expectedPose.sha256, `Pose SHA mismatch S${slide}`);
+  const expressionId=manifestSlide.character?.expression_id ?? null;
+  const expectedExpression=authority.content_visual_plans?.[manifest.content_id]?.expression_route?.[index] ?? null;
+  assert(expressionId===expectedExpression, `Expression route mismatch S${slide}`);
+  if (expressionId===null) {
+    assert(output.character?.expression===undefined, `Unexpected expression S${slide}`);
+  } else {
+    const pin=authority.expression_overlays;
+    const rec=output.character?.expression;
+    assert(pin?.expressions?.[expressionId] && rec?.asset_id===pin.asset_id && rec?.version===pin.version &&
+      rec?.expression_id===expressionId && rec?.sha256===pin.expressions[expressionId] && rec?.bundle_sha256===pin.sha256,
+      `Expression evidence mismatch S${slide}`);
+  }
   const jpg=path.join(renderDir,output.filename);
   assert(fs.existsSync(jpg), `Rendered JPEG missing S${slide}`);
   assert(sha256File(jpg) === output.sha256, `Rendered JPEG SHA mismatch S${slide}`);
@@ -130,7 +142,8 @@ const review={
     pose_route:manifest.slides.map((slide)=>slide.character.pose_id),
     anchor:manifest.slides[0].character.anchor,
     scale:manifest.slides[0].character.scale,
-    ground_mode:manifest.slides[0].character.ground_mode
+    ground_mode:manifest.slides[0].character.ground_mode,
+    ...(manifest.slides.some(s=>s.character.expression_id) ? {expression_route:manifest.slides.map(s=>s.character.expression_id ?? null)} : {})
   },
   renderer:{
     version:authority.renderer.version,
@@ -150,7 +163,8 @@ const review={
     filename:o.filename,
     sha256:o.sha256,
     main_text_ink_width_px:o.main_text_ink_width_px,
-    pose_id:o.character.pose_id
+    pose_id:o.character.pose_id,
+    ...(o.character.expression ? {expression:o.character.expression} : {})
   }))
 };
 fs.writeFileSync(outPath,JSON.stringify(review,null,2)+"\n");
