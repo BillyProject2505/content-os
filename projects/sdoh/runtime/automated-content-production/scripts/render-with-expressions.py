@@ -142,6 +142,23 @@ def main():
         expected = expression_evidence(route[i]) if route[i] is not None else None
         require(output["character"].get("expression") == expected, "Expression evidence mismatch")
     if seasonal_evidence is not None:
+        # Conservative full-zone contrast: test every source-background pixel
+        # beneath main copy, character, and the approved campaign signature.
+        bg_image = background(1080,1350)
+        lut = [(v/255/12.92 if v/255<=0.04045 else ((v/255+0.055)/1.055)**2.4) for v in range(256)]
+        def lum(rgb):
+            return 0.2126*lut[rgb[0]]+0.7152*lut[rgb[1]]+0.0722*lut[rgb[2]]
+        fg_lum=lum(active_fg())
+        def contrast(rect):
+            area=bg_image.crop(tuple(round(v) for v in rect))
+            values=set(area.getdata())
+            require(bool(values), "Empty seasonal contrast zone")
+            return min((max(fg_lum,lum(p))+.05)/(min(fg_lum,lum(p))+.05) for p in values)
+        for output in report["outputs"]:
+            zones=[output["main_text_bounds_px"], output["character"]["bounds_px"], [320,330,760,380]]
+            ratio=min(contrast(rect) for rect in zones)
+            require(ratio>=4.5, "WAD seasonal contrast below 4.5:1")
+            output["seasonal_min_contrast"]=round(ratio,2)
         report["seasonal"] = seasonal_evidence
         (Path(a.out) / "render_report.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
     print("Expression/seasonal adapter render PASS; original renderer technical checks retained")
