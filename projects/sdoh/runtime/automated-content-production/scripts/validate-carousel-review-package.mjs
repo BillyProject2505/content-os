@@ -86,6 +86,7 @@ for (const [index, output] of report.outputs.entries()) {
   assert(output.character?.scale === manifestSlide.character?.scale, `Scale mismatch S${slide}`);
   assert(output.character?.ground_mode === manifestSlide.character?.ground_mode, `Ground mode mismatch S${slide}`);
   assert(output.character?.sha256 === expectedPose.sha256, `Pose SHA mismatch S${slide}`);
+  if (expectedSeasonal) assert(Number.isFinite(output.seasonal_min_contrast) && output.seasonal_min_contrast>=4.5, `Seasonal contrast QA failed S${slide}`);
   const expressionId=manifestSlide.character?.expression_id ?? null;
   const expectedExpression=authority.content_visual_plans?.[manifest.content_id]?.expression_route?.[index] ?? null;
   assert(expressionId===expectedExpression, `Expression route mismatch S${slide}`);
@@ -177,7 +178,8 @@ const review={
     sha256:o.sha256,
     main_text_ink_width_px:o.main_text_ink_width_px,
     pose_id:o.character.pose_id,
-    ...(o.character.expression ? {expression:o.character.expression} : {})
+    ...(o.character.expression ? {expression:o.character.expression} : {}),
+    ...(expectedSeasonal ? {seasonal_min_contrast:o.seasonal_min_contrast} : {})
   }))
 };
 fs.writeFileSync(outPath,JSON.stringify(review,null,2)+"\n");
