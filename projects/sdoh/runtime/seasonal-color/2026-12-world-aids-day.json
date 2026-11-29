@@ -56,5 +56,5 @@
     "theme emblem",
     "existing QA and publication gates"
   ],
-  "content_bindings": {}
+  "binding_authority": "carousel-v060-authority.json#content_visual_plans"
 }
