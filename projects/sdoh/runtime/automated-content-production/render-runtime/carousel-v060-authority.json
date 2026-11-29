@@ -511,5 +511,24 @@
       ],
       "wrap_mode": "balanced_3"
     }
+  },
+  "expression_overlays": {
+    "version": "1.0",
+    "asset_id": "SDOH-OBJ-000014",
+    "drive_file_id": "1Nmb6-_MtesWEMlxf_aUDvOc8H15XPo0E",
+    "sha256": "e550d3a5d8635f93bc892d4fb8ae9d579e4a9eea9ad5d3c30e5a4cf49c0ca38c",
+    "source_manifest_status": "REVIEW_ONLY_NOT_CANONICAL",
+    "owner_approval_date": "2026-11-29",
+    "renderer_source_sha256": "d319ef54201b951fbaac181e80a20cf4eae3e08b0dbfc304b425b9d1815ddd91",
+    "expressions": {
+      "E01": "1238a0f515a067f196f70db6e8c551972c33d98accf5180b3ad38f7df471dfb1",
+      "E02": "af20db905aedf51db59a0eff81273400bc9a59cadce4239d43620ca97c1d32e6",
+      "E03": "23b55a8e873eca6a98229ae2426ece4f3eb1b4a026410824fb4960cf52f7a969",
+      "E04": "efba00ed8e9a543155bec6ca247effe5240e5b8fa53b630d26916c5c08a2fb7f",
+      "E05": "4d4dc3c3a30c87517c5f7c55c6d48f2c0c02fada4d0aaaddb5ea8259497edea6",
+      "E06": "3a9c4dd7e7d5ac3fc0dbe96eb987c9324d820870954b4b5e4858d3c4b8bbfd30",
+      "E07": "3416dca02bd0306084eea3f82a2ac10ffd3742cf9e89d5d787ea5597098bc845",
+      "E08": "2299a26ecb95717c0a613a2023c90dedfc0e719e5ec878d67bf17cb75f4fef78"
+    }
   }
 }
