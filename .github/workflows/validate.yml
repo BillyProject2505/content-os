@@ -78,6 +78,8 @@ jobs:
         run: node projects/sdoh/runtime/automated-content-production/scripts/bus144-pilot-request-self-test.mjs
       - name: Self-test WAD2026 Save-First quality gate
         run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-save-first-gate.test.mjs
+      - name: Self-test WAD2026 final media archive
+        run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-final-media-archive.test.mjs
       - name: Self-test WAD2026 seasonal binding
         run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-seasonal-self-test.mjs
       - name: Compile SDOH expression and seasonal adapter
