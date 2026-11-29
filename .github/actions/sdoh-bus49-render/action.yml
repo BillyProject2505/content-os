@@ -87,6 +87,10 @@ runs:
           download_drive "$file_id" "$char_dir/$filename" "$expected_sha" "$pose"
         done
 
+        if jq -e 'any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
+          download_drive "$(jq -r '.expression_overlays.drive_file_id' "$cfg")" "$root/expressions.zip" "$(jq -r '.expression_overlays.sha256' "$cfg")" "Expression overlays v1.0"
+        fi
+
         mkdir -p "$root/renderer"
         unzip -q "$root/renderer.zip" -d "$root/renderer"
         test -f "$root/renderer/bus49_v060canonical/renderer.py"
@@ -159,7 +163,15 @@ runs:
         set -euo pipefail
         root="$RUNNER_TEMP/render-input"
         mkdir -p "$OUT_DIR"
-        python "$root/renderer/bus49_v060canonical/renderer.py" --content "$MANIFEST" --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR"
+        if jq -e 'any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
+          python projects/sdoh/runtime/automated-content-production/scripts/render-with-expressions.py \
+            --renderer "$root/renderer/bus49_v060canonical/renderer.py" \
+            --authority projects/sdoh/runtime/automated-content-production/render-runtime/carousel-v060-authority.json \
+            --bundle "$root/expressions.zip" --content "$MANIFEST" \
+            --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR"
+        else
+          python "$root/renderer/bus49_v060canonical/renderer.py" --content "$MANIFEST" --font "$root/Caveat-Medium.ttf" --character-dir "$root/characters" --out "$OUT_DIR"
+        fi
 
     - name: Build contact sheet
       shell: bash
