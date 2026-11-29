@@ -510,6 +510,206 @@
         "P01"
       ],
       "wrap_mode": "balanced_3"
+    },
+    "SDOH-SAGE-CAR-0022": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07"
+      ],
+      "expression_route": [
+        "E05",
+        "E02",
+        "E01",
+        "E06",
+        "E08"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-01"
+      }
+    },
+    "SDOH-BURGUNDY-CAR-0023": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P05",
+        "P02",
+        "P08",
+        "P06",
+        "P03"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E02",
+        "E01",
+        "E06"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-03"
+      }
+    },
+    "SDOH-SAGE-CAR-0023": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P02",
+        "P03",
+        "P01",
+        "P04",
+        "P07"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E01",
+        "E07",
+        "E06"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-04"
+      }
+    },
+    "SDOH-BURGUNDY-CAR-0024": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P06",
+        "P05",
+        "P03",
+        "P04",
+        "P07"
+      ],
+      "expression_route": [
+        "E02",
+        "E04",
+        "E01",
+        "E06",
+        "E07"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-06"
+      }
+    },
+    "SDOH-SAGE-CAR-0024": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P06",
+        "P02",
+        "P03",
+        "P04",
+        "P07"
+      ],
+      "expression_route": [
+        "E04",
+        "E05",
+        "E02",
+        "E06",
+        "E07"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-08"
+      }
+    },
+    "SDOH-BURGUNDY-CAR-0025": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P02",
+        "P03",
+        "P08",
+        "P04",
+        "P01"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E01",
+        "E07",
+        "E01"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-10"
+      }
+    },
+    "SDOH-SAGE-CAR-0025": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P05",
+        "P06",
+        "P03",
+        "P01",
+        "P07"
+      ],
+      "expression_route": [
+        "E04",
+        "E02",
+        "E01",
+        "E06",
+        "E07"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-11"
+      }
+    },
+    "SDOH-BURGUNDY-CAR-0026": {
+      "layout_mode": "illustrated_single_character",
+      "anchor": "lower_right",
+      "scale": "md",
+      "ground_mode": "embedded",
+      "pose_route": [
+        "P03",
+        "P01",
+        "P04",
+        "P07",
+        "P01"
+      ],
+      "expression_route": [
+        "E02",
+        "E01",
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "wrap_mode": "balanced_3",
+      "seasonal": {
+        "campaign": "WAD2026",
+        "publication_date": "2026-12-13"
+      }
     }
   },
   "expression_overlays": {
