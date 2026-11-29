@@ -55,6 +55,18 @@ assert(manifest.theme === "SAGE" || manifest.theme === "BURGUNDY", "Manifest the
 assert(report.theme === manifest.theme, "Theme mismatch");
 assert(report.layout_mode === "illustrated_single_character", "Layout mode mismatch");
 assert(report.outputs.length === 5, "Expected five render outputs");
+const expectedSeasonal=authority.content_visual_plans?.[manifest.content_id]?.seasonal ?? null;
+assert(JSON.stringify(manifest.seasonal ?? null)===JSON.stringify(expectedSeasonal),"Seasonal route mismatch");
+if (expectedSeasonal) {
+  const config=JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-world-aids-day.json",import.meta.url),"utf8"));
+  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && expectedSeasonal.campaign==="WAD2026" &&
+    /^2026-12-(0[1-9]|1[0-4])$/.test(expectedSeasonal.publication_date),"Invalid seasonal authority");
+  const bg=config.themes[manifest.theme];
+  const evidence=report.seasonal;
+  assert(evidence?.campaign===expectedSeasonal.campaign && evidence?.publication_date===expectedSeasonal.publication_date &&
+    evidence?.background_sha256===bg.sha256 && evidence?.background_drive_file_id===bg.drive_file_id &&
+    evidence?.foreground===bg.foreground && evidence?.signature===config.signature.text,"Seasonal provenance mismatch");
+} else assert(report.seasonal===undefined,"Unexpected WAD seasonal evidence");
 assert(report.asset_hashes.font === authority.font.sha256, "Font hash mismatch");
 
 for (const [index, output] of report.outputs.entries()) {
@@ -74,6 +86,7 @@ for (const [index, output] of report.outputs.entries()) {
   assert(output.character?.scale === manifestSlide.character?.scale, `Scale mismatch S${slide}`);
   assert(output.character?.ground_mode === manifestSlide.character?.ground_mode, `Ground mode mismatch S${slide}`);
   assert(output.character?.sha256 === expectedPose.sha256, `Pose SHA mismatch S${slide}`);
+  if (expectedSeasonal) assert(Number.isFinite(output.seasonal_min_contrast) && output.seasonal_min_contrast>=4.5, `Seasonal contrast QA failed S${slide}`);
   const expressionId=manifestSlide.character?.expression_id ?? null;
   const expectedExpression=authority.content_visual_plans?.[manifest.content_id]?.expression_route?.[index] ?? null;
   assert(expressionId===expectedExpression, `Expression route mismatch S${slide}`);
@@ -147,7 +160,8 @@ const review={
   },
   renderer:{
     version:authority.renderer.version,
-    source_snapshot_sha256:authority.renderer.sha256
+    source_snapshot_sha256:authority.renderer.sha256,
+    ...(expectedSeasonal ? {seasonal:report.seasonal} : {})
   },
   technical_qa:{
     result:"PASS",
@@ -164,7 +178,8 @@ const review={
     sha256:o.sha256,
     main_text_ink_width_px:o.main_text_ink_width_px,
     pose_id:o.character.pose_id,
-    ...(o.character.expression ? {expression:o.character.expression} : {})
+    ...(o.character.expression ? {expression:o.character.expression} : {}),
+    ...(expectedSeasonal ? {seasonal_min_contrast:o.seasonal_min_contrast} : {})
   }))
 };
 fs.writeFileSync(outPath,JSON.stringify(review,null,2)+"\n");

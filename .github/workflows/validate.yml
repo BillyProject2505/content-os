@@ -76,6 +76,10 @@ jobs:
         run: node projects/sdoh/runtime/automated-content-production/scripts/cloudflare-workers-ai-generation-adapter-self-test.mjs
       - name: Self-test BUS-144 automated-generation pilot request
         run: node projects/sdoh/runtime/automated-content-production/scripts/bus144-pilot-request-self-test.mjs
+      - name: Self-test WAD2026 seasonal binding
+        run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-seasonal-self-test.mjs
+      - name: Compile SDOH expression and seasonal adapter
+        run: python -m py_compile projects/sdoh/runtime/automated-content-production/scripts/render-with-expressions.py
       - name: Self-test SDOH carousel render authority
         run: node projects/sdoh/runtime/automated-content-production/scripts/verify-carousel-render-authority.mjs
       - name: Self-test BUS-49 Python 3.13.5 renderer runner compatibility

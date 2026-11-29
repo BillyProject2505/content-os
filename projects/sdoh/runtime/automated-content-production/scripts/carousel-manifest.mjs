@@ -91,6 +91,11 @@ function assertVisualPlan(plan, label) {
     !plan.expression_route.some(id => id !== null) ||
     plan.expression_route.some(id => id !== null && (typeof id !== "string" || !/^E0[1-8]$/.test(id)))
   )) throw new Error(label + " invalid expression route");
+  if (plan.seasonal !== undefined) {
+    const date=plan.seasonal?.publication_date;
+    if (plan.seasonal?.campaign !== "WAD2026" || typeof date !== "string" ||
+        !/^2026-12-(0[1-9]|1[0-4])$/.test(date)) throw new Error(label + " invalid WAD2026 binding");
+  }
   return plan;
 }
 
@@ -164,6 +169,7 @@ export function buildCarouselRenderManifest({ contentId, theme, slides, authorit
     content_id: contentId,
     theme,
     layout_mode: plan.layout_mode,
+    ...(plan.seasonal ? {seasonal: plan.seasonal} : {}),
     slides: slides.map((slide, index) => ({
       slide_number: slide.slide,
       copy: theme === "BURGUNDY" &&

@@ -30,6 +30,7 @@ assert(Object.keys(expressions.expressions).sort().join(",")==="E01,E02,E03,E04,
 assert(Object.values(expressions.expressions).every(hash=>/^[a-f0-9]{64}$/.test(hash)), "Expression hash invalid");
 const p=authority.sage_default_visual_plan;
 assert(p.expression_route===undefined,"Default expression route forbidden");
+assert(p.seasonal===undefined,"Default seasonal route forbidden");
 assert(
   JSON.stringify(p.pose_route)===JSON.stringify(["P02","P03","P05","P06","P07"]),
   "Sage default pose route drift"
@@ -62,6 +63,9 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
   }
   if (plan.expression_route !== undefined) {
     assert(Array.isArray(plan.expression_route) && plan.expression_route.length === 5 && plan.expression_route.some(id=>id!==null) && plan.expression_route.every(id=>id===null || (typeof id==="string" && Object.hasOwn(expressions.expressions,id))), contentId+" invalid expression route");
+  }
+  if(plan.seasonal !== undefined) {
+    assert(plan.seasonal?.campaign==="WAD2026" && typeof plan.seasonal.publication_date==="string" && /^2026-12-(0[1-9]|1[0-4])$/.test(plan.seasonal.publication_date),contentId+" invalid WAD2026 binding");
   }
   if (plan.wrap_mode !== undefined) {
     assert(plan.wrap_mode === "balanced_3", `${contentId} wrap mode invalid`);
