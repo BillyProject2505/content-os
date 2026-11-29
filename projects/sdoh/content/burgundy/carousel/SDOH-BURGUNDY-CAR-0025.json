@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0025",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "kalimat yang bisa kamu gunakan saat belum siap membicarakan status HIV"
+    },
+    {
+      "slide": 2,
+      "copy": "terima kasih sudah peduli, tetapi aku belum siap membicarakannya"
+    },
+    {
+      "slide": 3,
+      "copy": "ada informasi kesehatan yang ingin aku jaga tetap pribadi"
+    },
+    {
+      "slide": 4,
+      "copy": "aku akan mencari dukungan ketika merasa aman dan siap"
+    },
+    {
+      "slide": 5,
+      "copy": "menjaga privasi tidak berarti kamu harus menghadapi semuanya sendirian"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Tidak setiap percakapan tentang kesehatan harus terjadi ketika orang lain menginginkannya. Kamu boleh menyampaikan batas pribadi dengan tenang, memilih dukungan yang terasa aman, dan menjaga informasi sensitif.",
+    "Kalimat di atas dapat kamu sesuaikan dengan situasi. Untuk pembicaraan dengan pasangan atau tenaga kesehatan, mintalah konseling bila kamu membutuhkan bantuan memahami tanggung jawab dan pilihan yang aman.",
+    "Simpan. Kamu boleh menggunakan kalimat ini ketika diperlukan.",
+    "World AIDS Day 2026"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "belum siap"
+        ],
+        [
+          "terima kasih"
+        ],
+        [
+          "tetap pribadi"
+        ],
+        [
+          "mencari dukungan"
+        ],
+        [
+          "menjaga privasi"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "HIV pasti sembuh",
+        "hentikan obat HIV",
+        "HIV adalah hukuman",
+        "wajib membuka status HIV kepada semua orang",
+        "ODHIV tidak berharga"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "belum siap"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "terima kasih"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "tetap pribadi"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "mencari dukungan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "menjaga privasi"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "3170fe4126ceb1509cbf0815056288a45d335e573dd8ef3726b5e5461d4d21c4"
+}
