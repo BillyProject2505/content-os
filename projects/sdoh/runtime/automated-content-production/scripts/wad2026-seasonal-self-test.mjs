@@ -17,12 +17,13 @@ test("approved seasonal source and draft are bounded and cannot publish",()=>{
   assert.equal(config.themes.BURGUNDY.sha256,"52509e091d129cf67a1ba0c85de3841cb3101c3dfdf8fd0589a8355f985369f9");
   assert.equal(config.themes.SAGE.foreground,"#922D3D");
   assert.equal(config.themes.BURGUNDY.foreground,"#FFFFFF");
-  assert.equal(plan.content_ids_allocated,false);
+  assert.equal(plan.content_ids_allocated,true);
   assert.equal(plan.publication_authorized,false);
   assert.equal(plan.items.length,8);
   assert.equal(plan.items.filter(x=>x.theme==="SAGE").length,4);
+  assert.equal(new Set(plan.items.map(x=>x.content_id)).size,8);
   assert.equal(new Set(plan.items.map(x=>x.date)).size,8);
-  assert.ok(plan.items.every(x=>x.status==="COPY_DRAFT" && x.sources.every(id=>plan.sources[id])));
+  assert.ok(plan.items.every(x=>x.status==="COPY_APPROVED" && x.sources.every(id=>plan.sources[id])));
 });
 test("no global date-based override; explicit content binding only",()=>{
   assert.equal(render().seasonal,undefined);
