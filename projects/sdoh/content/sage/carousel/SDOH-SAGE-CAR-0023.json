@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0023",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "sebelum tes HIV, kenali lima prinsip layanan yang menghormatimu"
+    },
+    {
+      "slide": 2,
+      "copy": "persetujuan: kamu berhak memahami dan menyetujui pemeriksaan secara sukarela"
+    },
+    {
+      "slide": 3,
+      "copy": "kerahasiaan: informasi pribadimu harus dijaga sesuai ketentuan yang berlaku"
+    },
+    {
+      "slide": 4,
+      "copy": "konseling: dapatkan penjelasan; hasil pemeriksaan harus akurat dan terverifikasi"
+    },
+    {
+      "slide": 5,
+      "copy": "keterhubungan: kamu perlu diarahkan ke pencegahan atau perawatan yang sesuai"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "WHO menetapkan lima prinsip layanan tes HIV: persetujuan, kerahasiaan, konseling, hasil tes yang tepat, dan keterhubungan dengan layanan pencegahan atau pengobatan.",
+    "Kamu boleh bertanya tentang proses pemeriksaan, perlindungan informasi, makna hasil tes, dan langkah berikutnya. Hasil skrining reaktif memerlukan pemeriksaan lanjutan sesuai algoritme diagnosis yang berlaku.",
+    "Simpan sebagai pengingat sebelum menjalani tes HIV.",
+    "World AIDS Day 2026"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "lima prinsip"
+        ],
+        [
+          "persetujuan"
+        ],
+        [
+          "kerahasiaan"
+        ],
+        [
+          "konseling"
+        ],
+        [
+          "keterhubungan"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "HIV pasti sembuh",
+        "hentikan obat HIV",
+        "HIV adalah hukuman",
+        "wajib membuka status HIV kepada semua orang",
+        "ODHIV tidak berharga"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "lima prinsip"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "persetujuan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "kerahasiaan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "konseling"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "keterhubungan"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "136105cc6852153fcd051659d84fef787b3ffada7569a65327acc53d410a3b31"
+}
