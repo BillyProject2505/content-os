@@ -1,6 +1,6 @@
 {
   "schema": "sdoh-wad2026-editorial-plan-v1",
-  "status": "DRAFT_FOR_OWNER_EDITORIAL_APPROVAL",
+  "status": "STRATEGY_OWNER_APPROVED_COPY_DRAFT",
   "campaign": "WAD2026",
   "official_theme": "Ending AIDS starts with access",
   "period": {
@@ -8,29 +8,33 @@
     "end": "2026-12-14",
     "timezone": "Asia/Makassar"
   },
-  "format": "Carousel proposed",
+  "format": "CAROUSEL_5_SLIDES",
   "content_ids_allocated": false,
   "publication_authorized": false,
   "sources": {
-    "R1": "https://www.who.int/campaigns/world-aids-day/2026",
-    "R2": "https://www.unaids.org/en/2026-world-aids-day",
-    "R3": "https://www.who.int/westernpacific/newsroom/fact-sheets/detail/hiv-aids",
-    "R4": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hiv/testing-diagnostics/hiv-testing-services",
-    "R5": "https://www.who.int/publications/i/item/9789240097339",
-    "R6": "https://www.who.int/publications/i/item/9789240113879",
-    "R7": "https://www.unaids.org/en/frequently-asked-questions-about-hiv-and-aids",
-    "R8": "https://www.unaids.org/en/World_AIDS_Day"
+    "WAD_WHO": "https://www.who.int/campaigns/world-aids-day/2026",
+    "WAD_UNAIDS": "https://www.unaids.org/en/2026-world-aids-day",
+    "SAVE": "https://koreascience.or.kr/article/JAKO202530961240312.page",
+    "SELF_COMPASSION": "https://pubmed.ncbi.nlm.nih.gov/37362192/",
+    "HIV": "https://www.who.int/westernpacific/newsroom/fact-sheets/detail/hiv-aids",
+    "TEST": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hiv/testing-diagnostics/hiv-testing-services",
+    "REENGAGE": "https://www.who.int/publications/i/item/9789240097339",
+    "INTERRUPTION": "https://www.who.int/news-room/questions-and-answers/item/guidance-on-handling-interruptions-in-antiretroviral-treatment-due-to-hiv-service-disruptions--drug-shortages--or-stockouts",
+    "MENTAL": "https://www.who.int/publications/i/item/9789240113879",
+    "STRESS": "https://tdr.who.int/home/our-work/global-engagement/9789240003927",
+    "PFA": "https://www.who.int/publications-detail-redirect/9789241548205"
   },
   "items": [
     {
       "date": "2026-12-01",
       "theme": "SAGE",
-      "hook": "Status HIV tidak mengurangi nilai dirimu.",
-      "focus": "Martabat; membuka kampanye dengan akses tanpa penghakiman",
+      "hook": "saat status HIV membuatmu merasa tidak berharga, ingat ini",
+      "focus": "Empat pengingat yang dapat dibaca kembali.",
       "sources": [
-        "R1",
-        "R2",
-        "R7"
+        "WAD_WHO",
+        "SELF_COMPASSION",
+        "STRESS",
+        "SAVE"
       ],
       "expression_route": [
         "E05",
@@ -39,17 +43,58 @@
         "E06",
         "E08"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-01",
+      "save_trigger": "EMOTIONAL_REASSURANCE",
+      "reuse_context": "Saat mulai meragukan harga diri setelah diagnosis.",
+      "reusable_value": "Empat pengingat yang dapat dibaca kembali.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "saat status HIV membuatmu merasa tidak berharga, ingat ini"
+        },
+        {
+          "slide": 2,
+          "copy": "hasil tes menjelaskan kondisi kesehatan, bukan nilai dirimu"
+        },
+        {
+          "slide": 3,
+          "copy": "kamu tetap berhak dicintai tanpa harus membuktikan apa pun"
+        },
+        {
+          "slide": 4,
+          "copy": "hari yang sulit tidak menghapus semua langkah yang sudah kamu tempuh"
+        },
+        {
+          "slide": 5,
+          "copy": "kamu pantas mendapatkan perawatan, termasuk dari dirimu sendiri"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Ada hari ketika satu hasil pemeriksaan terasa seperti mengubah cara kita memandang diri sendiri. Namun, kondisi kesehatan bukan ukuran harga diri. Kamu tidak perlu menjadi kuat setiap saat untuk layak dihargai.",
+        "Perlakukan dirimu seperti seseorang yang kamu sayangi. Jika beban terasa berat, kamu boleh mencari dukungan dari orang tepercaya atau tenaga kesehatan.",
+        "Simpan untuk hari ketika kamu mulai meragukan nilai dirimu.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan untuk hari ketika kamu mulai meragukan nilai dirimu.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-03",
       "theme": "BURGUNDY",
-      "hook": "Takut dihakimi bisa membuat seseorang menjauh dari layanan.",
-      "focus": "Stigma sebagai penghalang akses; bukan kelemahan individu",
+      "hook": "setelah mengetahui status HIV, mungkin ada perasaan yang sulit dinamai",
+      "focus": "Mengenali empat pengalaman tanpa menganggapnya tahapan wajib.",
       "sources": [
-        "R1",
-        "R2",
-        "R6"
+        "WAD_UNAIDS",
+        "MENTAL",
+        "STRESS",
+        "SAVE"
       ],
       "expression_route": [
         "E03",
@@ -58,15 +103,57 @@
         "E01",
         "E06"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-02",
+      "save_trigger": "SELF_RECOGNITION",
+      "reuse_context": "Ketika emosi setelah diagnosis sulit diberi nama.",
+      "reusable_value": "Mengenali empat pengalaman tanpa menganggapnya tahapan wajib.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "setelah mengetahui status HIV, mungkin ada perasaan yang sulit dinamai"
+        },
+        {
+          "slide": 2,
+          "copy": "mungkin kamu takut pada hal yang belum kamu ketahui"
+        },
+        {
+          "slide": 3,
+          "copy": "mungkin kamu marah atau merasa kehilangan rasa aman"
+        },
+        {
+          "slide": 4,
+          "copy": "mungkin kamu lega akhirnya memiliki jawaban, atau justru merasa kosong"
+        },
+        {
+          "slide": 5,
+          "copy": "apa pun yang muncul, kamu boleh memahaminya tanpa menghakimi diri"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Mengetahui status HIV dapat menghadirkan berbagai perasaan. Ada yang takut, marah, lega, bingung, atau tidak merasakan banyak hal. Tidak ada urutan emosi yang wajib kamu lalui.",
+        "Coba tanyakan pada dirimu apa yang sedang kurasakan dan dukungan apa yang kubutuhkan hari ini. Bila perasaan itu mengganggu keseharian, pertimbangkan berbicara dengan konselor atau tenaga kesehatan.",
+        "Simpan ketika kamu membutuhkan kata-kata untuk memahami perasaanmu.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan ketika kamu membutuhkan kata-kata untuk memahami perasaanmu.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-04",
       "theme": "SAGE",
-      "hook": "Kamu berhak mengetahui statusmu dengan aman.",
-      "focus": "Tes sukarela, rahasia, konseling dan keterhubungan layanan",
+      "hook": "sebelum tes HIV, kenali lima prinsip layanan yang menghormatimu",
+      "focus": "Referensi lima prinsip 5C WHO, termasuk akses tindak lanjut.",
       "sources": [
-        "R4"
+        "TEST",
+        "WAD_WHO",
+        "SAVE"
       ],
       "expression_route": [
         "E03",
@@ -75,16 +162,58 @@
         "E07",
         "E06"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-03",
+      "save_trigger": "PRACTICAL_UTILITY",
+      "reuse_context": "Sebelum atau ketika menjalani tes HIV.",
+      "reusable_value": "Referensi lima prinsip 5C WHO, termasuk akses tindak lanjut.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "sebelum tes HIV, kenali lima prinsip layanan yang menghormatimu"
+        },
+        {
+          "slide": 2,
+          "copy": "persetujuan: kamu berhak memahami dan menyetujui pemeriksaan secara sukarela"
+        },
+        {
+          "slide": 3,
+          "copy": "kerahasiaan: informasi pribadimu harus dijaga sesuai ketentuan yang berlaku"
+        },
+        {
+          "slide": 4,
+          "copy": "konseling: dapatkan penjelasan; hasil pemeriksaan harus akurat dan terverifikasi"
+        },
+        {
+          "slide": 5,
+          "copy": "keterhubungan: kamu perlu diarahkan ke pencegahan atau perawatan yang sesuai"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "WHO menetapkan lima prinsip layanan tes HIV: persetujuan, kerahasiaan, konseling, hasil tes yang tepat, dan keterhubungan dengan layanan pencegahan atau pengobatan.",
+        "Kamu boleh bertanya tentang proses pemeriksaan, perlindungan informasi, makna hasil tes, dan langkah berikutnya. Hasil skrining reaktif memerlukan pemeriksaan lanjutan sesuai algoritme diagnosis yang berlaku.",
+        "Simpan sebagai pengingat sebelum menjalani tes HIV.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan sebagai pengingat sebelum menjalani tes HIV.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-06",
       "theme": "BURGUNDY",
-      "hook": "Hidup dengan HIV tidak menghapus masa depanmu.",
-      "focus": "ART memungkinkan HIV dikelola; tidak menjanjikan kesembuhan",
+      "hook": "ketika HIV membuat masa depan terasa tertutup, baca kembali ini",
+      "focus": "Tiga sudut pandang alternatif, tanpa janji kesembuhan.",
       "sources": [
-        "R3",
-        "R7"
+        "HIV",
+        "STRESS",
+        "WAD_WHO",
+        "SAVE"
       ],
       "expression_route": [
         "E02",
@@ -93,16 +222,58 @@
         "E06",
         "E07"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-04",
+      "save_trigger": "COGNITIVE_REFRAMING",
+      "reuse_context": "Ketika masa depan terasa menakutkan setelah diagnosis.",
+      "reusable_value": "Tiga sudut pandang alternatif, tanpa janji kesembuhan.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "ketika HIV membuat masa depan terasa tertutup, baca kembali ini"
+        },
+        {
+          "slide": 2,
+          "copy": "diagnosis adalah informasi kesehatan, bukan akhir dari seluruh rencanamu"
+        },
+        {
+          "slide": 3,
+          "copy": "pengobatan yang efektif membantu HIV dikelola dan kesehatan tetap terjaga"
+        },
+        {
+          "slide": 4,
+          "copy": "kamu tidak perlu mengetahui seluruh jawaban untuk mengambil langkah berikutnya"
+        },
+        {
+          "slide": 5,
+          "copy": "hari ini, cukup pilih satu langkah yang mendukung kesehatanmu"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Rasa takut terhadap masa depan dapat muncul ketika seseorang mengetahui status HIV. Perasaan itu layak didengar, tetapi tidak harus menentukan semua keputusan yang akan diambil.",
+        "Dengan akses pengobatan antiretroviral yang efektif dan perawatan berkelanjutan, HIV dapat dikelola sebagai kondisi kronis. Bicarakan pilihan perawatan dengan tenaga kesehatan dan jalani satu langkah yang memungkinkan hari ini.",
+        "Simpan untuk hari ketika masa depan terasa menakutkan.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan untuk hari ketika masa depan terasa menakutkan.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-08",
       "theme": "SAGE",
-      "hook": "Kalau pengobatanmu sempat terhenti, kamu tetap layak disambut kembali.",
-      "focus": "Dukungan kembali ke layanan tanpa menyalahkan; konsultasi tenaga kesehatan",
+      "hook": "jika pengobatan HIV sempat terhenti, masih ada jalan kembali",
+      "focus": "Rencana tindakan untuk menghubungi layanan dan menjelaskan hambatan.",
       "sources": [
-        "R5",
-        "R6"
+        "REENGAGE",
+        "INTERRUPTION",
+        "WAD_WHO",
+        "SAVE"
       ],
       "expression_route": [
         "E04",
@@ -111,16 +282,58 @@
         "E06",
         "E07"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-05",
+      "save_trigger": "ACTION_PLANNING",
+      "reuse_context": "Jika terapi ARV terputus atau sulit diakses.",
+      "reusable_value": "Rencana tindakan untuk menghubungi layanan dan menjelaskan hambatan.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "jika pengobatan HIV sempat terhenti, masih ada jalan kembali"
+        },
+        {
+          "slide": 2,
+          "copy": "hubungi layanan HIV atau tenaga kesehatan secepat yang kamu bisa"
+        },
+        {
+          "slide": 3,
+          "copy": "ceritakan hambatanmu dan obat terakhir yang kamu gunakan"
+        },
+        {
+          "slide": 4,
+          "copy": "diskusikan cara melanjutkan pengobatan dengan aman bersama tenaga kesehatan"
+        },
+        {
+          "slide": 5,
+          "copy": "jika sulit menghubungi layanan, mintalah bantuan pendamping yang kamu percaya"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Pengobatan yang terhenti bisa berkaitan dengan banyak hambatan, termasuk akses obat, biaya perjalanan, rasa takut, atau keadaan hidup. Kamu tetap layak disambut tanpa penghakiman.",
+        "Hubungi layanan HIV sesegera mungkin. Sampaikan kapan pengobatan terhenti dan obat yang terakhir digunakan. Jangan mengganti regimen atau mengatur dosis sendiri; mintalah arahan tenaga kesehatan untuk melanjutkan perawatan dengan aman.",
+        "Simpan jika suatu hari kamu membutuhkan panduan untuk kembali.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan jika suatu hari kamu membutuhkan panduan untuk kembali.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-10",
       "theme": "BURGUNDY",
-      "hook": "Kamu tidak harus menceritakan statusmu kepada semua orang.",
-      "focus": "Kerahasiaan dan batas aman; tidak memberikan klaim hukum universal",
+      "hook": "kalimat yang bisa kamu gunakan saat belum siap membicarakan status HIV",
+      "focus": "Tiga kalimat batas pribadi siap pakai.",
       "sources": [
-        "R4",
-        "R7"
+        "TEST",
+        "STRESS",
+        "PFA",
+        "SAVE"
       ],
       "expression_route": [
         "E03",
@@ -129,15 +342,57 @@
         "E07",
         "E01"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-06",
+      "save_trigger": "COMMUNICATION_AID",
+      "reuse_context": "Saat seseorang meminta informasi status HIV dan audiens belum siap.",
+      "reusable_value": "Tiga kalimat batas pribadi siap pakai.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "kalimat yang bisa kamu gunakan saat belum siap membicarakan status HIV"
+        },
+        {
+          "slide": 2,
+          "copy": "terima kasih sudah peduli, tetapi aku belum siap membicarakannya"
+        },
+        {
+          "slide": 3,
+          "copy": "ada informasi kesehatan yang ingin aku jaga tetap pribadi"
+        },
+        {
+          "slide": 4,
+          "copy": "aku akan mencari dukungan ketika merasa aman dan siap"
+        },
+        {
+          "slide": 5,
+          "copy": "menjaga privasi tidak berarti kamu harus menghadapi semuanya sendirian"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Tidak setiap percakapan tentang kesehatan harus terjadi ketika orang lain menginginkannya. Kamu boleh menyampaikan batas pribadi dengan tenang, memilih dukungan yang terasa aman, dan menjaga informasi sensitif.",
+        "Kalimat di atas dapat kamu sesuaikan dengan situasi. Untuk pembicaraan dengan pasangan atau tenaga kesehatan, mintalah konseling bila kamu membutuhkan bantuan memahami tanggung jawab dan pilihan yang aman.",
+        "Simpan. Kamu boleh menggunakan kalimat ini ketika diperlukan.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan. Kamu boleh menggunakan kalimat ini ketika diperlukan.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-11",
       "theme": "SAGE",
-      "hook": "Kesehatan hatimu juga bagian dari perawatan.",
-      "focus": "Kesehatan mental, dukungan psikososial, tidak menggantikan profesional",
+      "hook": "ketika pikiran tentang HIV terasa terlalu berat, coba grounding sederhana ini",
+      "focus": "Latihan grounding singkat yang dapat dipraktikkan.",
       "sources": [
-        "R6"
+        "STRESS",
+        "MENTAL",
+        "SAVE"
       ],
       "expression_route": [
         "E04",
@@ -146,17 +401,58 @@
         "E06",
         "E07"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-07",
+      "save_trigger": "EMOTIONAL_REGULATION",
+      "reuse_context": "Ketika merasa kewalahan dan membutuhkan orientasi kembali ke saat ini.",
+      "reusable_value": "Latihan grounding singkat yang dapat dipraktikkan.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "ketika pikiran tentang HIV terasa terlalu berat, coba grounding sederhana ini"
+        },
+        {
+          "slide": 2,
+          "copy": "sadari perasaanmu, lalu rasakan bagian tubuh yang menyentuh permukaan"
+        },
+        {
+          "slide": 3,
+          "copy": "bernapas perlahan dan nyaman, tanpa memaksa napas menjadi dalam"
+        },
+        {
+          "slide": 4,
+          "copy": "perhatikan benda yang terlihat, suara terdengar, dan sensasi di sekitarmu"
+        },
+        {
+          "slide": 5,
+          "copy": "pilih satu hal kecil yang bisa kamu lakukan sekarang"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Grounding membantu kita mengarahkan perhatian kembali pada tubuh dan lingkungan ketika pikiran terasa penuh. Kamu tidak harus memaksa diri menjadi tenang; lakukan latihan dengan cara yang terasa nyaman.",
+        "Jika latihan tidak membantu atau justru menambah ketidaknyamanan, kamu boleh berhenti. Dukungan psikologis juga penting dalam perawatan HIV. Jika beban terus mengganggu keseharian, pertimbangkan berbicara dengan profesional.",
+        "Simpan untuk hari-hari yang terasa berat.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan untuk hari-hari yang terasa berat.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     },
     {
       "date": "2026-12-13",
       "theme": "BURGUNDY",
-      "hook": "Solidaritas berarti membuka jalan, bukan menghakimi.",
-      "focus": "Penutup: mengenang, menemani, mengurangi hambatan akses",
+      "hook": "ketika seseorang menceritakan status HIV, cobalah hadir dengan cara ini",
+      "focus": "Tiga kalimat dukungan dan satu tindakan menjaga privasi.",
       "sources": [
-        "R1",
-        "R2",
-        "R8"
+        "PFA",
+        "REENGAGE",
+        "WAD_UNAIDS",
+        "SAVE"
       ],
       "expression_route": [
         "E02",
@@ -165,7 +461,47 @@
         "E07",
         "E08"
       ],
-      "status": "PROPOSED"
+      "status": "COPY_DRAFT",
+      "slot_id": "WAD2026-08",
+      "save_trigger": "SOCIAL_SUPPORT",
+      "reuse_context": "Ketika seseorang mempercayakan informasi status HIV kepada audiens.",
+      "reusable_value": "Tiga kalimat dukungan dan satu tindakan menjaga privasi.",
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "ketika seseorang menceritakan status HIV, cobalah hadir dengan cara ini"
+        },
+        {
+          "slide": 2,
+          "copy": "terima kasih sudah mempercayaiku dengan cerita yang sangat pribadi"
+        },
+        {
+          "slide": 3,
+          "copy": "aku tidak akan menghakimimu. apa yang kamu butuhkan sekarang?"
+        },
+        {
+          "slide": 4,
+          "copy": "jika kamu ingin ditemani mencari perawatan, aku bersedia membantu"
+        },
+        {
+          "slide": 5,
+          "copy": "jaga kerahasiaan ceritanya dan tanyakan izin sebelum melibatkan orang lain"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Solidaritas dapat dimulai dari cara kita menerima cerita seseorang. Mendengarkan tanpa mendesak, menghormati privasi, dan menawarkan bantuan sesuai kebutuhannya adalah bentuk kepedulian yang nyata.",
+        "Tidak semua orang menginginkan nasihat atau bantuan yang sama. Tanyakan sebelum bertindak, dan bila diminta, bantu menghubungkan mereka dengan layanan atau dukungan yang sesuai. Hari AIDS Sedunia mengingatkan kita bahwa akses juga membutuhkan ruang yang aman.",
+        "Simpan agar kamu tahu bagaimana hadir untuk seseorang.",
+        "World AIDS Day 2026"
+      ],
+      "save_cta": "Simpan agar kamu tahu bagaimana hadir untuk seseorang.",
+      "content_id": null,
+      "quality_review": {
+        "status": "PENDING_OWNER_COPY_APPROVAL",
+        "criteria": null,
+        "copy_fingerprint": null
+      },
+      "publication_authorized": false
     }
   ],
   "guardrails": [
@@ -175,5 +511,47 @@
     "no patient blame",
     "no local availability claim without verification",
     "no copy approval or publication inferred"
-  ]
+  ],
+  "strategy": {
+    "name": "SAVE_FIRST",
+    "version": "1.0",
+    "owner_approved_date": "2026-11-29",
+    "scope": "WAD2026 pilot only",
+    "evidence_limit": "Qualitative save-motivation research supports perceived usefulness; these eight mechanisms are editorial hypotheses, not eight experimentally proven predictors. Clinical/psychology sources support content, not Instagram save rates.",
+    "primary_kpi": "saves / accounts reached * 100",
+    "secondary_kpi": "shares / accounts reached * 100",
+    "baseline": "Median of last 20 eligible pre-campaign carousels at comparable 7-day age, if available; otherwise report available n and limitation",
+    "snapshots_hours": [
+      24,
+      72,
+      168
+    ],
+    "baseline_status": "NOT_MEASURED",
+    "target": "Above historical median at comparable age; exploratory only"
+  },
+  "quality_gate": {
+    "version": "1.0",
+    "criteria": [
+      "specific_reuse_context",
+      "practical_or_emotional_value",
+      "traceable_research",
+      "evergreen_value",
+      "contextual_save_cta",
+      "non_exploitative_safe_content"
+    ],
+    "review_rule": "Owner copy approval includes the six editorial checks. Record all six as true and bind exact copy fingerprint; no inferred approval. Runtime validates recorded approval, binding, exact slides and caption; semantic quality remains human-reviewed.",
+    "publication_authorized": false
+  },
+  "caption_furniture": {
+    "signature": "satu dosis obat hati",
+    "hashtags": [
+      "#satudosisobathati",
+      "#obathati",
+      "#manado",
+      "#mentalhealthmanado",
+      "#pelanpelanaja"
+    ],
+    "campaign_line": "World AIDS Day 2026",
+    "campaign_line_placement": "last caption body paragraph before project signature"
+  }
 }

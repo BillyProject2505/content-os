@@ -22,7 +22,7 @@ test("approved seasonal source and draft are bounded and cannot publish",()=>{
   assert.equal(plan.items.length,8);
   assert.equal(plan.items.filter(x=>x.theme==="SAGE").length,4);
   assert.equal(new Set(plan.items.map(x=>x.date)).size,8);
-  assert.ok(plan.items.every(x=>x.status==="PROPOSED" && x.sources.every(id=>plan.sources[id])));
+  assert.ok(plan.items.every(x=>x.status==="COPY_DRAFT" && x.sources.every(id=>plan.sources[id])));
 });
 test("no global date-based override; explicit content binding only",()=>{
   assert.equal(render().seasonal,undefined);
