@@ -347,6 +347,7 @@ try {
     "approved-copy-contract.mjs", "build-approved-copy-render-manifest.mjs", "seal-approved-copy.mjs",
     "carousel-manifest.mjs", "validate-carousel-review-package.mjs",
     "model-generation-contract.mjs", "editorial-quality-gate.mjs",
+    "wad2026-save-first-gate.mjs", // Approved pilot-only offline editorial gate.
   ]);
   const closure = new Set();
   const visit = (name) => {
