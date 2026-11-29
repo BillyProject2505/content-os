@@ -1,0 +1,179 @@
+{
+  "schema": "sdoh-wad2026-editorial-plan-v1",
+  "status": "DRAFT_FOR_OWNER_EDITORIAL_APPROVAL",
+  "campaign": "WAD2026",
+  "official_theme": "Ending AIDS starts with access",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-14",
+    "timezone": "Asia/Makassar"
+  },
+  "format": "Carousel proposed",
+  "content_ids_allocated": false,
+  "publication_authorized": false,
+  "sources": {
+    "R1": "https://www.who.int/campaigns/world-aids-day/2026",
+    "R2": "https://www.unaids.org/en/2026-world-aids-day",
+    "R3": "https://www.who.int/westernpacific/newsroom/fact-sheets/detail/hiv-aids",
+    "R4": "https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hiv/testing-diagnostics/hiv-testing-services",
+    "R5": "https://www.who.int/publications/i/item/9789240097339",
+    "R6": "https://www.who.int/publications/i/item/9789240113879",
+    "R7": "https://www.unaids.org/en/frequently-asked-questions-about-hiv-and-aids",
+    "R8": "https://www.unaids.org/en/World_AIDS_Day"
+  },
+  "items": [
+    {
+      "date": "2026-12-01",
+      "theme": "SAGE",
+      "hook": "Status HIV tidak mengurangi nilai dirimu.",
+      "focus": "Martabat; membuka kampanye dengan akses tanpa penghakiman",
+      "sources": [
+        "R1",
+        "R2",
+        "R7"
+      ],
+      "expression_route": [
+        "E05",
+        "E02",
+        "E01",
+        "E06",
+        "E08"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-03",
+      "theme": "BURGUNDY",
+      "hook": "Takut dihakimi bisa membuat seseorang menjauh dari layanan.",
+      "focus": "Stigma sebagai penghalang akses; bukan kelemahan individu",
+      "sources": [
+        "R1",
+        "R2",
+        "R6"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E02",
+        "E01",
+        "E06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "SAGE",
+      "hook": "Kamu berhak mengetahui statusmu dengan aman.",
+      "focus": "Tes sukarela, rahasia, konseling dan keterhubungan layanan",
+      "sources": [
+        "R4"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E01",
+        "E07",
+        "E06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "BURGUNDY",
+      "hook": "Hidup dengan HIV tidak menghapus masa depanmu.",
+      "focus": "ART memungkinkan HIV dikelola; tidak menjanjikan kesembuhan",
+      "sources": [
+        "R3",
+        "R7"
+      ],
+      "expression_route": [
+        "E02",
+        "E04",
+        "E01",
+        "E06",
+        "E07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "SAGE",
+      "hook": "Kalau pengobatanmu sempat terhenti, kamu tetap layak disambut kembali.",
+      "focus": "Dukungan kembali ke layanan tanpa menyalahkan; konsultasi tenaga kesehatan",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "expression_route": [
+        "E04",
+        "E05",
+        "E02",
+        "E06",
+        "E07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-10",
+      "theme": "BURGUNDY",
+      "hook": "Kamu tidak harus menceritakan statusmu kepada semua orang.",
+      "focus": "Kerahasiaan dan batas aman; tidak memberikan klaim hukum universal",
+      "sources": [
+        "R4",
+        "R7"
+      ],
+      "expression_route": [
+        "E03",
+        "E05",
+        "E01",
+        "E07",
+        "E01"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-11",
+      "theme": "SAGE",
+      "hook": "Kesehatan hatimu juga bagian dari perawatan.",
+      "focus": "Kesehatan mental, dukungan psikososial, tidak menggantikan profesional",
+      "sources": [
+        "R6"
+      ],
+      "expression_route": [
+        "E04",
+        "E02",
+        "E01",
+        "E06",
+        "E07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "BURGUNDY",
+      "hook": "Solidaritas berarti membuka jalan, bukan menghakimi.",
+      "focus": "Penutup: mengenang, menemani, mengurangi hambatan akses",
+      "sources": [
+        "R1",
+        "R2",
+        "R8"
+      ],
+      "expression_route": [
+        "E02",
+        "E01",
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "status": "PROPOSED"
+    }
+  ],
+  "guardrails": [
+    "person-first language",
+    "no forced disclosure",
+    "no promises of cure",
+    "no patient blame",
+    "no local availability claim without verification",
+    "no copy approval or publication inferred"
+  ]
+}
