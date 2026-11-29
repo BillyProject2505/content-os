@@ -6,7 +6,7 @@ system: "Content OS → Satu Dosis Obat Hati (SDOH)"
 owner: "[OPERATIONAL DEFAULT] (Root Documentation Structure §5.1) Not yet formally assigned. Defaults to the document's creator."
 related_issue: "BUS-28"
 universal_identifier: "DIUA-DIC-000011"
-version: "1.28"
+version: "1.29"
 status: "CANONICAL"
 depends_on:
   - id: "DIUA-DIC-000007"
