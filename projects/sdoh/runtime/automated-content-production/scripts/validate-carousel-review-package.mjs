@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { assertSaveFirstGate } from "./wad2026-save-first-gate.mjs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import {
@@ -105,6 +106,7 @@ for (const [index, output] of report.outputs.entries()) {
 }
 
 let source;
+let saveFirst=null;
 if(copyArg!==null){
   // Production Path: re-verify the run's frozen copy (status, integrity, both
   // gates) and prove the renderer received exactly that copy.
@@ -115,6 +117,7 @@ if(copyArg!==null){
   );
   runApprovedCopyGates(copy);
   assertManifestMatchesCopy(manifest, copy);
+  saveFirst=assertSaveFirstGate({copy,manifest});
   source={
     production_path:"APPROVED_COPY",
     source_copy:{
@@ -124,6 +127,7 @@ if(copyArg!==null){
     }
   };
 }else{
+  assert(!manifest.seasonal,"Seasonal campaign requires approved-copy path");
   assert(expectedCopyFingerprint===null, "--expected-copy-fingerprint applies only to the Production Path");
   const candidate=JSON.parse(fs.readFileSync(path.resolve(candidateArg),"utf8"));
   assert(manifest.content_id === "SDOH-SAGE-CAR-0009", "Generation pilot is locked to SDOH-SAGE-CAR-0009");
@@ -150,6 +154,7 @@ const review={
   approval:"NOT_GRANTED",
   publication_state:"PLANNED",
   ...source,
+  ...(saveFirst ? {save_first_qa:saveFirst} : {}),
   visual_plan:{
     layout_mode:manifest.layout_mode,
     pose_route:manifest.slides.map((slide)=>slide.character.pose_id),
