@@ -9,6 +9,7 @@
 // BEFORE a manifest or snapshot is written (FAIL CLOSED -> return to editorial
 // review). Approved copy is never rewritten, shortened, expanded or regenerated.
 import fs from "node:fs";
+import { assertSaveFirstGate } from "./wad2026-save-first-gate.mjs";
 import path from "node:path";
 import {
   assertManifestMatchesCopy,
@@ -45,6 +46,8 @@ try {
   const authority = JSON.parse(fs.readFileSync(authorityPath, "utf8"));
   const manifest = buildCarouselRenderManifest({ contentId: copy.content_id, theme: copy.theme, slides: copy.slides, authority });
   assertManifestMatchesCopy(manifest, copy);
+  const saveFirst=assertSaveFirstGate({copy,manifest});
+  if(saveFirst) console.log("save_first_gate=PASS slot="+saveFirst.slot_id);
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.mkdirSync(path.dirname(snapshotPath), { recursive: true });
