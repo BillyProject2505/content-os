@@ -55,6 +55,18 @@ assert(manifest.theme === "SAGE" || manifest.theme === "BURGUNDY", "Manifest the
 assert(report.theme === manifest.theme, "Theme mismatch");
 assert(report.layout_mode === "illustrated_single_character", "Layout mode mismatch");
 assert(report.outputs.length === 5, "Expected five render outputs");
+const expectedSeasonal=authority.content_visual_plans?.[manifest.content_id]?.seasonal ?? null;
+assert(JSON.stringify(manifest.seasonal ?? null)===JSON.stringify(expectedSeasonal),"Seasonal route mismatch");
+if (expectedSeasonal) {
+  const config=JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-world-aids-day.json",import.meta.url),"utf8"));
+  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && expectedSeasonal.campaign==="WAD2026" &&
+    /^2026-12-(0[1-9]|1[0-4])$/.test(expectedSeasonal.publication_date),"Invalid seasonal authority");
+  const bg=config.themes[manifest.theme];
+  const evidence=report.seasonal;
+  assert(evidence?.campaign===expectedSeasonal.campaign && evidence?.publication_date===expectedSeasonal.publication_date &&
+    evidence?.background_sha256===bg.sha256 && evidence?.background_drive_file_id===bg.drive_file_id &&
+    evidence?.foreground===bg.foreground && evidence?.signature===config.signature.text,"Seasonal provenance mismatch");
+} else assert(report.seasonal===undefined,"Unexpected WAD seasonal evidence");
 assert(report.asset_hashes.font === authority.font.sha256, "Font hash mismatch");
 
 for (const [index, output] of report.outputs.entries()) {
@@ -147,7 +159,8 @@ const review={
   },
   renderer:{
     version:authority.renderer.version,
-    source_snapshot_sha256:authority.renderer.sha256
+    source_snapshot_sha256:authority.renderer.sha256,
+    ...(expectedSeasonal ? {seasonal:report.seasonal} : {})
   },
   technical_qa:{
     result:"PASS",
