@@ -121,12 +121,13 @@ runs:
       if: ${{ inputs.seasonal_qa_config != '' }}
       shell: bash
       env:
+        MANIFEST: ${{ inputs.manifest }}
         SEASONAL_CONFIG: ${{ inputs.seasonal_qa_config }}
         SEASONAL_QA_ACK: ${{ inputs.seasonal_qa_ack }}
         GOOGLE_ACCESS_TOKEN: ${{ inputs.google_access_token }}
       run: |
         set -euo pipefail
-        jq -e '.seasonal == null' "${{ inputs.manifest }}" >/dev/null || {
+        jq -e '.seasonal == null' "$MANIFEST" >/dev/null || {
           echo "::error::November and December seasonal modes cannot be combined"
           exit 1
         }
