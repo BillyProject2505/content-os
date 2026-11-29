@@ -1,0 +1,154 @@
+{
+  "schema": "sdoh-wad2026-final-media-archive-v1",
+  "version": "1.0",
+  "campaign": "WAD2026",
+  "recorded_date": "2026-11-29",
+  "decision": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+  "owner_approval": {
+    "date": "2026-11-29",
+    "timezone": "Asia/Makassar",
+    "evidence": "Saya approve seluruh visual batch World AIDS Day 2026. Kunci final media, arsipkan paket canonical di Google Drive, dan sinkronkan GitHub serta Linear. Jangan aktifkan publikasi sebelum otorisasi terpisah.",
+    "scope": "Exact previously reviewed 40 JPEGs and eight approved captions; no publication authorization."
+  },
+  "archive_status": "ARCHIVED_AND_SHA256_READBACK_VERIFIED",
+  "storage_authority": "Google Drive immutable-by-checksum binary archive; GitHub canonical archive index",
+  "source": {
+    "copy_and_visual_binding_pr": 255,
+    "commit": "1ebaf1cf609037896b21e8af9e5455bd2a125a2c",
+    "editorial_plan_blob_sha": "2e454aeb3d7b13451e0b87f5a44dfd1a9afabca5",
+    "ci_run_id": 46219299226,
+    "render_origin": "LOCAL_CANONICAL_RENDER",
+    "review_drive_file_id": "1IoSWaAhgBThhSBhLWxGqntWtJ_kJHH0P"
+  },
+  "archive": {
+    "drive_folder_id": "1S_Hlcjtw9KSl2DhqlPuERgIEK_0IHCaK",
+    "drive_file_id": "1hFXxF9xRXyJLc0Krs2rAYrfX9rUKgrRf",
+    "drive_file_url": "https://drive.google.com/file/d/1hFXxF9xRXyJLc0Krs2rAYrfX9rUKgrRf/view",
+    "file_name": "SDOH-WAD2026-Final-Media-v1.0-OWNER-APPROVED.zip",
+    "bytes": 16127363,
+    "sha256": "372911b750491feed3fc2df7d9d2a45f8c86d06c65c66fc4e53c915cc836ec12"
+  },
+  "verification": {
+    "method": "Independent Drive raw downloads; byte equality; ZIP CRC; all JPEG bytes checked against render report SHA-256, dimensions, ICC hash, JPEG sampling and EXIF; caption bytes checked against approved copy plus canonical furniture; copy fingerprints recalculated",
+    "archives_verified": 1,
+    "jpeg_verified": 40,
+    "captions_verified": 8,
+    "copy_fingerprints_verified": 8
+  },
+  "publication": {
+    "activation_enabled": false,
+    "scheduled": false,
+    "authorized": false
+  },
+  "notes": [
+    "Original review ZIP and frozen editorial source retained unchanged as historical evidence; this index supersedes pending visual review state only.",
+    "Lock is checksum/provenance based, not Drive permission or storage WORM lock. Never rerender or substitute approved bytes without new Owner review.",
+    "Single batch ZIP has per-content subdirectories. Publisher-specific individual delivery packaging and live Linear publication register reconciliation are separate, not authorized here."
+  ],
+  "items": [
+    {
+      "content_id": "SDOH-SAGE-CAR-0022",
+      "theme": "SAGE",
+      "editorial_date": "2026-12-01",
+      "copy_fingerprint": "ff9ea20b36425999f9003a105cfb014ddb0fb94198017828ac0505b5506ebf6d",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-SAGE-CAR-0022/caption.txt",
+      "caption_txt_sha256": "23f10ec77f96baf4dd63da5951a40b227a9a524c61d0d57650329705bb6addf9",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-SAGE-CAR-0022/media/render_report.json",
+      "render_report_sha256": "79be3e5c9b302e038031f9f9c29eb6bf91ef8e5fc60d80fe161bd58e55378605",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0023",
+      "theme": "BURGUNDY",
+      "editorial_date": "2026-12-03",
+      "copy_fingerprint": "67ef1a130594ed35851f23b7297daf993ff1bf16f68ec2bf0d4a9d3b6890140a",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-BURGUNDY-CAR-0023/caption.txt",
+      "caption_txt_sha256": "ddacedfd3f87a058e7529fb85ae65462231ffeb687916a93dbb7a747094b4cfd",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-BURGUNDY-CAR-0023/media/render_report.json",
+      "render_report_sha256": "009c85ae6857ad2e52ac3efcb04c380d1f5e40927773ba8799b2232c1e3383af",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0023",
+      "theme": "SAGE",
+      "editorial_date": "2026-12-04",
+      "copy_fingerprint": "136105cc6852153fcd051659d84fef787b3ffada7569a65327acc53d410a3b31",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-SAGE-CAR-0023/caption.txt",
+      "caption_txt_sha256": "25709dc8e5857e57074e552d109070081c78cdbd4f835fe1197983e254c98cc6",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-SAGE-CAR-0023/media/render_report.json",
+      "render_report_sha256": "3b74d82c498d54df3b246e6a4664dcfc22495479060197b75385d665ffa5154d",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0024",
+      "theme": "BURGUNDY",
+      "editorial_date": "2026-12-06",
+      "copy_fingerprint": "8fa6a7fd10be9c73697bac9c4c5a9e9c56424fd60566b11d1654a359f45f9ded",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-BURGUNDY-CAR-0024/caption.txt",
+      "caption_txt_sha256": "f8566920cad4be893483c15e4bb0094abf31c88033252226812ff9b0c961bbc1",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-BURGUNDY-CAR-0024/media/render_report.json",
+      "render_report_sha256": "3dc92fc95f5fcf77a2f85dfec4bc3cbf810084332fbbbfb2db4b3387cb756dfc",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0024",
+      "theme": "SAGE",
+      "editorial_date": "2026-12-08",
+      "copy_fingerprint": "d5cafd7950138ca5dc95ed783755267edb992f42084ae77db9920819a2f9a978",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-SAGE-CAR-0024/caption.txt",
+      "caption_txt_sha256": "9a2d5f4edc4c3a0bd9ada40138459b9b1d1aea4fe6e9cdb9fee5aed2c3d2f39a",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-SAGE-CAR-0024/media/render_report.json",
+      "render_report_sha256": "e658f62aecf33d64f2dac0194ba000c8010d77bb79a44e68bcd206b0bbed7d40",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0025",
+      "theme": "BURGUNDY",
+      "editorial_date": "2026-12-10",
+      "copy_fingerprint": "3170fe4126ceb1509cbf0815056288a45d335e573dd8ef3726b5e5461d4d21c4",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-BURGUNDY-CAR-0025/caption.txt",
+      "caption_txt_sha256": "7a2803e07f9cdaffef18b2f8c79c55ea47501ba7aa1837aa51b78963adc37938",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-BURGUNDY-CAR-0025/media/render_report.json",
+      "render_report_sha256": "158f7be514ea122eeba663c50e910ef5ae4854b17f46a7fca1ac99ab00a00472",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0025",
+      "theme": "SAGE",
+      "editorial_date": "2026-12-11",
+      "copy_fingerprint": "97bf7a9cc80d89d8dd4c8041d0de5ca89b9585ea7c787041e43dc103c7ed8396",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-SAGE-CAR-0025/caption.txt",
+      "caption_txt_sha256": "694c073d48fd8e71c7d7f326ad38465898c86d81644f09fe824c382659ab14ab",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-SAGE-CAR-0025/media/render_report.json",
+      "render_report_sha256": "9c378ae10a067cba2a8f65f9049b7e8a2b007f9fa525d8db53c16f14256c691e",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0026",
+      "theme": "BURGUNDY",
+      "editorial_date": "2026-12-13",
+      "copy_fingerprint": "0a7734f305a8fb78d650b6c6aead195dc1860bdf43ad8b8a6d0bb008fd463070",
+      "media_approval": "OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED",
+      "jpeg_count": 5,
+      "caption_path_inside_zip": "SDOH-BURGUNDY-CAR-0026/caption.txt",
+      "caption_txt_sha256": "e794bc3e61dff147aecc852617d2f4d2c35741736bd0d5a8f4a0bc10e6f4786d",
+      "jpeg_hash_manifest_path_inside_zip": "SDOH-BURGUNDY-CAR-0026/media/render_report.json",
+      "render_report_sha256": "019c91dd993fc7f756a22d30a0e44a9bc312e3058f355370acad17033af5403d",
+      "publication_state": "PLANNED_UNSCHEDULED"
+    }
+  ]
+}
