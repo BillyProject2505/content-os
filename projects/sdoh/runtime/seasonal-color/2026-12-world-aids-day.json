@@ -1,0 +1,60 @@
+{
+  "schema": "sdoh-wad2026-seasonal-background-v1",
+  "campaign": "WAD2026",
+  "status": "OWNER_APPROVED_CANONICAL_SEASONAL",
+  "owner_approval_date": "2026-11-29",
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-14",
+    "timezone": "Asia/Makassar"
+  },
+  "activation": {
+    "mode": "EXPLICIT_CONTENT_BINDING",
+    "publication_authorized": false
+  },
+  "signature": {
+    "text": "World AIDS Day 2026",
+    "center": [
+      540,
+      355
+    ],
+    "font_px": 38
+  },
+  "themes": {
+    "SAGE": {
+      "file": "SDOH-WAD2026-SAGE-White-Background-v0.2.png",
+      "drive_file_id": "1pPvi1BATAYMvcK-y1Md2e4EGx4KGsNt9",
+      "sha256": "ade2929c350b3b34308f7aebc21bf28e6ad5c17e8ca07ff54fabad0690776ffa",
+      "foreground": "#922D3D",
+      "source_size": [
+        1122,
+        1402
+      ],
+      "ribbon_embedded": true
+    },
+    "BURGUNDY": {
+      "file": "SDOH-WAD2026-BURGUNDY-Red-Background-v0.2.png",
+      "drive_file_id": "1q209VbTIx-i7Pp4HHk6cDKEDFiFvwZGp",
+      "sha256": "52509e091d129cf67a1ba0c85de3841cb3101c3dfdf8fd0589a8355f985369f9",
+      "foreground": "#FFFFFF",
+      "source_size": [
+        1122,
+        1402
+      ],
+      "ribbon_embedded": true
+    }
+  },
+  "approved_review": {
+    "drive_file_id": "1wH4dvJhxste_O_o1DVhu_9H4aDxO491j",
+    "version": "0.2"
+  },
+  "preserve": [
+    "canonical pose source",
+    "expression v1.0",
+    "layout",
+    "logo alpha and geometry",
+    "theme emblem",
+    "existing QA and publication gates"
+  ],
+  "content_bindings": {}
+}
