@@ -1,0 +1,626 @@
+{
+  "schema": "sdoh-christmas2026-editorial-plan-v1",
+  "status": "DRAFT_OWNER_REVIEW",
+  "campaign": "CHRISTMAS2026",
+  "theme": "A Season of Gentle Hope",
+  "date": "2026-12-01",
+  "period": {
+    "start": "2026-12-15",
+    "end": "2026-12-28",
+    "timezone": "Asia/Makassar",
+    "semantics": "editorial proposals only"
+  },
+  "format": "CAROUSEL_5_SLIDES",
+  "content_ids_allocated": false,
+  "publication_authorized": false,
+  "scheduling_authorized": false,
+  "render_authorized": false,
+  "sources": {
+    "SAVE": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003251647",
+    "HOLIDAY": "https://www.psychiatry.org/news-room/apa-blogs/seven-ways-to-cope-with-holiday-stress",
+    "STRESS": "https://www.who.int/publications/i/item/9789240003927",
+    "COMPASSION": "https://doi.org/10.1007/s12671-023-02148-x",
+    "TREVOR": "https://www.thetrevorproject.org/blog/lgtbq-youth-support-holiday-guide/",
+    "HOLIDAY_POLL": "https://www.psychiatry.org/news-room/news-releases/one-quarter-of-americans-say-they-are-more-stresse/",
+    "CONNECTION": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "CONNECTION_ACTION": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+    "GRIEF": "https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-self-help-guides/bereavement-and-grief-self-help-guide/",
+    "COMPARISON": "https://www.tandfonline.com/doi/full/10.1080/15213269.2023.2180647",
+    "HOLIDAY_SOCIAL": "https://www.yorku.ca/news/2019/12/11/managing-the-pressure-of-the-insta-perfect-holiday-dos-and-donts-2/",
+    "CRUSE": "https://www.cruse.org.uk/understanding-grief/managing-grief/how-support-someone-who-grieving/",
+    "CRUSE_TIME": "https://www.cruse.org.uk/understanding-grief/how-to-help-someone-with-grief/helping-someone-as-time-passes/"
+  },
+  "source_limits": {
+    "SAVE": "Qualitative interviews with 10 users aged 20–40 in fashion content; transfer to SDOH is exploratory, not causal or a performance guarantee.",
+    "COMPASSION": "56 RCTs, high overall risk of bias; no claim a carousel is treatment.",
+    "HOLIDAY": "Expert guidance and US survey context; no Indonesia prevalence claim.",
+    "HOLIDAY_POLL": "US poll; context only, not prevalence in Indonesia.",
+    "TREVOR": "LGBTQ youth practical guidance; not a trial; adapt without foreign hotline or forced disclosure.",
+    "CONNECTION": "WHO synthesis and guidance; connection quality matters; no promise that one action resolves loneliness.",
+    "GRIEF": "Clinical self-help guidance; no fixed timeline or mandatory ritual.",
+    "COMPARISON": "Experimental meta-analysis, 48 articles; no claim all social media is harmful.",
+    "HOLIDAY_SOCIAL": "Expert commentary, not intervention trial.",
+    "CRUSE": "Specialist bereavement guidance, not controlled experiment.",
+    "CRUSE_TIME": "Specialist guidance; optional and consent-based.",
+    "STRESS": "WHO self-help guidance; no replacement for care."
+  },
+  "strategy": {
+    "name": "SAVE_FIRST",
+    "version": "1.0",
+    "status": "PROPOSED_EXTENSION_WAD_PILOT",
+    "mechanisms": "Distinct reuse contexts and practical tools; test as hypotheses, not proven predictors",
+    "primary_kpi": "saves / accounts reached * 100",
+    "secondary_kpi": "shares / accounts reached * 100",
+    "snapshots_hours": [
+      24,
+      72,
+      168
+    ],
+    "baseline": "Historical median of last 20 eligible carousels at comparable age if available; report n and unavailable data; WAD cohort separate when comparable.",
+    "baseline_status": "NOT_MEASURED"
+  },
+  "quality_gate": {
+    "criteria": [
+      "specific_reuse_context",
+      "practical_or_emotional_value",
+      "traceable_research",
+      "evergreen_value",
+      "contextual_save_cta",
+      "non_exploitative_safe_content"
+    ],
+    "status": "DRAFT_SELF_REVIEW_ONLY",
+    "owner_approval_required": true,
+    "fingerprint_binding_required_after_approval": true,
+    "runtime_gate": "WAD gate is campaign-specific; not invoked or changed in this draft"
+  },
+  "caption_furniture": {
+    "signature": "satu dosis obat hati",
+    "hashtags": [
+      "#satudosisobathati",
+      "#obathati",
+      "#manado",
+      "#mentalhealthmanado",
+      "#pelanpelanaja"
+    ],
+    "campaign_line": "A Season of Gentle Hope",
+    "campaign_line_placement": "last body paragraph before signature; proposed for review"
+  },
+  "duplicate_audit": {
+    "status": "PARTIAL_PROVISIONAL",
+    "reviewed": "November draft 12 items, WAD 8 items, visible Linear project issue titles, seven nearest prior issue bodies; both register get_document returned empty {}",
+    "limitation": "Full register bodies and all historical exact copy unavailable; no full duplication clearance. Resolve before copy lock or record explicit Owner exception."
+  },
+  "guardrails": [
+    "No assumed religious participation, family access, financial means or emotional state",
+    "No forced disclosure, reconciliation, forgiveness or joy",
+    "No promise of cure or substitute for professional support",
+    "No coercive or fear-based save CTA",
+    "No visual, scheduling or publication action"
+  ],
+  "items": [
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-01",
+      "date": "2026-12-15",
+      "theme": "SAGE",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "saat natal terasa berbeda, tanyakan tiga hal ini pada dirimu",
+      "save_trigger": "EMOTIONAL_CHECK_IN",
+      "reuse_context": "Saat suasana Natal terasa berbeda dari yang diharapkan",
+      "reusable_value": "Tiga pertanyaan untuk mengenali perasaan, kebutuhan, dan langkah kecil",
+      "sources": [
+        "HOLIDAY",
+        "STRESS",
+        "COMPASSION",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "saat natal terasa berbeda, tanyakan tiga hal ini pada dirimu"
+        },
+        {
+          "slide": 2,
+          "copy": "apa yang sebenarnya sedang kurasakan hari ini?"
+        },
+        {
+          "slide": 3,
+          "copy": "apa yang sedang kubutuhkan, bukan yang diharapkan orang lain?"
+        },
+        {
+          "slide": 4,
+          "copy": "langkah kecil apa yang sanggup kulakukan sekarang?"
+        },
+        {
+          "slide": 5,
+          "copy": "kamu boleh menjawabnya tanpa harus terlihat bahagia"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Suasana meriah tidak selalu sejalan dengan keadaan hati. Memberi nama pada perasaan dan mengenali kebutuhan dapat menjadi awal untuk merawat diri, tanpa menuntut emosi itu segera berubah.",
+        "Jika jawabannya belum jelas, tidak apa-apa. Kamu bisa menuliskan satu kata atau kembali pada pertanyaan ini nanti.",
+        "Simpan untuk hari ketika suasana di sekitarmu berbeda dari yang kamu rasakan.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan untuk hari ketika suasana di sekitarmu berbeda dari yang kamu rasakan.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-BURGUNDY-CAR-0023",
+          "SDOH-SAGE-CAR-0022"
+        ],
+        "distinction": "Berbeda dari validasi pascadiagnosis HIV; alat check-in tiga pertanyaan yang dapat diisi ulang.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-02",
+      "date": "2026-12-17",
+      "theme": "BURGUNDY",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "sebelum datang ke pertemuan keluarga, siapkan rencana untuk dirimu",
+      "save_trigger": "SITUATION_PLAN",
+      "reuse_context": "Sebelum pertemuan keluarga yang terasa menegangkan",
+      "reusable_value": "Rencana hadir dan keluar yang aman",
+      "sources": [
+        "HOLIDAY",
+        "TREVOR",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "sebelum datang ke pertemuan keluarga, siapkan rencana untuk dirimu"
+        },
+        {
+          "slide": 2,
+          "copy": "pilih seseorang yang bisa kamu hubungi bila mulai tidak nyaman"
+        },
+        {
+          "slide": 3,
+          "copy": "jika memungkinkan, siapkan cara pulang yang aman"
+        },
+        {
+          "slide": 4,
+          "copy": "tentukan kapan kamu perlu menjauh dari percakapan yang menyakitkan"
+        },
+        {
+          "slide": 5,
+          "copy": "bila hadir tidak aman, kamu boleh mencari pilihan lain"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Rindu keluarga dan takut menghadapi pertemuan bisa hadir bersamaan. Tidak semua orang memiliki kebebasan untuk pergi atau menolak undangan. Sesuaikan rencana dengan keadaanmu, terutama jika kamu bergantung pada orang lain.",
+        "Jika memungkinkan, sepakati cara meminta bantuan dengan orang yang kamu percaya. Keselamatan lebih penting daripada memenangkan perdebatan.",
+        "Simpan sebelum menghadiri pertemuan yang membuatmu khawatir.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan sebelum menghadiri pertemuan yang membuatmu khawatir.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-BURGUNDY-CAR-0007",
+          "SDOH-BURGUNDY-CAR-0010",
+          "SDOH-BURGUNDY-REEL-0005",
+          "SDOH-BURGUNDY-CAR-0025"
+        ],
+        "distinction": "Rencana logistik konkret sebelum acara, bukan pembenaran batas, validasi ketidaknyamanan, kisah rindu rumah atau skrip privasi HIV.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-03",
+      "date": "2026-12-18",
+      "theme": "SAGE",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "natal tidak harus membuatmu mengorbankan kebutuhan sehari-hari",
+      "save_trigger": "DECISION_CHECKLIST",
+      "reuse_context": "Saat anggaran Natal terasa menekan",
+      "reusable_value": "Tiga langkah memilih perayaan sesuai kemampuan",
+      "sources": [
+        "HOLIDAY",
+        "HOLIDAY_POLL",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "natal tidak harus membuatmu mengorbankan kebutuhan sehari-hari"
+        },
+        {
+          "slide": 2,
+          "copy": "sisihkan dulu biaya kebutuhan yang tidak bisa ditunda"
+        },
+        {
+          "slide": 3,
+          "copy": "tentukan jumlah yang sanggup kamu keluarkan untuk perayaan"
+        },
+        {
+          "slide": 4,
+          "copy": "pilih bentuk perhatian yang tidak memberatkan keuanganmu"
+        },
+        {
+          "slide": 5,
+          "copy": "kasih tidak perlu dibuktikan lewat harga hadiah"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Di tengah tradisi memberi, ada tekanan untuk mengikuti kemampuan orang lain. Kamu dapat memilih ucapan, waktu bersama, atau bantuan sederhana jika membeli hadiah bukan pilihan yang realistis.",
+        "Tidak semua beban finansial selesai dengan membuat anggaran. Panduan kecil ini hanya membantu memilih sejauh yang berada dalam kendalimu.",
+        "Simpan sebelum menentukan pengeluaran untuk perayaan berikutnya.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan sebelum menentukan pengeluaran untuk perayaan berikutnya.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-SAGE-CAR-0011",
+          "SDOH-SAGE-CAR-0009"
+        ],
+        "distinction": "Prioritas pengeluaran dan alternatif hadiah, bukan izin istirahat atau mengubah ritme.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-04",
+      "date": "2026-12-20",
+      "theme": "BURGUNDY",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "jika pulang bukan pilihan, kamu boleh mencari ruang untuk terhubung",
+      "save_trigger": "CONNECTION_MAP",
+      "reuse_context": "Ketika tidak ada tempat yang terasa seperti rumah",
+      "reusable_value": "Peta dukungan berdasarkan keamanan dan pilihan",
+      "sources": [
+        "CONNECTION",
+        "CONNECTION_ACTION",
+        "TREVOR",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "jika pulang bukan pilihan, kamu boleh mencari ruang untuk terhubung"
+        },
+        {
+          "slide": 2,
+          "copy": "siapa yang membuatmu merasa dihormati tanpa harus berpura-pura?"
+        },
+        {
+          "slide": 3,
+          "copy": "adakah teman atau komunitas yang cukup aman untuk dihubungi?"
+        },
+        {
+          "slide": 4,
+          "copy": "pilih satu bentuk kebersamaan yang terasa nyaman bagimu"
+        },
+        {
+          "slide": 5,
+          "copy": "jika belum menemukan ruang itu, kamu tidak perlu memaksakan kedekatan"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Ada yang merayakan bersama keluarga, teman, komunitas, atau sendiri. Kualitas hubungan lebih penting daripada memenuhi gambaran tentang bagaimana Natal seharusnya terlihat.",
+        "Kamu boleh mulai dari pesan sederhana kepada orang tepercaya. Bila belum ada orang yang aman untuk dihubungi, pertimbangkan ruang komunitas atau dukungan profesional yang menghormati privasimu.",
+        "Simpan ketika kamu perlu memikirkan kembali siapa yang dapat menjadi ruang dukunganmu.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan ketika kamu perlu memikirkan kembali siapa yang dapat menjadi ruang dukunganmu.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-BURGUNDY-REEL-0005",
+          "SDOH-SAGE-CAR-0017",
+          "SDOH-BURGUNDY-CAR-0005"
+        ],
+        "distinction": "Pemetaan dukungan alternatif, bukan narasi pulang yang tidak aman, afirmasi kebahagiaan transgender, atau ajakan umum meminta bantuan.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-05",
+      "date": "2026-12-22",
+      "theme": "SAGE",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "jika natal membawa rindu pada seseorang yang telah pergi",
+      "save_trigger": "MEMORY_RITUAL",
+      "reuse_context": "Menjalani Natal ketika merindukan seseorang yang telah meninggal",
+      "reusable_value": "Pilihan ritual kenangan tanpa kewajiban",
+      "sources": [
+        "GRIEF",
+        "HOLIDAY",
+        "STRESS",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "jika natal membawa rindu pada seseorang yang telah pergi"
+        },
+        {
+          "slide": 2,
+          "copy": "kamu boleh mengenangnya lewat lagu atau cerita yang berarti"
+        },
+        {
+          "slide": 3,
+          "copy": "kamu boleh memilih satu tradisi kecil yang ingin dipertahankan"
+        },
+        {
+          "slide": 4,
+          "copy": "kamu juga boleh melewati tradisi yang terasa terlalu berat"
+        },
+        {
+          "slide": 5,
+          "copy": "hari ini, beri ruang untuk rindu tanpa memaksa diri merayakan"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Hari istimewa dapat terasa berbeda setelah kehilangan. Mengenang seseorang tidak harus dilakukan dengan cara yang sama setiap tahun. Ada yang merasa nyaman berbagi kenangan, ada yang memilih waktu sendiri.",
+        "Jika duka terasa sangat berat atau mengganggu keseharian, kamu boleh meminta bantuan dari orang tepercaya atau tenaga profesional.",
+        "Simpan untuk hari istimewa yang kembali membawa rindu.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan untuk hari istimewa yang kembali membawa rindu.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-BURGUNDY-CAR-0020",
+          "SDOH-BURGUNDY-CAR-0008"
+        ],
+        "distinction": "Ritual kenangan personal setelah kematian, bukan memorial kolektif TDOR atau luka relasional setelah memaafkan.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-06",
+      "date": "2026-12-24",
+      "theme": "BURGUNDY",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "sebelum menyambut orang lain, siapkan ruang yang menghormati mereka",
+      "save_trigger": "HOST_CHECKLIST",
+      "reuse_context": "Menjadi tuan rumah yang tidak membuat orang harus berpura-pura",
+      "reusable_value": "Tiga tindakan tuan rumah untuk menghormati tamu",
+      "sources": [
+        "TREVOR",
+        "CONNECTION",
+        "HOLIDAY",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "sebelum menyambut orang lain, siapkan ruang yang menghormati mereka"
+        },
+        {
+          "slide": 2,
+          "copy": "beri pilihan untuk ikut atau tidak ikut tanpa mempermalukan"
+        },
+        {
+          "slide": 3,
+          "copy": "jangan jadikan status hubungan atau kehidupan pribadi bahan interogasi"
+        },
+        {
+          "slide": 4,
+          "copy": "minta izin sebelum mengunggah foto atau cerita tentang mereka"
+        },
+        {
+          "slide": 5,
+          "copy": "kehangatan juga berarti menghormati pilihan orang yang hadir"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Keramaian bukan ukuran apakah sebuah pertemuan terasa nyaman. Sebagai tuan rumah, kita dapat membuat perubahan kecil: memberi pilihan, menjaga privasi, dan tidak menuntut semua orang memiliki pengalaman atau keyakinan yang sama.",
+        "Jika seseorang memilih tidak hadir, tetap hormati keputusannya. Undangan tidak harus menjadi kewajiban.",
+        "Simpan sebagai pengingat sebelum menerima tamu atau mengadakan pertemuan.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan sebagai pengingat sebelum menerima tamu atau mengadakan pertemuan.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-BURGUNDY-CAR-0021",
+          "SDOH-BURGUNDY-CAR-0017",
+          "SDOH-BURGUNDY-CAR-0026"
+        ],
+        "distinction": "Checklist perilaku tuan rumah sebelum acara, bukan seruan ruang aman umum, batas identitas atau dukungan pengungkapan status.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-07",
+      "date": "2026-12-25",
+      "theme": "SAGE",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "saat melihat foto natal orang lain membuatmu merasa tertinggal",
+      "save_trigger": "REFRAME_AND_ACTION",
+      "reuse_context": "Saat foto Natal orang lain membuat hidup sendiri terasa kurang",
+      "reusable_value": "Pemeriksaan perbandingan sosial dan pilihan jeda",
+      "sources": [
+        "COMPARISON",
+        "HOLIDAY_SOCIAL",
+        "STRESS",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "saat melihat foto natal orang lain membuatmu merasa tertinggal"
+        },
+        {
+          "slide": 2,
+          "copy": "ingat, satu foto tidak memperlihatkan seluruh kehidupan seseorang"
+        },
+        {
+          "slide": 3,
+          "copy": "perhatikan apa yang sebenarnya kamu rindukan dari foto itu"
+        },
+        {
+          "slide": 4,
+          "copy": "jika melihat unggahan terasa memberatkan, ambil jeda yang nyaman"
+        },
+        {
+          "slide": 5,
+          "copy": "pilih satu hal bermakna yang bisa kamu jalani hari ini"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Unggahan orang lain dapat memicu perbandingan, terutama ketika kita sedang mengharapkan sesuatu yang belum tersedia. Kita tidak perlu menganggap kebahagiaan mereka palsu untuk mengakui bahwa satu unggahan bukan gambaran utuh hidup mereka.",
+        "Jika bermedia sosial terasa menguras energi, kamu boleh membatasi paparan dan memilih kegiatan yang sesuai kebutuhanmu.",
+        "Simpan untuk saat melihat unggahan orang lain membuatmu sulit menghargai harimu sendiri.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan untuk saat melihat unggahan orang lain membuatmu sulit menghargai harimu sendiri.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-SAGE-CAR-0020",
+          "SDOH-SAGE-CAR-0013"
+        ],
+        "distinction": "Perbandingan dengan unggahan terkurasi dan tindakan mengelola paparan, bukan perlombaan identitas atau progres pemulihan.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    },
+    {
+      "slot_id": "CHRISTMAS2026-SLOT-08",
+      "date": "2026-12-27",
+      "theme": "BURGUNDY",
+      "status": "DRAFT_OWNER_REVIEW",
+      "hook": "setelah keramaian selesai, perhatian masih bisa dilanjutkan",
+      "save_trigger": "FOLLOW_UP_PROMPT",
+      "reuse_context": "Setelah keramaian selesai, tetap ingat orang yang sedang berduka",
+      "reusable_value": "Tiga bentuk dukungan lanjutan yang konkret",
+      "sources": [
+        "CRUSE",
+        "CRUSE_TIME",
+        "CONNECTION",
+        "SAVE"
+      ],
+      "slides": [
+        {
+          "slide": 1,
+          "copy": "setelah keramaian selesai, perhatian masih bisa dilanjutkan"
+        },
+        {
+          "slide": 2,
+          "copy": "kirim pesan yang tidak menuntut mereka segera membalas"
+        },
+        {
+          "slide": 3,
+          "copy": "tawarkan bantuan tertentu yang benar-benar bisa kamu berikan"
+        },
+        {
+          "slide": 4,
+          "copy": "tanyakan apakah mereka ingin ditemani atau punya waktu sendiri"
+        },
+        {
+          "slide": 5,
+          "copy": "jika mereka bersedia, sepakati waktu untuk saling menghubungi lagi"
+        }
+      ],
+      "caption_body_paragraphs": [
+        "Dukungan sering terasa ramai pada hari istimewa, lalu berkurang ketika rutinitas kembali. Bagi seseorang yang berduka, kebutuhan akan perhatian mungkin tetap ada setelah perayaan selesai.",
+        "Tawarkan hal yang sanggup kamu lakukan dan hormati jawabannya. Kita tidak bertugas menghapus duka, tetapi dapat menjaga hubungan dengan cara yang tidak membebani.",
+        "Simpan untuk mengingat cara hadir setelah hari istimewa berlalu.",
+        "A Season of Gentle Hope"
+      ],
+      "save_cta": "Simpan untuk mengingat cara hadir setelah hari istimewa berlalu.",
+      "duplicate_review": {
+        "nearest_content_ids": [
+          "SDOH-SAGE-CAR-0004",
+          "SDOH-BURGUNDY-CAR-0004",
+          "SDOH-SAGE-CAR-0018",
+          "SDOH-BURGUNDY-CAR-0022"
+        ],
+        "distinction": "Dukungan berduka pascaperayaan dengan tawaran spesifik, izin, dan rencana kontak; berbeda dari mendengar atau solidaritas umum.",
+        "result": "PROVISIONALLY_DISTINCT_PARTIAL_COVERAGE"
+      },
+      "quality_review": {
+        "status": "SELF_REVIEW_CANDIDATE_OWNER_PENDING",
+        "criteria": {
+          "specific_reuse_context": true,
+          "practical_or_emotional_value": true,
+          "traceable_research": true,
+          "evergreen_value": true,
+          "contextual_save_cta": true,
+          "non_exploitative_safe_content": true
+        }
+      },
+      "publication_authorized": false
+    }
+  ]
+}
