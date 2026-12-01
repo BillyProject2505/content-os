@@ -100,10 +100,19 @@ def main():
     require(bool(seasonal) == bool(a.seasonal_config) == bool(a.seasonal_background), "Seasonal input mismatch")
     if seasonal:
         campaign = load(a.seasonal_config)
-        require(campaign["schema"] == "sdoh-wad2026-seasonal-background-v1" and campaign["status"] == "OWNER_APPROVED_CANONICAL_SEASONAL", "Seasonal authority missing")
-        require(campaign["activation"] == {"mode": "EXPLICIT_CONTENT_BINDING", "publication_authorized": False}, "Seasonal activation drift")
+        require(campaign["status"] == "OWNER_APPROVED_CANONICAL_SEASONAL", "Seasonal authority missing")
         expected = authority["content_visual_plans"][content["content_id"]]["seasonal"]
-        require(seasonal == expected and seasonal["campaign"] == campaign["campaign"] == "WAD2026", "Seasonal content binding mismatch")
+        require(seasonal == expected and seasonal["campaign"] == campaign["campaign"], "Seasonal content binding mismatch")
+        christmas = campaign["campaign"] == "CHRISTMAS2026"
+        activation = campaign["activation"]
+        if christmas:
+            require(campaign["schema"] == "sdoh-christmas2026-seasonal-background-v1", "Christmas schema mismatch")
+            require(activation["mode"] == "EXPLICIT_CONTENT_BINDING_REQUIRED" and activation["runtime_integration_enabled"] is True and activation["content_ids_allocated"] is True and activation["editorial_approved"] is True and activation["publication_authorized"] is False and activation["scheduling_authorized"] is False, "Christmas review-only activation drift")
+            bindings = [b for b in activation["content_bindings"] if b["content_id"] == content["content_id"]]
+            require(len(bindings) == 1 and bindings[0]["theme"] == content["theme"] and bindings[0]["publication_date"] == seasonal["publication_date"], "Christmas explicit binding mismatch")
+        else:
+            require(campaign["campaign"] == "WAD2026" and campaign["schema"] == "sdoh-wad2026-seasonal-background-v1", "Unsupported seasonal campaign")
+            require(activation == {"mode": "EXPLICIT_CONTENT_BINDING", "publication_authorized": False}, "WAD activation drift")
         from datetime import date
         target = date.fromisoformat(seasonal["publication_date"])
         require(date.fromisoformat(campaign["period"]["start"]) <= target <= date.fromisoformat(campaign["period"]["end"]), "Seasonal date outside window")
@@ -112,7 +121,7 @@ def main():
         bg_path = Path(a.seasonal_background)
         require(digest(bg_path.read_bytes()) == rec["sha256"], "Seasonal background SHA mismatch")
         with Image.open(bg_path) as im:
-            require(im.format == "PNG" and list(im.size) == rec["source_size"] and rec["ribbon_embedded"] is True, "Seasonal background geometry drift")
+            require(im.format == "PNG" and list(im.size) == rec["source_size"] and rec["ornaments_embedded" if christmas else "ribbon_embedded"] is True, "Seasonal background geometry drift")
         def background(W,H):
             with Image.open(bg_path) as im:
                 return im.convert("RGB").resize((W,H), Image.Resampling.LANCZOS)
@@ -121,8 +130,8 @@ def main():
         def signature(cv,fg,S):
             from PIL import ImageFont, ImageDraw
             f=ImageFont.truetype(a.font,38*S)
-            ImageDraw.Draw(cv).text((540*S,355*S),"World AIDS Day 2026",font=f,fill=(*fg,255),anchor="mm")
-        require(campaign["signature"] == {"text":"World AIDS Day 2026","center":[540,355],"font_px":38}, "Signature drift")
+            ImageDraw.Draw(cv).text((540*S,355*S),campaign["signature"]["text"],font=f,fill=(*fg,255),anchor="mm")
+        require(campaign["signature"] == {"text":("A Season of Gentle Hope" if christmas else "World AIDS Day 2026"),"center":[540,355],"font_px":38}, "Signature drift")
         replacements = {
             "bg,fg=hex_rgb(th['background']),hex_rgb(th['foreground'])": "bg,fg=hex_rgb(th['background']),active_fg(); th['foreground']=campaign_foreground",
             "base=soft_light(Image.new('RGB',(W,H),bg),grain,sh['texture']['opacity'])": "base=background(W,H)",
@@ -157,7 +166,7 @@ def main():
         for output in report["outputs"]:
             zones=[output["main_text_bounds_px"], output["character"]["bounds_px"], [320,330,760,380]]
             ratio=min(contrast(rect) for rect in zones)
-            require(ratio>=4.5, "WAD seasonal contrast below 4.5:1")
+            require(ratio>=4.5, "Seasonal contrast below 4.5:1")
             output["seasonal_min_contrast"]=round(ratio,2)
         report["seasonal"] = seasonal_evidence
         (Path(a.out) / "render_report.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
