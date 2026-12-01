@@ -1,0 +1,60 @@
+{
+  "content_item_id": "CWC-POSTER-0005",
+  "issue": "BUS-183",
+  "date": "2026-12-01",
+  "timezone": "Asia/Makassar",
+  "approval": {
+    "stage": "STG-09",
+    "decision": "APPROVE",
+    "authority": "CWC Domain Owner",
+    "exact_quote": "Saya approve paket final CWC-POSTER-0005, visual v0.4, caption v0.2, dan STG-09 Human Approval termasuk Sensitive Claim. Lanjutkan persiapan publikasi tanpa melakukan auto-publish.",
+    "scope": "Exact final-review media and caption; sensitive claim explicit human sign-off; not publication execution authorization",
+    "sensitive_claim": "YES",
+    "sensitive_claim_signoff": true,
+    "qa": "PASS 22/22, PR #260, Register v1.48"
+  },
+  "release_identity": {
+    "id": "CWC-POSTER-0005-R1",
+    "platform": "Instagram Feed",
+    "account": "@cozwecare.id",
+    "visual": {
+      "revision": "v0.4",
+      "filename": "CWC-POSTER-0005_Visual-v0.4.png",
+      "sha256": "b8e34445d96acdbab5b9721a63278016eafd51769b1144637437bac50550b6bd",
+      "bytes": 329990,
+      "canvas": [
+        1080,
+        1350
+      ],
+      "order": 1
+    },
+    "caption": {
+      "revision": "v0.2",
+      "filename": "CWC-POSTER-0005_Caption-v0.2.txt",
+      "sha256": "ed9339f996011f92a4d0b52e29096c96b326842a1845a735c18bad06a164d70d",
+      "bytes": 685,
+      "encoding": "UTF-8, no trailing newline"
+    },
+    "archive": {
+      "drive_id": "1LKC4RktQ14KReXLK-_ztm67ay_S4rQEZ",
+      "url": "https://drive.google.com/file/d/1LKC4RktQ14KReXLK-_ztm67ay_S4rQEZ/view?usp=drivesdk",
+      "sha256": "3b1f845f7611042bbf9d3db9e2784c943a7702b5ad2252c073d66690ad6ad1d7",
+      "bytes": 326064,
+      "roundtrip": "PASS: downloaded raw ZIP, recomputed hash and both member hashes; identical to Owner-reviewed source ZIP. Historical review manifest unchanged."
+    }
+  },
+  "readiness": {
+    "result": "PASS",
+    "lifecycle_transition": [
+      "READY_FOR_APPROVAL",
+      "APPROVED",
+      "READY_FOR_PUBLICATION"
+    ],
+    "release_execution_authorized": false,
+    "auto_publish": false,
+    "scheduled_at": null,
+    "published": false,
+    "platform_evidence": null,
+    "notes": "Manual release preparation only. No Meta API, schedule, dispatch or post performed. Any alteration invalidates exact approval binding."
+  }
+}
