@@ -20,6 +20,7 @@ import {
   sealCopyFingerprint,
   validateApprovedCopy,
 } from "./approved-copy-contract.mjs";
+import { assertChristmasGate } from "./christmas2026-save-first-gate.mjs";
 import { finalizeGenerationResponse } from "./model-generation-contract.mjs";
 import { DEFAULT_CLOUDFLARE_MODEL } from "./cloudflare-workers-ai-generation-adapter.mjs";
 
@@ -394,6 +395,50 @@ try {
   ], { encoding: "utf8", env: { PATH: process.env.PATH } });
   expect(offline.status === 0 && fs.existsSync(path.join(tempDir, "offline-manifest.json")), "Production Path must run with no credentials and no network: " + offline.stderr);
   console.log("PASS [12] BUS-140, publication, Linear and every model provider are outside the Production Path");
+
+  // [13] Real Christmas approved copies through the real offline production CLI.
+  // This preflight is not an image-render or Technical QA acceptance test.
+  const christmasPlan = JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-christmas-editorial-draft.json", import.meta.url), "utf8"));
+  const christmasConfig = JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-christmas.json", import.meta.url), "utf8"));
+  const bindings = christmasConfig.activation.content_bindings;
+  expect(bindings.length === 8 && new Set(bindings.map(b => b.content_id)).size === 8, "Christmas binding cardinality");
+  expect(christmasPlan.items.length === 8 && new Set(christmasPlan.items.map(i => i.content_id)).size === 8, "Christmas editorial cardinality");
+  expect(bindings.filter(b => b.theme === "SAGE").length === 4 && bindings.filter(b => b.theme === "BURGUNDY").length === 4, "Christmas theme balance");
+  for (const b of bindings) {
+    const { copy } = loadApprovedCopy(b.content_id, { expectedCopyFingerprint: b.copy_fingerprint });
+    runApprovedCopyGates(copy);
+    const item = christmasPlan.items.find(i => i.content_id === b.content_id);
+    expect(item && JSON.stringify(item.slides) === JSON.stringify(copy.slides) && JSON.stringify(item.caption_body_paragraphs) === JSON.stringify(copy.caption_body_paragraphs), "Christmas editorial text drift");
+    const out = path.join(tempDir, b.content_id + "-christmas-manifest.json");
+    const snapshot = path.join(tempDir, b.content_id + "-christmas-copy.json");
+    const run = spawnSync(process.execPath, [
+      "--import", poison, here("build-approved-copy-render-manifest.mjs"),
+      "--content-id", b.content_id, "--authority", authorityPath,
+      "--expected-copy-fingerprint", b.copy_fingerprint, "--out", out, "--snapshot-out", snapshot,
+    ], { encoding: "utf8", env: { PATH: process.env.PATH }, cwd: repoRoot });
+    expect(run.status === 0 && /save_first_gate=PASS/.test(run.stdout), b.content_id + ": " + run.stderr);
+    const manifest = JSON.parse(fs.readFileSync(out, "utf8"));
+    const sealedCopy = JSON.parse(fs.readFileSync(snapshot, "utf8"));
+    assertManifestMatchesCopy(manifest, copy);
+    expect(JSON.stringify(sealedCopy) === JSON.stringify(copy), "Christmas snapshot drift");
+    expect(manifest.seasonal.campaign === "CHRISTMAS2026" && manifest.seasonal.publication_date === b.publication_date, "Christmas manifest binding drift");
+    const check = (mutate) => {
+      const args = { copy: clone(copy), manifest: clone(manifest), plan: clone(christmasPlan), config: clone(christmasConfig) };
+      mutate(args);
+      expect(codeOf(() => assertChristmasGate(args)) !== null, "Christmas negative gate unexpectedly accepted");
+    };
+    check(a => { a.config.activation.publication_authorized = true; });
+    check(a => { a.config.activation.scheduling_authorized = true; });
+    check(a => { a.config.activation.content_bindings.find(x => x.content_id === b.content_id).copy_fingerprint = "0".repeat(64); });
+    check(a => { a.manifest.seasonal.campaign = "WAD2026"; });
+    check(a => { a.manifest.seasonal.publication_date = "2026-12-31"; });
+    check(a => { a.plan.items.find(x => x.content_id === b.content_id).quality_review.criteria.contextual_save_cta = false; });
+    check(a => { a.copy.slides[0].copy += " changed"; });
+    check(a => { a.copy.caption_body_paragraphs[0] += " changed"; });
+    console.log("PASS [13] Christmas approved-copy preflight " + b.content_id);
+  }
+  expect(productionWorkflow.includes("CHRISTMAS2026_REVIEW_BATCH"), "Christmas batch mode missing");
+  console.log("PASS [13] Eight Christmas manifests, negative gate tests, offline isolation and review-only batch mode");
 
   // Editorial sealing helper round-trips with the validator.
   const unsealed = path.join(tempDir, "unsealed.json");
