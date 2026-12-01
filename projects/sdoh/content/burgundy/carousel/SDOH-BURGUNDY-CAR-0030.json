@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0030",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "setelah keramaian selesai, perhatian masih bisa dilanjutkan"
+    },
+    {
+      "slide": 2,
+      "copy": "kirim pesan yang tidak menuntut mereka segera membalas"
+    },
+    {
+      "slide": 3,
+      "copy": "tawarkan bantuan tertentu yang benar-benar bisa kamu berikan"
+    },
+    {
+      "slide": 4,
+      "copy": "tanyakan apakah mereka ingin ditemani atau punya waktu sendiri"
+    },
+    {
+      "slide": 5,
+      "copy": "jika mereka bersedia, sepakati waktu untuk saling menghubungi lagi"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Dukungan sering terasa ramai pada hari istimewa, lalu berkurang ketika rutinitas kembali. Bagi seseorang yang berduka, kebutuhan akan perhatian mungkin tetap ada setelah perayaan selesai.",
+    "Tawarkan hal yang sanggup kamu lakukan dan hormati jawabannya. Kita tidak bertugas menghapus duka, tetapi dapat menjaga hubungan dengan cara yang tidak membebani.",
+    "Simpan untuk mengingat cara hadir setelah hari istimewa berlalu.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "setelah keramaian selesai"
+        ],
+        [
+          "tidak menuntut"
+        ],
+        [
+          "bantuan tertentu"
+        ],
+        [
+          "ingin ditemani"
+        ],
+        [
+          "waktu untuk saling menghubungi"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "setelah keramaian selesai"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "tidak menuntut"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "bantuan tertentu"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "ingin ditemani"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "waktu untuk saling menghubungi"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "1db0d3c86cf41d885765fd6501ee90fd8757de79b024dd3d06e9528db0339c11"
+}
