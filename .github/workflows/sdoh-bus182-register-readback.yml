@@ -1,0 +1,74 @@
+name: BUS-182 isolated read-only audit
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions: {}
+jobs:
+  readback:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'audit/sdoh-bus182-register-readback'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read two registers and encrypt before transfer
+        env:
+          LINEAR_API_KEY: ${{ secrets.LINEAR_API_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          d="$(mktemp -d)"
+          trap 'rm -rf "$d"' EXIT
+          export AUDIT_DIR="$d"
+          cat > "$d/recipient.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIELzCCApegAwIBAgIUeTJLhC/xE6IsOc7Xs7m9RFcFCiYwDQYJKoZIhvcNAQEL
+          BQAwJzElMCMGA1UEAwwcU0RPSCBCVVMtMTgyIHRlbXBvcmFyeSBhdWRpdDAeFw0y
+          NjEyMDEwMTEwMDlaFw0yNjEyMDMwMTEwMDlaMCcxJTAjBgNVBAMMHFNET0ggQlVT
+          LTE4MiB0ZW1wb3JhcnkgYXVkaXQwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGK
+          AoIBgQDqLaFoqtDY9V8+ofb5S8ur2frHL6SeXmfo5dq7y2kmUIal8FFw1yqV8dxs
+          8DUWxc6Sw73aZ3pLe3KDHDChkGmvWPXkXi5r7jGa1d8OxJtcOP9753Sg8B8SL4hr
+          KtzV4En8wKXX0WSgR5AG/3b/wfE8P2owRVigpc34uvGB1xYRIhn9y2QhUC68Bik3
+          ELjNGbHW0OWjyxiiW4wpEBLtdrCkbm6pjmqVPFDtXf8SqYSQCj8Psc3RrammUeqY
+          CnbfnC0kEgUhhW1juJQldDPIZx4rUfrZfL50tKkzGRFGRi46W8u6VRStEzjJJ2Q6
+          t+1pnDbf+ZqdQ+1il5IpyPjzWnj71AGDRNRo4XGt3B4a3dG3nko33zjG3i5W9+rS
+          ZuVeqf1Ybj68GtkW9/7bP3vhnh+Z/QX02vJrCLJtj2yeprTRZE9Zoko6MunF4cHM
+          a/wjOx/0n091u7mint06tsLs3xtdcCIvQUYisUeDTd6c2Vc7luh5kayuitJSURtR
+          SSbq4dcCAwEAAaNTMFEwHQYDVR0OBBYEFED9olCP/4oPdtd6WnI75mVzeH8/MB8G
+          A1UdIwQYMBaAFED9olCP/4oPdtd6WnI75mVzeH8/MA8GA1UdEwEB/wQFMAMBAf8w
+          DQYJKoZIhvcNAQELBQADggGBALWZzypX64KtyHUUP3Q0jwrM0OVvVaFKRA2iulzT
+          Z7/y0CbFc+sFRL4+w5G2SAL9n0ycH5lq9l/RPn/z0k72OEBTWgivieF0Q9phnTkX
+          s6PUHSe3BepldFh8FuMoXhcJZezs1QbIdKpz0VkUGlY+mJGdbyNf3kjwvswmCVhw
+          2k90OE+DJCOy6gEVOTzxZwQQ1EbJg04nVG8QTkF24/MzoWL/73Ph+WPcpCDs7G6+
+          lK3VEK9oWimVOkKuywNGximplNeNbOno3Qb83tLRW5yaCrOZK2/a7yK+k0qftliI
+          /qbFxyzvN+SsvPuTAYRohAj4sol8sktIPnpf/ay5PQ8RMwaBJWioSDpi/oRHVk1z
+          wIn0WyHhh6PFSjccAyy8TllElbFmkOrRc0/al6QELQJUa2wc3K7RoFRRQTHNbv9B
+          pXBeCD4L2C7AM+pvmYFnvTVEQ+SuQ8GCFEU+H0zJY1IRoDl1jyhVwAfMUkWtmt77
+          VHyA8l+yZSg6y2e74ZCic1zIvw==
+          -----END CERTIFICATE-----
+          CERT
+          python3 - <<'PY'
+          import os, json, urllib.request, hashlib, pathlib
+          key=os.environ.get("LINEAR_API_KEY")
+          if not key: raise SystemExit("Missing configured Linear credential")
+          docs=[]
+          for doc_id in ["458e4dc3-a1a6-4a44-ab6e-afefa1d28eba","346b4c0c-9aec-4454-a2b5-06210b2c88c6"]:
+              body=json.dumps({"query":"query Register($id: String!) { document(id: $id) { id title content updatedAt } }","variables":{"id":doc_id}}).encode()
+              req=urllib.request.Request("https://api.linear.app/graphql",data=body,headers={"Authorization":key,"Content-Type":"application/json"})
+              try:
+                  with urllib.request.urlopen(req,timeout=30) as res: data=json.load(res)
+                  doc=data.get("data",{}).get("document")
+                  assert not data.get("errors") and doc and doc["id"]==doc_id and doc["content"].strip()
+              except Exception:
+                  raise SystemExit("Register read failed; no document data logged") from None
+              docs.append(doc)
+          pathlib.Path(os.environ["AUDIT_DIR"],"registers.json").write_text(json.dumps(docs,ensure_ascii=False),encoding="utf-8")
+          print("Both exact live document IDs returned nonempty bodies; transfer encrypted.")
+          PY
+          openssl cms -encrypt -aes-256-gcm -binary -in "$d/registers.json" -outform DER -out "$RUNNER_TEMP/bus182-registers.cms" "$d/recipient.pem"
+      - name: Upload encrypted evidence only
+        uses: actions/upload-artifact@v4
+        with:
+          name: bus182-encrypted-register-readback
+          path: ${{ runner.temp }}/bus182-registers.cms
+          retention-days: 1
+          if-no-files-found: error
