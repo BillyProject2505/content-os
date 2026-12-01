@@ -9,7 +9,7 @@ universal_identifier: null
 identifier_exemption:
   status: "EXPLICIT_SOURCE_EXEMPTION"
   basis: "Not applicable — this document is the registry itself, not a registered entry. A registry does not register itself (per UNIR-CORE-001 §5, Registered Construct Boundary)."
-version: "1.51"
+version: "1.52"
 status: "CANONICAL"
 depends_on:
   - id: "DIUA-DIC-000003"
@@ -41,8 +41,8 @@ representation_profile: "DIUA-DIC-000026@1.3"
 | -- | -- |
 | Document Name | Content OS — Universal Identifier Registry |
 | Document Class | System-Level Registry Document |
-| Version | 1.51 |
-| Status | **CANONICAL** — v1.51 records allocation DIUA-DIC-000043 upon merge and synchronizes Registration Record v1.35; prior v1.50 retained as history. |
+| Version | 1.52 |
+| Status | **CANONICAL** — v1.52 synchronizes lifecycle of DIUA-DIC-000043 to CANONICAL v1.0 upon merge of the Owner-approved promotion; allocation and next sequence unchanged. |
 | Related Issue | [BUS-16](https://linear.app/bussiness-content-os/issue/BUS-16/universal-identifier-registry) — Universal Identifier Registry |
 | Owner | **\[OPERATIONAL DEFAULT\]** (Root Documentation Structure §5.1) Not yet formally assigned. Defaults to the document's creator (Billy Fernando Mende), per System Governance §4. |
 | Structural Classification | Tiered — Document Tier: System Level (Tier 1) |
@@ -854,3 +854,22 @@ System Governance dependency is synchronized from v1.14 to **v1.15 CANONICAL**. 
 **Next Available:** `DIUA-DIC-000044` (effective on merge)
 
 **Canonicality Note:** Allocation establishes identity only. No change to namespace rules, architecture, runtime or publication authority.
+
+
+---
+
+## Lifecycle Synchronization Addendum — v1.52 — 2026-12-01
+
+### DIUA-DIC-000043
+
+**Registered Document:** SDOH — Annual Awareness Calendar 2027 ([BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184)).
+
+**Identifier State:** ALLOCATED — ACTIVE (PR #264 merged).
+
+**Current Document Lifecycle State:** CANONICAL v1.0 upon merge of the Owner-approved promotion.
+
+**Allocation Evidence:** CONTENT-OS-ALLOC-043 in Registration Record v1.35 (unchanged historical allocation evidence).
+
+**Next available sequence remains:** `DIUA-DIC-000044`.
+
+**Scope:** lifecycle synchronization only; no change to allocation, object class, namespace, or publication authority.

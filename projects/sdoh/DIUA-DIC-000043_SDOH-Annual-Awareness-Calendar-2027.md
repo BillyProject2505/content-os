@@ -6,8 +6,8 @@ system: "Content OS → Satu Dosis Obat Hati (SDOH)"
 owner: "[OPERATIONAL DEFAULT] Document creator under SDOH Project Architecture §0"
 related_issue: "BUS-184"
 universal_identifier: "DIUA-DIC-000043"
-version: "0.1"
-status: "DRAFT"
+version: "1.0"
+status: "CANONICAL"
 depends_on:
   - id: "DIUA-DIC-000007"
     name: "Satu Dosis Obat Hati — Project Architecture"
@@ -23,10 +23,10 @@ depends_on:
     status: "CANONICAL"
 source_representation:
   platform: "GitHub"
-  locator: "https://github.com/BillyProject2505/content-os/pull/264"
+  locator: "https://github.com/BillyProject2505/content-os/blob/main/projects/sdoh/DIUA-DIC-000043_SDOH-Annual-Awareness-Calendar-2027.md"
 representation_profile: "DIUA-DIC-000026@1.3"
 ---
-# SDOH Annual Awareness Calendar 2027 — v0.1
+# SDOH Annual Awareness Calendar 2027 — v1.0
 
 ## Document Identity
 
@@ -38,12 +38,12 @@ representation_profile: "DIUA-DIC-000026@1.3"
 | System | Content OS → Satu Dosis Obat Hati (SDOH) |
 | Owner | [OPERATIONAL DEFAULT] Document creator under SDOH Project Architecture §0 |
 | Related Issue | [BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184) |
-| Universal Identifier | `DIUA-DIC-000043` — proposed allocation CONTENT-OS-ALLOC-043 in this PR, effective only on merge |
-| Version | 0.1 |
-| Status | DRAFT — Owner-approved editorial direction, no canonical promotion or publication authorization |
+| Universal Identifier | `DIUA-DIC-000043` — ALLOCATED — ACTIVE per CONTENT-OS-ALLOC-043; PR #264 merged 2026-12-01 |
+| Version | 1.0 |
+| Status | CANONICAL — Owner-approved annual editorial baseline; not publication authorization |
 | Depends On | Project Architecture v1.13 CANONICAL; Production SOP v1.45 CANONICAL; QA Document v1.36 CANONICAL |
 
-Validated 2026-12-01; Asia/Makassar. Owner-approved editorial direction; annual planning baseline proposed for review/merge. NOT publication authorization. No Content IDs, production dispatch, scheduler changes or auto-publishing.
+Validated 2026-12-01; Asia/Makassar. Owner-approved annual editorial baseline; canonical lifecycle effective on merge of the promotion PR. NOT publication authorization. No Content IDs, production dispatch, scheduler changes or auto-publishing.
 
 ## Monthly editorial baseline
 
@@ -104,4 +104,8 @@ Use existing SDOH Production SOP (DIUA-DIC-000008), QA Document (DIUA-DIC-000010
 
 ## Authority and execution
 
-GitHub annual planning baseline (this file; proposed until merged); Linear execution tracking and live registers; Drive reference mirror; Calendar all-day awareness markers only (transparent, no reminders, no guests, no recurrence, no publishing times). Calendar markers are not content slots. Reconcile existing markers before writes. Do not change production SOP, QA, assets, runtime or release configuration. Before each month: refresh source dates/themes and source evidence; plan within capacity; compare live registers; Owner monthly approval; existing copy/visual gates; separate publication authorization. January 2027 editorial planning is the next phase, not authorized production.
+GitHub annual planning baseline (this file; canonical on main after merge); Linear execution tracking and live registers; Drive reference mirror; Calendar all-day awareness markers only (transparent, no reminders, no guests, no recurrence, no publishing times). Calendar markers are not content slots. Reconcile existing markers before writes. Do not change production SOP, QA, assets, runtime or release configuration. Before each month: refresh source dates/themes and source evidence; plan within capacity; compare live registers; Owner monthly approval; existing copy/visual gates; separate publication authorization. January 2027 editorial planning is the next phase, not authorized production.
+
+## Change record — v1.0 — 2026-12-01
+
+Owner explicitly approved v0.1 as annual editorial baseline and authorized canonical promotion. Scope: lifecycle promotion only; monthly topics, 23 verified awareness rows, provisional research backlog, editorial limits and Save-First principles are unchanged. No content IDs, monthly approval, production, publication or scheduler authorization. Registration established by CONTENT-OS-ALLOC-043 and PR #264 (merge a88319887d120310da53bf4b2a8637de04bdc318).
