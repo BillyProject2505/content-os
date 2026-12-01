@@ -348,6 +348,7 @@ try {
     "carousel-manifest.mjs", "validate-carousel-review-package.mjs",
     "model-generation-contract.mjs", "editorial-quality-gate.mjs",
     "wad2026-save-first-gate.mjs", // Approved pilot-only offline editorial gate.
+    "christmas2026-save-first-gate.mjs", // Approved Christmas offline editorial gate; same closure isolation checks.
   ]);
   const closure = new Set();
   const visit = (name) => {
