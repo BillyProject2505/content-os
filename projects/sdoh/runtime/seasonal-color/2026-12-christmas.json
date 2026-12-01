@@ -19,10 +19,59 @@
   },
   "activation": {
     "mode": "EXPLICIT_CONTENT_BINDING_REQUIRED",
-    "runtime_integration_enabled": false,
-    "content_bindings": [],
-    "content_ids_allocated": false,
-    "editorial_approved": false,
+    "runtime_integration_enabled": true,
+    "content_bindings": [
+      {
+        "content_id": "SDOH-SAGE-CAR-0026",
+        "theme": "SAGE",
+        "publication_date": "2026-12-15",
+        "copy_fingerprint": "1a4af4e10f28226256b9f62ee022561fa59f5482e688c95c17d2ff62b305b227"
+      },
+      {
+        "content_id": "SDOH-BURGUNDY-CAR-0027",
+        "theme": "BURGUNDY",
+        "publication_date": "2026-12-17",
+        "copy_fingerprint": "e3becd34b6e5b181a2ef36afa75adadfea31671f8cfa819513e477e91346562b"
+      },
+      {
+        "content_id": "SDOH-SAGE-CAR-0027",
+        "theme": "SAGE",
+        "publication_date": "2026-12-18",
+        "copy_fingerprint": "ca77291d04348e7f71670565690800cf529ad80e2139dc2080c31d5c6fb8f94c"
+      },
+      {
+        "content_id": "SDOH-BURGUNDY-CAR-0028",
+        "theme": "BURGUNDY",
+        "publication_date": "2026-12-20",
+        "copy_fingerprint": "f8dd4fe57a151835f465965aec2f719cf6554912c373814b23ec006aab163ba7"
+      },
+      {
+        "content_id": "SDOH-SAGE-CAR-0028",
+        "theme": "SAGE",
+        "publication_date": "2026-12-22",
+        "copy_fingerprint": "b382cdf96d8cd26a4075b19b247b7512758b2eca05a617e6a7db0feb9d86cd7a"
+      },
+      {
+        "content_id": "SDOH-BURGUNDY-CAR-0029",
+        "theme": "BURGUNDY",
+        "publication_date": "2026-12-24",
+        "copy_fingerprint": "1ae9a9e33aaa801439ef8f8a1d12f47ad63dfd043ea9d20d74f1807089807ed5"
+      },
+      {
+        "content_id": "SDOH-SAGE-CAR-0029",
+        "theme": "SAGE",
+        "publication_date": "2026-12-25",
+        "copy_fingerprint": "46adcd3750b9b248e0605725637933fd7694826b5851d493dec7d6084a290486"
+      },
+      {
+        "content_id": "SDOH-BURGUNDY-CAR-0030",
+        "theme": "BURGUNDY",
+        "publication_date": "2026-12-27",
+        "copy_fingerprint": "1db0d3c86cf41d885765fd6501ee90fd8757de79b024dd3d06e9528db0339c11"
+      }
+    ],
+    "content_ids_allocated": true,
+    "editorial_approved": true,
     "publication_authorized": false,
     "scheduling_authorized": false
   },
@@ -123,5 +172,5 @@
     "permanent palette outside this campaign",
     "existing editorial, visual, QA and publication gates"
   ],
-  "runtime_boundary": "Configuration is canonical visual authority, not an executable route. Existing seasonal adapter is WAD2026-specific. Before production implement a narrow checksum-gated Christmas route with explicit approved-copy binding and verify output against the reviewed v0.2 reference covers; do not route through WAD2026 or weaken gates. Do not allocate IDs until editorial approval. Reels and Poster not validated. No publishing, scheduling, workflow dispatch or queue mutation."
+  "runtime_boundary": "Explicit eight-copy bindings only; date is editorial eligibility, not an active publication schedule. Review rendering authorized; no media approval, publication or scheduling. Reels/Poster not validated."
 }
