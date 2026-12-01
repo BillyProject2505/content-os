@@ -66,7 +66,9 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
     assert(Array.isArray(plan.expression_route) && plan.expression_route.length === 5 && plan.expression_route.some(id=>id!==null) && plan.expression_route.every(id=>id===null || (typeof id==="string" && Object.hasOwn(expressions.expressions,id))), contentId+" invalid expression route");
   }
   if(plan.seasonal !== undefined) {
-    assert(plan.seasonal?.campaign==="WAD2026" && typeof plan.seasonal.publication_date==="string" && /^2026-12-(0[1-9]|1[0-4])$/.test(plan.seasonal.publication_date),contentId+" invalid WAD2026 binding");
+    const seasonal=plan.seasonal;
+    const valid=seasonal.campaign==="CHRISTMAS2026" ? /^2026-12-(1[5-9]|2[0-8])$/.test(seasonal.publication_date) : seasonal.campaign==="WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(seasonal.publication_date);
+    assert(typeof seasonal.publication_date==="string" && valid,contentId+" invalid seasonal binding");
   }
   if (plan.wad_line_wrap_overrides !== undefined) {
     assert(plan.seasonal?.campaign==="WAD2026",contentId+" WAD override outside campaign");
