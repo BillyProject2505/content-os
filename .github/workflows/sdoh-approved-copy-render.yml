@@ -13,18 +13,20 @@ name: SDOH approved-copy render (BUS-160 Production Path)
 # Manual-only modes:
 #   SINGLE                  -> one approved content item
 #   OCTOBER_REMAINING_BATCH -> repository-pinned 16-item review batch
+#   CHRISTMAS2026_REVIEW_BATCH -> eight explicitly bound Christmas review items
 
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Render one item or the pinned remaining-October review batch
+        description: Render one item or a pinned review batch
         required: true
         default: SINGLE
         type: choice
         options:
           - SINGLE
           - OCTOBER_REMAINING_BATCH
+          - CHRISTMAS2026_REVIEW_BATCH
       content_id:
         description: SINGLE mode only; COPY_APPROVED content ID
         required: false
@@ -82,6 +84,30 @@ jobs:
             ' "$batch" >/dev/null
             echo "matrix=$(jq -c '{include:.items}' "$batch")" >> "$GITHUB_OUTPUT"
             echo "Manual batch render plan PASS"
+            exit 0
+          fi
+
+          if [ "$MODE" = "CHRISTMAS2026_REVIEW_BATCH" ]; then
+            [[ "$CONFIRMATION" == "RENDER_UNAPPROVED_REVIEW_BATCH" ]]
+            [[ -z "$CONTENT_ID" && -z "$EXPECTED_COPY_FINGERPRINT" ]]
+            cfg="projects/sdoh/runtime/seasonal-color/2026-12-christmas.json"
+            jq -e '
+              .campaign == "CHRISTMAS2026" and
+              .status == "OWNER_APPROVED_CANONICAL_SEASONAL" and
+              (.activation | .mode == "EXPLICIT_CONTENT_BINDING_REQUIRED" and
+                .runtime_integration_enabled == true and .editorial_approved == true and
+                .content_ids_allocated == true and .publication_authorized == false and
+                .scheduling_authorized == false and
+                (.content_bindings | length) == 8 and
+                ([.content_bindings[].content_id] | unique | length) == 8 and
+                ([.content_bindings[] | select(.theme == "SAGE")] | length) == 4 and
+                ([.content_bindings[] | select(.theme == "BURGUNDY")] | length) == 4 and
+                ([.content_bindings[] | (.content_id | test("^SDOH-(SAGE|BURGUNDY)-CAR-[0-9]{4}$")) and
+                   (.copy_fingerprint | test("^[0-9a-f]{64}$")) and
+                   (.publication_date | test("^2026-12-(1[5-9]|2[0-8])$"))] | all))
+            ' "$cfg" >/dev/null
+            echo "matrix=$(jq -c '{include:[.activation.content_bindings[] | {content_id,expected_copy_fingerprint:.copy_fingerprint}]}' "$cfg")" >> "$GITHUB_OUTPUT"
+            echo "Christmas review-only batch plan PASS"
             exit 0
           fi
 

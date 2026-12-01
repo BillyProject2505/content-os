@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0029",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "sebelum menyambut orang lain, siapkan ruang yang menghormati mereka"
+    },
+    {
+      "slide": 2,
+      "copy": "beri pilihan untuk ikut atau tidak ikut tanpa mempermalukan"
+    },
+    {
+      "slide": 3,
+      "copy": "jangan jadikan status hubungan atau kehidupan pribadi bahan interogasi"
+    },
+    {
+      "slide": 4,
+      "copy": "minta izin sebelum mengunggah foto atau cerita tentang mereka"
+    },
+    {
+      "slide": 5,
+      "copy": "kehangatan juga berarti menghormati pilihan orang yang hadir"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Keramaian bukan ukuran apakah sebuah pertemuan terasa nyaman. Sebagai tuan rumah, kita dapat membuat perubahan kecil: memberi pilihan, menjaga privasi, dan tidak menuntut semua orang memiliki pengalaman atau keyakinan yang sama.",
+    "Jika seseorang memilih tidak hadir, tetap hormati keputusannya. Undangan tidak harus menjadi kewajiban.",
+    "Simpan sebagai pengingat sebelum menerima tamu atau mengadakan pertemuan.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "ruang yang menghormati"
+        ],
+        [
+          "tanpa mempermalukan"
+        ],
+        [
+          "bahan interogasi"
+        ],
+        [
+          "minta izin"
+        ],
+        [
+          "menghormati pilihan"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "ruang yang menghormati"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "tanpa mempermalukan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "bahan interogasi"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "minta izin"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "menghormati pilihan"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "1ae9a9e33aaa801439ef8f8a1d12f47ad63dfd043ea9d20d74f1807089807ed5"
+}

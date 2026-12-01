@@ -9,7 +9,7 @@
 // BEFORE a manifest or snapshot is written (FAIL CLOSED -> return to editorial
 // review). Approved copy is never rewritten, shortened, expanded or regenerated.
 import fs from "node:fs";
-import { assertSaveFirstGate } from "./wad2026-save-first-gate.mjs";
+import { assertSaveFirstGate } from "./christmas2026-save-first-gate.mjs";
 import path from "node:path";
 import {
   assertManifestMatchesCopy,

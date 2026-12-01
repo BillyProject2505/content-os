@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0029",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "saat melihat foto natal orang lain membuatmu merasa tertinggal"
+    },
+    {
+      "slide": 2,
+      "copy": "ingat, satu foto tidak memperlihatkan seluruh kehidupan seseorang"
+    },
+    {
+      "slide": 3,
+      "copy": "perhatikan apa yang sebenarnya kamu rindukan dari foto itu"
+    },
+    {
+      "slide": 4,
+      "copy": "jika melihat unggahan terasa memberatkan, ambil jeda yang nyaman"
+    },
+    {
+      "slide": 5,
+      "copy": "pilih satu hal bermakna yang bisa kamu jalani hari ini"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Unggahan orang lain dapat memicu perbandingan, terutama ketika kita sedang mengharapkan sesuatu yang belum tersedia. Kita tidak perlu menganggap kebahagiaan mereka palsu untuk mengakui bahwa satu unggahan bukan gambaran utuh hidup mereka.",
+    "Jika bermedia sosial terasa menguras energi, kamu boleh membatasi paparan dan memilih kegiatan yang sesuai kebutuhanmu.",
+    "Simpan untuk saat melihat unggahan orang lain membuatmu sulit menghargai harimu sendiri.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "foto natal orang lain"
+        ],
+        [
+          "seluruh kehidupan"
+        ],
+        [
+          "sebenarnya kamu rindukan"
+        ],
+        [
+          "ambil jeda"
+        ],
+        [
+          "satu hal bermakna"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "foto natal orang lain"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "seluruh kehidupan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "sebenarnya kamu rindukan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "ambil jeda"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "satu hal bermakna"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "46adcd3750b9b248e0605725637933fd7694826b5851d493dec7d6084a290486"
+}

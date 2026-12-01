@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0027",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "sebelum datang ke pertemuan keluarga, siapkan rencana untuk dirimu"
+    },
+    {
+      "slide": 2,
+      "copy": "pilih seseorang yang bisa kamu hubungi bila mulai tidak nyaman"
+    },
+    {
+      "slide": 3,
+      "copy": "jika memungkinkan, siapkan cara pulang yang aman"
+    },
+    {
+      "slide": 4,
+      "copy": "tentukan kapan kamu perlu menjauh dari percakapan yang menyakitkan"
+    },
+    {
+      "slide": 5,
+      "copy": "bila hadir tidak aman, kamu boleh mencari pilihan lain"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Rindu keluarga dan takut menghadapi pertemuan bisa hadir bersamaan. Tidak semua orang memiliki kebebasan untuk pergi atau menolak undangan. Sesuaikan rencana dengan keadaanmu, terutama jika kamu bergantung pada orang lain.",
+    "Jika memungkinkan, sepakati cara meminta bantuan dengan orang yang kamu percaya. Keselamatan lebih penting daripada memenangkan perdebatan.",
+    "Simpan sebelum menghadiri pertemuan yang membuatmu khawatir.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "pertemuan keluarga"
+        ],
+        [
+          "bisa kamu hubungi"
+        ],
+        [
+          "cara pulang yang aman"
+        ],
+        [
+          "percakapan yang menyakitkan"
+        ],
+        [
+          "mencari pilihan lain"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "pertemuan keluarga"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "bisa kamu hubungi"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "cara pulang yang aman"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "percakapan yang menyakitkan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "mencari pilihan lain"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "e3becd34b6e5b181a2ef36afa75adadfea31671f8cfa819513e477e91346562b"
+}

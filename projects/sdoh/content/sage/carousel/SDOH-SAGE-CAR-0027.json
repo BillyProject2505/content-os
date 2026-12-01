@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0027",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "natal tidak harus membuatmu mengorbankan kebutuhan sehari-hari"
+    },
+    {
+      "slide": 2,
+      "copy": "sisihkan dulu biaya kebutuhan yang tidak bisa ditunda"
+    },
+    {
+      "slide": 3,
+      "copy": "tentukan jumlah yang sanggup kamu keluarkan untuk perayaan"
+    },
+    {
+      "slide": 4,
+      "copy": "pilih bentuk perhatian yang tidak memberatkan keuanganmu"
+    },
+    {
+      "slide": 5,
+      "copy": "kasih tidak perlu dibuktikan lewat harga hadiah"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Di tengah tradisi memberi, ada tekanan untuk mengikuti kemampuan orang lain. Kamu dapat memilih ucapan, waktu bersama, atau bantuan sederhana jika membeli hadiah bukan pilihan yang realistis.",
+    "Tidak semua beban finansial selesai dengan membuat anggaran. Panduan kecil ini hanya membantu memilih sejauh yang berada dalam kendalimu.",
+    "Simpan sebelum menentukan pengeluaran untuk perayaan berikutnya.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "kebutuhan sehari-hari"
+        ],
+        [
+          "biaya kebutuhan"
+        ],
+        [
+          "jumlah yang sanggup"
+        ],
+        [
+          "tidak memberatkan"
+        ],
+        [
+          "harga hadiah"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "kebutuhan sehari-hari"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "biaya kebutuhan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "jumlah yang sanggup"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "tidak memberatkan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "harga hadiah"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "ca77291d04348e7f71670565690800cf529ad80e2139dc2080c31d5c6fb8f94c"
+}

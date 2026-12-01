@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0026",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "saat natal terasa berbeda, tanyakan tiga hal ini pada dirimu"
+    },
+    {
+      "slide": 2,
+      "copy": "apa yang sebenarnya sedang kurasakan hari ini?"
+    },
+    {
+      "slide": 3,
+      "copy": "apa yang sedang kubutuhkan, bukan yang diharapkan orang lain?"
+    },
+    {
+      "slide": 4,
+      "copy": "langkah kecil apa yang sanggup kulakukan sekarang?"
+    },
+    {
+      "slide": 5,
+      "copy": "kamu boleh menjawabnya tanpa harus terlihat bahagia"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Suasana meriah tidak selalu sejalan dengan keadaan hati. Memberi nama pada perasaan dan mengenali kebutuhan dapat menjadi awal untuk merawat diri, tanpa menuntut emosi itu segera berubah.",
+    "Jika jawabannya belum jelas, tidak apa-apa. Kamu bisa menuliskan satu kata atau kembali pada pertanyaan ini nanti.",
+    "Simpan untuk hari ketika suasana di sekitarmu berbeda dari yang kamu rasakan.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "natal terasa berbeda"
+        ],
+        [
+          "sedang kurasakan"
+        ],
+        [
+          "sedang kubutuhkan"
+        ],
+        [
+          "langkah kecil"
+        ],
+        [
+          "terlihat bahagia"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "natal terasa berbeda"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "sedang kurasakan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "sedang kubutuhkan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "langkah kecil"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "terlihat bahagia"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "1a4af4e10f28226256b9f62ee022561fa59f5482e688c95c17d2ff62b305b227"
+}

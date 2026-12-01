@@ -1,0 +1,41 @@
+{
+  "campaign": "CHRISTMAS2026",
+  "date": "2026-12-01",
+  "status": "REGISTER_LEVEL_DUPLICATION_PASS",
+  "approved_draft_blob": "4dd604dfd99ba1f804e3b80cc3d9997d7484adf6",
+  "readback": {
+    "run_id": 46575299653,
+    "temporary_pr": 263,
+    "pr_closed_without_merge": true,
+    "documents": [
+      {
+        "theme": "SAGE",
+        "updated_at": "2026-11-25T01:32:06.715Z",
+        "material_rows": 21,
+        "sha256": "7515116c8c78722c79af9c5c6dc89e3ac26198a596985a804e8d48a55eeedef0"
+      },
+      {
+        "theme": "BURGUNDY",
+        "updated_at": "2026-11-22T12:35:20.445Z",
+        "material_rows": 22,
+        "sha256": "1f70f38ebb64be5fad057b4c447ac260dc611d6787b7644878d9ce6302bff98c"
+      }
+    ]
+  },
+  "scope": "Both complete live register bodies, all 43 material rows including draft/canceled/scheduled, prior November/WAD 100 unique slides, seven nearest issue bodies. External linked historic copies not all independently retrieved.",
+  "exact_slide_matches": 0,
+  "slides_checked": 40,
+  "semantic_review": "All eight reuse functions distinct; no revision required",
+  "proposed_ids": [
+    "SDOH-SAGE-CAR-0026",
+    "SDOH-BURGUNDY-CAR-0027",
+    "SDOH-SAGE-CAR-0027",
+    "SDOH-BURGUNDY-CAR-0028",
+    "SDOH-SAGE-CAR-0028",
+    "SDOH-BURGUNDY-CAR-0029",
+    "SDOH-SAGE-CAR-0029",
+    "SDOH-BURGUNDY-CAR-0030"
+  ],
+  "id_preflight": "Eight exact main copy paths absent, no matching Linear issue title in complete project listing, no matching renderer authority plan, WAD reservations respected; allocation not yet sealed",
+  "publication_authorized": false
+}

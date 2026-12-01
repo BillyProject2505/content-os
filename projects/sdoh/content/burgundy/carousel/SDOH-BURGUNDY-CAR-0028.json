@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-BURGUNDY-CAR-0028",
+  "status": "COPY_APPROVED",
+  "theme": "BURGUNDY",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "jika pulang bukan pilihan, kamu boleh mencari ruang untuk terhubung"
+    },
+    {
+      "slide": 2,
+      "copy": "siapa yang membuatmu merasa dihormati tanpa harus berpura-pura?"
+    },
+    {
+      "slide": 3,
+      "copy": "adakah teman atau komunitas yang cukup aman untuk dihubungi?"
+    },
+    {
+      "slide": 4,
+      "copy": "pilih satu bentuk kebersamaan yang terasa nyaman bagimu"
+    },
+    {
+      "slide": 5,
+      "copy": "jika belum menemukan ruang itu, kamu tidak perlu memaksakan kedekatan"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Ada yang merayakan bersama keluarga, teman, komunitas, atau sendiri. Kualitas hubungan lebih penting daripada memenuhi gambaran tentang bagaimana Natal seharusnya terlihat.",
+    "Kamu boleh mulai dari pesan sederhana kepada orang tepercaya. Bila belum ada orang yang aman untuk dihubungi, pertimbangkan ruang komunitas atau dukungan profesional yang menghormati privasimu.",
+    "Simpan ketika kamu perlu memikirkan kembali siapa yang dapat menjadi ruang dukunganmu.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "pulang bukan pilihan"
+        ],
+        [
+          "merasa dihormati"
+        ],
+        [
+          "teman atau komunitas"
+        ],
+        [
+          "bentuk kebersamaan"
+        ],
+        [
+          "memaksakan kedekatan"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "pulang bukan pilihan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "merasa dihormati"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "teman atau komunitas"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "bentuk kebersamaan"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "memaksakan kedekatan"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "f8dd4fe57a151835f465965aec2f719cf6554912c373814b23ec006aab163ba7"
+}

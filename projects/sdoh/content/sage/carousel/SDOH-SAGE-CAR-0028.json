@@ -1,0 +1,140 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0028",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "jika natal membawa rindu pada seseorang yang telah pergi"
+    },
+    {
+      "slide": 2,
+      "copy": "kamu boleh mengenangnya lewat lagu atau cerita yang berarti"
+    },
+    {
+      "slide": 3,
+      "copy": "kamu boleh memilih satu tradisi kecil yang ingin dipertahankan"
+    },
+    {
+      "slide": 4,
+      "copy": "kamu juga boleh melewati tradisi yang terasa terlalu berat"
+    },
+    {
+      "slide": 5,
+      "copy": "hari ini, beri ruang untuk rindu tanpa memaksa diri merayakan"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "Hari istimewa dapat terasa berbeda setelah kehilangan. Mengenang seseorang tidak harus dilakukan dengan cara yang sama setiap tahun. Ada yang merasa nyaman berbagi kenangan, ada yang memilih waktu sendiri.",
+    "Jika duka terasa sangat berat atau mengganggu keseharian, kamu boleh meminta bantuan dari orang tepercaya atau tenaga profesional.",
+    "Simpan untuk hari istimewa yang kembali membawa rindu.",
+    "A Season of Gentle Hope"
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "rindu pada seseorang"
+        ],
+        [
+          "lagu atau cerita"
+        ],
+        [
+          "tradisi kecil"
+        ],
+        [
+          "tradisi yang terasa terlalu berat"
+        ],
+        [
+          "tanpa memaksa diri"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "max_words_per_slide": [
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "min_total_slide_words": 35,
+      "min_unique_slide_content_words": 25,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "rindu pada seseorang"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "lagu atau cerita"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "tradisi kecil"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "tradisi yang terasa terlalu berat"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "tanpa memaksa diri"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "b382cdf96d8cd26a4075b19b247b7512758b2eca05a617e6a7db0feb9d86cd7a"
+}
