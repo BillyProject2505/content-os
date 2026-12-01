@@ -9,7 +9,7 @@ universal_identifier: null
 identifier_exemption:
   status: "EXPLICIT_SOURCE_EXEMPTION"
   basis: "Not applicable — this document is the registry itself, not a registered entry. A registry does not register itself (per UNIR-CORE-001 §5, Registered Construct Boundary)."
-version: "1.50"
+version: "1.52"
 status: "CANONICAL"
 depends_on:
   - id: "DIUA-DIC-000003"
@@ -26,7 +26,7 @@ depends_on:
     status: "CANONICAL"
   - id: null
     name: "Content OS — Universal Identifier Registration Record"
-    version: "1.34"
+    version: "1.35"
     status: "CANONICAL"
 source_representation:
   platform: "Linear"
@@ -41,13 +41,13 @@ representation_profile: "DIUA-DIC-000026@1.3"
 | -- | -- |
 | Document Name | Content OS — Universal Identifier Registry |
 | Document Class | System-Level Registry Document |
-| Version | 1.50 |
-| Status | **CANONICAL** — v1.50 synchronizes the Universal Identifier Registration Record dependency to v1.34 after its governance dependency maintenance. Identifier assignment, allocation evidence, lifecycle state, and next-available sequence are unchanged. Previously v1.49. |
+| Version | 1.52 |
+| Status | **CANONICAL** — v1.52 synchronizes lifecycle of DIUA-DIC-000043 to CANONICAL v1.0 upon merge of the Owner-approved promotion; allocation and next sequence unchanged. |
 | Related Issue | [BUS-16](https://linear.app/bussiness-content-os/issue/BUS-16/universal-identifier-registry) — Universal Identifier Registry |
 | Owner | **\[OPERATIONAL DEFAULT\]** (Root Documentation Structure §5.1) Not yet formally assigned. Defaults to the document's creator (Billy Fernando Mende), per System Governance §4. |
 | Structural Classification | Tiered — Document Tier: System Level (Tier 1) |
 | Universal Identifier (UNIS/DIC) | Not applicable — this document is the registry itself, not a registered entry. A registry does not register itself (per UNIR-CORE-001 §5, Registered Construct Boundary). |
-| Depends On | Content OS — Root Documentation Structure (v2.5, CANONICAL — [BUS-12](../root/DIUA-DIC-000003_Content-OS-Root-Documentation-Structure.md) §3, §4.1, §4.2 — Representation Portability and adopted UNIS/UNIR/DNS-001 External Governing Standards), System Governance (v1.17, CANONICAL — [BUS-15](DIUA-DIC-000006_Content-OS-System-Governance.md) §6 — this document's change-control cycle), System Architecture (v1.16, CANONICAL — [BUS-14](DIUA-DIC-000005_Content-OS-System-Architecture.md) §4.3, System Knowledge & Registries), and Universal Identifier Registration Record (v1.34, CANONICAL — [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) §3, §4 — this Registry's §5 process requires an allocation act to be recorded in [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) before this Registry's current-state table (§4) is updated; [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) is the evidence source for this document's allocations). This document is the demonstrated-need instance of §4.3. **External Governing Standard:** UNIR-CORE-001 v1.2 (external, reference material) — adopted narrowly for registry schema/structure (its six-Core model: SCH/OCM/IDM/NSM/LSM/GRP), per Root Level Architecture §8 point 5. |
+| Depends On | Content OS — Root Documentation Structure (v2.5, CANONICAL — [BUS-12](../root/DIUA-DIC-000003_Content-OS-Root-Documentation-Structure.md) §3, §4.1, §4.2 — Representation Portability and adopted UNIS/UNIR/DNS-001 External Governing Standards), System Governance (v1.17, CANONICAL — [BUS-15](DIUA-DIC-000006_Content-OS-System-Governance.md) §6 — this document's change-control cycle), System Architecture (v1.16, CANONICAL — [BUS-14](DIUA-DIC-000005_Content-OS-System-Architecture.md) §4.3, System Knowledge & Registries), and Universal Identifier Registration Record (v1.35, CANONICAL — [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) §3, §4 — this Registry's §5 process requires an allocation act to be recorded in [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) before this Registry's current-state table (§4) is updated; [BUS-17](Content-OS-Universal-Identifier-Registration-Record.md) is the evidence source for this document's allocations). This document is the demonstrated-need instance of §4.3. **External Governing Standard:** UNIR-CORE-001 v1.2 (external, reference material) — adopted narrowly for registry schema/structure (its six-Core model: SCH/OCM/IDM/NSM/LSM/GRP), per Root Level Architecture §8 point 5. |
 
 ---
 
@@ -830,3 +830,46 @@ System Governance dependency is synchronized from v1.14 to **v1.15 CANONICAL**. 
 * Universal Identifier Registration Record dependency: v1.33 → **v1.34 CANONICAL**.
 * No identifier assignment, lifecycle state, allocation evidence, or next-available sequence changed.
 * **Next Available:** `DIUA-DIC-000043`.
+
+---
+
+## Current Registry Addendum — v1.51 — 2026-12-01
+
+### DIUA-DIC-000043
+
+**Canonical Name:** SDOH — Annual Awareness Calendar 2027
+
+**Object Class:** Domain/Project-Level Editorial Planning Document
+
+**Structural Classification:** Tiered — Domain/Project (Tier 2) — Satu Dosis Obat Hati
+
+**Related Issue:** [BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184)
+
+**Identifier State:** ALLOCATED — ACTIVE upon merge of PR #264
+
+**Target Document State:** DRAFT v0.1
+
+**Allocation Evidence:** CONTENT-OS-ALLOC-043 in Universal Identifier Registration Record v1.35
+
+**Next Available:** `DIUA-DIC-000044` (effective on merge)
+
+**Canonicality Note:** Allocation establishes identity only. No change to namespace rules, architecture, runtime or publication authority.
+
+
+---
+
+## Lifecycle Synchronization Addendum — v1.52 — 2026-12-01
+
+### DIUA-DIC-000043
+
+**Registered Document:** SDOH — Annual Awareness Calendar 2027 ([BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184)).
+
+**Identifier State:** ALLOCATED — ACTIVE (PR #264 merged).
+
+**Current Document Lifecycle State:** CANONICAL v1.0 upon merge of the Owner-approved promotion.
+
+**Allocation Evidence:** CONTENT-OS-ALLOC-043 in Registration Record v1.35 (unchanged historical allocation evidence).
+
+**Next available sequence remains:** `DIUA-DIC-000044`.
+
+**Scope:** lifecycle synchronization only; no change to allocation, object class, namespace, or publication authority.

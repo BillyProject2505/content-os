@@ -9,7 +9,7 @@ universal_identifier: null
 identifier_exemption:
   status: "EXPLICIT_SOURCE_EXEMPTION"
   basis: "Not applicable — this document is the evidence record, not a registered entry."
-version: "1.34"
+version: "1.35"
 status: "CANONICAL"
 depends_on:
   - id: "DIUA-DIC-000003"
@@ -33,8 +33,8 @@ representation_profile: "DIUA-DIC-000026@1.3"
 | -- | -- |
 | Document Name | Content OS — Universal Identifier Registration Record |
 | Document Class | System-Level Registration Record Document |
-| Version | 1.34 |
-| Status | **CANONICAL** — v1.34 synchronizes the current System Governance dependency to v1.17 after the staged GitHub migration model was incorporated. Allocation acts and historical allocation evidence are unchanged. Previously v1.33. |
+| Version | 1.35 |
+| Status | **CANONICAL** — v1.35 records allocation CONTENT-OS-ALLOC-043 upon merge; prior v1.34 retained as history. |
 | Related Issue | [BUS-17](https://linear.app/bussiness-content-os/issue/BUS-17/universal-identifier-registration-record) — Universal Identifier Registration Record |
 | Owner | **\[OPERATIONAL DEFAULT\]** (Root Documentation Structure §5.1) Not yet formally assigned. Defaults to the document's creator (Billy Fernando Mende), per System Governance §4. |
 | Structural Classification | Tiered — Document Tier: System Level (Tier 1) |
@@ -589,3 +589,25 @@ Allocation establishes identity only. Registration remains governed by FSS-001 �
 * System Governance dependency: v1.15 → **v1.17 CANONICAL**.
 * Allocation acts are immutable historical evidence and were not rewritten.
 * No identifier allocation or next-sequence state changed.
+
+---
+
+## Allocation Act Addendum — v1.35 — 2026-12-01
+
+### CONTENT-OS-ALLOC-043 — DIUA-DIC-000043
+
+**Target:** SDOH — Annual Awareness Calendar 2027 ([BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184); [repository document](../projects/sdoh/DIUA-DIC-000043_SDOH-Annual-Awareness-Calendar-2027.md)).
+
+**Document Class:** Domain/Project-Level Editorial Planning Document
+
+**Structural Classification:** Tiered — Domain/Project (Tier 2) — Satu Dosis Obat Hati
+
+**Allocation Basis:** Persistent annual editorial planning authority across twelve monthly plans; REGISTERABLE GOVERNED DOCUMENT per Root Documentation Structure §10.1.1. The Owner approved the editorial direction and requested governance integration. Allocation uses the next available sequence under BUS-16 §5, not a new namespace or exemption.
+
+**Allocation Date:** 2026-12-01 (proposed in PR #264; effective on merge)
+
+**Allocation State:** ALLOCATED — ACTIVE upon merge
+
+**Target Document State at Allocation:** DRAFT v0.1
+
+**Canonicalization Effect:** None; annual plan canonical promotion remains a separate gate. No content IDs, production or publication authorized.
