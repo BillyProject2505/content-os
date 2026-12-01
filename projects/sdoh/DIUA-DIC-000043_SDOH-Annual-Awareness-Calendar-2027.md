@@ -1,4 +1,47 @@
+---
+document_name: "SDOH — Annual Awareness Calendar 2027"
+document_class: "Domain/Project-Level Editorial Planning Document"
+structural_classification: "Tiered — Document Tier: Domain/Project (Tier 2) — Satu Dosis Obat Hati"
+system: "Content OS → Satu Dosis Obat Hati (SDOH)"
+owner: "[OPERATIONAL DEFAULT] Document creator under SDOH Project Architecture §0"
+related_issue: "BUS-184"
+universal_identifier: "DIUA-DIC-000043"
+version: "0.1"
+status: "DRAFT"
+depends_on:
+  - id: "DIUA-DIC-000007"
+    name: "Satu Dosis Obat Hati — Project Architecture"
+    version: "1.13"
+    status: "CANONICAL"
+  - id: "DIUA-DIC-000008"
+    name: "Satu Dosis Obat Hati — Production SOP"
+    version: "1.45"
+    status: "CANONICAL"
+  - id: "DIUA-DIC-000010"
+    name: "Satu Dosis Obat Hati — QA Document"
+    version: "1.36"
+    status: "CANONICAL"
+source_representation:
+  platform: "GitHub"
+  locator: "https://github.com/BillyProject2505/content-os/pull/264"
+representation_profile: "DIUA-DIC-000026@1.3"
+---
 # SDOH Annual Awareness Calendar 2027 — v0.1
+
+## Document Identity
+
+| Field | Value |
+| -- | -- |
+| Document Name | SDOH — Annual Awareness Calendar 2027 |
+| Document Class | Domain/Project-Level Editorial Planning Document |
+| Structural Classification | Tiered — Document Tier: Domain/Project (Tier 2) — Satu Dosis Obat Hati |
+| System | Content OS → Satu Dosis Obat Hati (SDOH) |
+| Owner | [OPERATIONAL DEFAULT] Document creator under SDOH Project Architecture §0 |
+| Related Issue | [BUS-184](https://linear.app/bussiness-content-os/issue/BUS-184) |
+| Universal Identifier | `DIUA-DIC-000043` — proposed allocation CONTENT-OS-ALLOC-043 in this PR, effective only on merge |
+| Version | 0.1 |
+| Status | DRAFT — Owner-approved editorial direction, no canonical promotion or publication authorization |
+| Depends On | Project Architecture v1.13 CANONICAL; Production SOP v1.45 CANONICAL; QA Document v1.36 CANONICAL |
 
 Validated 2026-12-01; Asia/Makassar. Owner-approved editorial direction; annual planning baseline proposed for review/merge. NOT publication authorization. No Content IDs, production dispatch, scheduler changes or auto-publishing.
 
