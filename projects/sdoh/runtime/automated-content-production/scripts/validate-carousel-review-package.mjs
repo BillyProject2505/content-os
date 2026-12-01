@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { assertSaveFirstGate } from "./wad2026-save-first-gate.mjs";
+import { assertSaveFirstGate } from "./christmas2026-save-first-gate.mjs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import {
@@ -59,9 +59,10 @@ assert(report.outputs.length === 5, "Expected five render outputs");
 const expectedSeasonal=authority.content_visual_plans?.[manifest.content_id]?.seasonal ?? null;
 assert(JSON.stringify(manifest.seasonal ?? null)===JSON.stringify(expectedSeasonal),"Seasonal route mismatch");
 if (expectedSeasonal) {
-  const config=JSON.parse(fs.readFileSync(new URL("../../seasonal-color/2026-12-world-aids-day.json",import.meta.url),"utf8"));
-  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && expectedSeasonal.campaign==="WAD2026" &&
-    /^2026-12-(0[1-9]|1[0-4])$/.test(expectedSeasonal.publication_date),"Invalid seasonal authority");
+  const christmas=expectedSeasonal.campaign==="CHRISTMAS2026";
+  const config=JSON.parse(fs.readFileSync(new URL(christmas?"../../seasonal-color/2026-12-christmas.json":"../../seasonal-color/2026-12-world-aids-day.json",import.meta.url),"utf8"));
+  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && config.campaign===expectedSeasonal.campaign &&
+    (christmas?/^2026-12-(1[5-9]|2[0-8])$/:/^2026-12-(0[1-9]|1[0-4])$/).test(expectedSeasonal.publication_date),"Invalid seasonal authority");
   const bg=config.themes[manifest.theme];
   const evidence=report.seasonal;
   assert(evidence?.campaign===expectedSeasonal.campaign && evidence?.publication_date===expectedSeasonal.publication_date &&
