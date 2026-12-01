@@ -92,10 +92,14 @@ runs:
         fi
 
         if jq -e '.seasonal != null' "$MANIFEST" >/dev/null; then
-          wad="projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json"
+          campaign="$(jq -er '.seasonal.campaign' "$MANIFEST")"
+          case "$campaign" in
+            WAD2026) seasonal_cfg="projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json" ;;
+            CHRISTMAS2026) seasonal_cfg="projects/sdoh/runtime/seasonal-color/2026-12-christmas.json" ;;
+            *) echo "::error::Unsupported seasonal campaign"; exit 1 ;;
+          esac
           theme="$(jq -er '.theme | select(. == "SAGE" or . == "BURGUNDY")' "$MANIFEST")"
-          jq -e '.seasonal.campaign == "WAD2026"' "$MANIFEST" >/dev/null
-          download_drive "$(jq -er --arg t "$theme" '.themes[$t].drive_file_id' "$wad")" "$root/wad-background.png" "$(jq -er --arg t "$theme" '.themes[$t].sha256' "$wad")" "WAD2026 background"
+          download_drive "$(jq -er --arg t "$theme" '.themes[$t].drive_file_id' "$seasonal_cfg")" "$root/seasonal-background.png" "$(jq -er --arg t "$theme" '.themes[$t].sha256' "$seasonal_cfg")" "$campaign background"
         fi
 
         mkdir -p "$root/renderer"
@@ -177,7 +181,12 @@ runs:
         mkdir -p "$OUT_DIR"
         seasonal_args=()
         if jq -e '.seasonal != null' "$MANIFEST" >/dev/null; then
-          seasonal_args=(--seasonal-config projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json --seasonal-background "$root/wad-background.png")
+          case "$(jq -er '.seasonal.campaign' "$MANIFEST")" in
+            WAD2026) seasonal_cfg="projects/sdoh/runtime/seasonal-color/2026-12-world-aids-day.json" ;;
+            CHRISTMAS2026) seasonal_cfg="projects/sdoh/runtime/seasonal-color/2026-12-christmas.json" ;;
+            *) echo "::error::Unsupported seasonal campaign"; exit 1 ;;
+          esac
+          seasonal_args=(--seasonal-config "$seasonal_cfg" --seasonal-background "$root/seasonal-background.png")
         fi
         if jq -e '(.seasonal != null) or any(.slides[]; .character.expression_id != null)' "$MANIFEST" >/dev/null; then
           python projects/sdoh/runtime/automated-content-production/scripts/render-with-expressions.py \
