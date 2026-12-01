@@ -93,8 +93,10 @@ function assertVisualPlan(plan, label) {
   )) throw new Error(label + " invalid expression route");
   if (plan.seasonal !== undefined) {
     const date=plan.seasonal?.publication_date;
-    if (plan.seasonal?.campaign !== "WAD2026" || typeof date !== "string" ||
-        !/^2026-12-(0[1-9]|1[0-4])$/.test(date)) throw new Error(label + " invalid WAD2026 binding");
+    const valid = plan.seasonal?.campaign === "CHRISTMAS2026"
+      ? /^2026-12-(1[5-9]|2[0-8])$/.test(date)
+      : plan.seasonal?.campaign === "WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(date);
+    if (typeof date !== "string" || !valid) throw new Error(label + " invalid WAD2026 binding or Christmas binding");
   }
   if (plan.wad_line_wrap_overrides !== undefined) {
     const entries=Object.entries(plan.wad_line_wrap_overrides ?? {});
