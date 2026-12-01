@@ -14,7 +14,7 @@
   "content_ids_allocated": true,
   "publication_authorized": false,
   "scheduling_authorized": false,
-  "render_authorized": false,
+  "render_authorized": true,
   "sources": {
     "SAVE": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003251647",
     "HOLIDAY": "https://www.psychiatry.org/news-room/apa-blogs/seven-ways-to-cope-with-holiday-stress",
@@ -47,7 +47,7 @@
   "strategy": {
     "name": "SAVE_FIRST",
     "version": "1.0",
-    "status": "PROPOSED_EXTENSION_WAD_PILOT",
+    "status": "OWNER_APPROVED",
     "mechanisms": "Distinct reuse contexts and practical tools; test as hypotheses, not proven predictors",
     "primary_kpi": "saves / accounts reached * 100",
     "secondary_kpi": "shares / accounts reached * 100",
@@ -68,10 +68,11 @@
       "contextual_save_cta",
       "non_exploitative_safe_content"
     ],
-    "status": "DRAFT_SELF_REVIEW_ONLY",
+    "status": "OWNER_APPROVED_FINGERPRINT_BOUND",
     "owner_approval_required": true,
     "fingerprint_binding_required_after_approval": true,
-    "runtime_gate": "WAD gate is campaign-specific; not invoked or changed in this draft"
+    "runtime_gate": "Christmas-specific Save-First gate; existing WAD gate retained",
+    "version": "1.0"
   },
   "caption_furniture": {
     "signature": "satu dosis obat hati",
