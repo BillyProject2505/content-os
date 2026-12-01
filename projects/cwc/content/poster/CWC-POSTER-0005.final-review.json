@@ -1,0 +1,424 @@
+{
+  "content_item_id": "CWC-POSTER-0005",
+  "issue": "BUS-183",
+  "date": "2026-12-01",
+  "timezone": "Asia/Makassar",
+  "scope": "Stage reconciliation and final review. No retrospective gate dates, no release authorization.",
+  "dependencies": {
+    "workflow": "1.22",
+    "qa": "1.32",
+    "format": "FORMAT-POSTER@1.6",
+    "cpb": "2.23",
+    "car": "1.18",
+    "cab": "1.36",
+    "crs": "1.23"
+  },
+  "stages": {
+    "STG01_STG02": {
+      "result": "PASS",
+      "evidence": "Register v1.47 / PR #259 and BUS-183; original Owner request; content brief and D1 ALLOW",
+      "state": "DEFINED"
+    },
+    "STG03": {
+      "result": "PASS",
+      "sources": [
+        {
+          "url": "https://www.who.int/campaigns/world-aids-day/2026/",
+          "reliability": "HIGH: WHO primary campaign authority"
+        },
+        {
+          "url": "https://unaids.org/en/2026-world-aids-day",
+          "reliability": "HIGH: UNAIDS primary campaign authority"
+        },
+        {
+          "url": "https://linear.app/bussiness-content-os/issue/BUS-116",
+          "reliability": "Owner operational authority, not clinical evidence"
+        }
+      ],
+      "coverage": [
+        {
+          "claim": "1 December 2026 and Ending AIDS starts with access",
+          "classification": "explicit evidence",
+          "sources": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Equitable prevention, testing, treatment access without stigma/discrimination",
+          "classification": "explicit evidence",
+          "sources": [
+            0,
+            1
+          ]
+        },
+        {
+          "claim": "Outreach navigation and clinical role boundary",
+          "classification": "explicit evidence",
+          "sources": [
+            2
+          ]
+        }
+      ],
+      "limits": "Rights and solidarity language is advocacy. No local availability, specific regimen, efficacy or outcome promised.",
+      "state": "RESEARCHED"
+    },
+    "STG04": {
+      "result": "PASS",
+      "format": "FORMAT-POSTER v1.6",
+      "layout": "LP-04",
+      "canvas": [
+        1080,
+        1350
+      ],
+      "plan": "One poster; copy left, presenter right; campaign ribbon and restrained decoration; AS-001–004 required, AS-005 excluded",
+      "state": "PLANNED"
+    },
+    "STG05": {
+      "result": "PASS",
+      "visual_copy": "Hari AIDS Sedunia 2026 / 1 Desember 2026 / Mengakhiri AIDS dimulai dari akses. / Setiap orang berhak mendapatkan akses pencegahan, tes, dan pengobatan HIV tanpa stigma dan diskriminasi. / Dukung akses yang setara. / Follow & share",
+      "caption_revision": "v0.2",
+      "caption": "Hari AIDS Sedunia — 1 Desember 2026 🎗️\n\nMengakhiri AIDS dimulai dari akses.\n\nSetiap orang berhak mendapatkan informasi yang akurat, layanan pencegahan, tes HIV, serta pengobatan yang berkelanjutan tanpa stigma dan diskriminasi.\n\nMari bersama melawan stigma dan mendukung akses layanan HIV yang setara.\n\nButuh informasi atau bantuan menemukan layanan HIV? Hubungi petugas penjangkau yang mengelola akun ini melalui DM. Pemeriksaan dan keputusan medis tetap menjadi tanggung jawab tenaga kesehatan.\n\nIkuti @cozwecare.id untuk edukasi HIV lainnya dan bagikan postingan ini kepada orang yang mungkin membutuhkannya.\n\n#CozWeCare #HariAIDSSedunia #WorldAIDSDay2026 #StopStigma #Manado",
+      "caption_approval": "PENDING",
+      "editorial_checks": "Five hashtags including #Manado, voluntary follow/share, outreach vs clinical authority clear, no unsupported service guarantees",
+      "final_asset_requirements": [
+        "AS-001",
+        "AS-002",
+        "AS-003",
+        "AS-004"
+      ],
+      "state": "CONTENT_PRODUCED"
+    },
+    "STG06": {
+      "result": "PASS",
+      "assets": [
+        {
+          "id": "CWC-OBJ-000001",
+          "status": "CANONICAL LOCKED / ACTIVE",
+          "mode": "EXACT_REUSE",
+          "drive_id": "1If3wZTeAs-HrRHn982H1J6-qPwpt28bC",
+          "sha256": "04f7f7f46f6fc58c5e244b8c8f07e38d30b5f7faaf8179d5696aa55fd366da3a"
+        },
+        {
+          "id": "CWC-OBJ-000002",
+          "status": "CANONICAL LOCKED / ACTIVE",
+          "mode": "GENERATIVE_REFERENCE",
+          "selected": "BUS-94 approved reusable White Jacket Point Left",
+          "drive_id": "1Vlh1cORMn5jMBQFmkXh5d9faYYuJaDjF",
+          "sha256": "e0fbb96e5261b7849420df7db8359d9b80d7f1184f32c1cbfce0ceaccc50cf80"
+        },
+        {
+          "id": "CWC-OBJ-000003",
+          "status": "CANONICAL LOCKED / ACTIVE",
+          "mode": "TOKEN_CONTROLLED",
+          "tokens": [
+            "#0B3D9E",
+            "#FFFFFF",
+            "#FDCF00"
+          ]
+        },
+        {
+          "id": "CWC-OBJ-000004",
+          "status": "CANONICAL / ACTIVE",
+          "mode": "EXACT_REUSE",
+          "drive_id": "1KHhReT_dIUR0d33Lm7mfDr2Ct_2LDYPm",
+          "sha256": "f38b7e4f07df5c13275fb01e08952db4d7fc45b783cf23f052d4ce8eb64ad4d0"
+        }
+      ],
+      "fonts": "All 4 Montserrat SHA-256 match blue-dark-asset-pins.json; previous reconciliation.txt records digests. 7/7 total matched on 1 Dec",
+      "state": "ASSETS_PREPARED"
+    },
+    "STG07": {
+      "result": "PASS",
+      "file": "CWC_WAD2026_Visual-Candidate_v0.4_White-Decorated.png",
+      "sha256": "b8e34445d96acdbab5b9721a63278016eafd51769b1144637437bac50550b6bd",
+      "bytes": 329990,
+      "canvas": [
+        1080,
+        1350
+      ],
+      "base_sha256": "1ffbf3254e5045b8ed3fd829daea76fb0b07569bfa2fa7c055d3107a19b6ba11",
+      "replay": "Base renderer recovered and rerun byte-identically; 9962 changed pixels from base to v0.4, all original background RGB(11,61,158).",
+      "state": "READY_FOR_QA"
+    }
+  },
+  "qa_record": {
+    "content_item_id": "CWC-POSTER-0005",
+    "qa_pass_date": "2026-12-01",
+    "execution": {
+      "actor": "ChatGPT CWC production QA",
+      "method": "AI"
+    },
+    "applicable_criteria": [
+      {
+        "criterion_id": "CORE-QA-00",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-01",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-02",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-03",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-04",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-05",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-06",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-07",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-08",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "CORE-QA-09",
+        "source": "CORE"
+      },
+      {
+        "criterion_id": "ASSET-QA-01",
+        "source": "ASSET"
+      },
+      {
+        "criterion_id": "verify AS-002 Brand Presenter is present",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify copy anchor and 51% maximum",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify 51–56% protected gutter is free of normal copy and presenter core body",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify presenter core body is right-anchored approximately within 62–94%",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify any gesture intrusion is limited to the intentional gesture allowance and does not obscure copy",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify presenter directs attention toward copy",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify selected framing remains inside the same right-side placement model",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify presenter remains above footer protection",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify canonical logo and Footer Platform are unchanged and protected",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify typography remains within FORMAT-POSTER floors",
+        "source": "FORMAT"
+      },
+      {
+        "criterion_id": "verify no blocking overflow/collision/destructive crop",
+        "source": "FORMAT"
+      }
+    ],
+    "checks": [
+      {
+        "criterion_id": "CORE-QA-00",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "QA verdict and findings",
+        "actual_result": "All applicable checks recorded; PASS, no findings",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-01",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Purpose traces to STG-02",
+        "actual_result": "Equitable access advocacy matches brief",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-02",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Audience matches brief",
+        "actual_result": "Indonesian community-facing copy, Manado navigation",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-03",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Medical claims trace to explicit evidence",
+        "actual_result": "WHO/UNAIDS primary campaign evidence; no efficacy, regimen, local availability, or individual medical claims",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-04",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Educational integrity",
+        "actual_result": "Theme translated accurately; advocacy not presented as individual advice",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-05",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Non-stigmatizing framing",
+        "actual_result": "Rights-based and inclusive; no blame or status assumptions",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-06",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Identity consistency",
+        "actual_result": "Verified exact-reuse logo and footer; approved BUS-94 White Jacket asset and token-controlled blue/white/yellow",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-07",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Accessibility",
+        "actual_result": "High contrast, role-specific type sizes and no blocking collisions",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-08",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Prior stage outputs recorded",
+        "actual_result": "STG-02 to STG-07 reconciled in this record on 1 Dec, not backdated",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "CORE-QA-09",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "Traceability",
+        "actual_result": "Claim coverage and asset hashes recorded here and earlier reconciliation record",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "ASSET-QA-01",
+        "evidence": "stage records and direct inspection in this file; prior reconciliation.txt; CWC-QA-001 §7",
+        "expected_result": "STG-06 record conformance",
+        "actual_result": "AS-001/002/003/004 eligible with CAR IDs, behavior, production files/tokens; four runtime fonts pinned",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify AS-002 Brand Presenter is present",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify AS-002 Brand Presenter is present",
+        "actual_result": "White Jacket BUS-94 reused",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify copy anchor and 51% maximum",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify copy anchor and 51% maximum",
+        "actual_result": "x=72, max measured text advance x=528.1 < 550.8",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify 51–56% protected gutter is free of normal copy and presenter core body",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify 51–56% protected gutter is free of normal copy and presenter core body",
+        "actual_result": "No copy or core in gutter; faint resampling alpha fringe is not core",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify presenter core body is right-anchored approximately within 62–94%",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify presenter core body is right-anchored approximately within 62–94%",
+        "actual_result": "Visual inspection right-side core; visible subject alpha>8 x572–947 with extended hand",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify any gesture intrusion is limited to the intentional gesture allowance and does not obscure copy",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify any gesture intrusion is limited to the intentional gesture allowance and does not obscure copy",
+        "actual_result": "Visible hand starts x572; low-alpha fringe at x570, no blocking copy overlap",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify presenter directs attention toward copy",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify presenter directs attention toward copy",
+        "actual_result": "Point-left gesture",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify selected framing remains inside the same right-side placement model",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify selected framing remains inside the same right-side placement model",
+        "actual_result": "Full body visible, alpha>8 y491–1187; within canvas and above footer",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify presenter remains above footer protection",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify presenter remains above footer protection",
+        "actual_result": "Visible subject ends y1187; protected strip starts y1281",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify canonical logo and Footer Platform are unchanged and protected",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify canonical logo and Footer Platform are unchanged and protected",
+        "actual_result": "v0.2 replay byte-identical; v0.4 changed 9962 background pixels only, x636–1072/y8–1219",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify typography remains within FORMAT-POSTER floors",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify typography remains within FORMAT-POSTER floors",
+        "actual_result": "Headline 72/88 ExtraBold -0.72px; kicker 30/36 and date 28/36 SemiBold +0.04em; body 42/56 Medium 0; CTA 42/46 and 38/46 Bold 0",
+        "determination": "PASS"
+      },
+      {
+        "criterion_id": "verify no blocking overflow/collision/destructive crop",
+        "evidence": "FORMAT-POSTER v1.6 QA additional_validation_criteria; recovered renderer and PNG inspection",
+        "expected_result": "verify no blocking overflow/collision/destructive crop",
+        "actual_result": "Direct visual inspection; copy and subject separate, full figure, footer unchanged",
+        "determination": "PASS"
+      }
+    ],
+    "verdict": "PASS",
+    "findings": []
+  },
+  "sensitive_claim": {
+    "flag": "YES",
+    "reason": "Conservative classification under Workflow §18/BUS-39 given HIV care-seeking and vulnerable-population framing; no individual clinical instructions. Explicit human signoff requested in STG-09."
+  },
+  "owner_visual_approval": {
+    "status": "APPROVED",
+    "date": "2026-12-01",
+    "quote": "saya approve hasil ini dan kita perbaiki masalah penggunaan aset di chat berbeda. lanjut ke next action sesuai saran.",
+    "scope": "Visual v0.4 exact PNG only; not caption or full STG-09/10 release"
+  },
+  "remaining": {
+    "caption_approval": true,
+    "full_stg09_approval": true,
+    "publication_authorization": true,
+    "drive_archive_verified": false,
+    "asset_improvement": "Deferred by Owner to separate chat"
+  },
+  "proposed_state": "READY_FOR_APPROVAL",
+  "publication": {
+    "approved_release_identity": false,
+    "scheduled": false,
+    "published": false
+  }
+}
