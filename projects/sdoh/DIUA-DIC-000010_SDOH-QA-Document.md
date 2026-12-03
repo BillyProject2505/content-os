@@ -15,7 +15,7 @@ depends_on:
     status: "CANONICAL"
   - id: "DIUA-DIC-000009"
     name: "Satu Dosis Obat Hati — Research Source List"
-    version: "1.14"
+    version: "1.15"
     status: "CANONICAL"
   - id: "DIUA-DIC-000011"
     name: "Satu Dosis Obat Hati — Asset Registry"
@@ -40,7 +40,7 @@ representation_profile: "DIUA-DIC-000026@1.3"
 | Governance | Follows the SDOH-wide provisional adoption of Root Governance's change-control model, declared in SDOH — Project Architecture (v1.13, CANONICAL) §0. |
 | Structural Classification | Tiered — Document Tier: Domain/Project (Tier 2) — Satu Dosis Obat Hati |
 | Universal Identifier (UNIS/DIC) | `DIUA-DIC-000010` — ALLOCATED, per Content OS's own registry ([BUS-16](../../system/Content-OS-Universal-Identifier-Registry.md) §4) |
-| Depends On | SDOH — Project Architecture (v1.13, CANONICAL) for canonical Sage / Seri Peluk and Burgundy / Seri Jujur theme semantics, active-format scope, and project-level palette ownership; SDOH — Research Source List (v1.14, CANONICAL) for content-accuracy sourcing; SDOH — Asset Registry (v1.29, CANONICAL) for reusable visual-asset identity, Google Drive-only active persistent-binary locators, checksums, and canonical token lookup. [BUS-49](https://linear.app/bussiness-content-os/issue/BUS-49/satu-dosis-obat-hati-carousel-master-template-system) — Carousel Master Template System (v0.6.0, CANONICAL) for the reusable renderer/master package, Theme Emblem implementation, implementation provenance and fixed/editable contract. Format-specific production rules may add stricter checks for the active formats, **Carousel, Reels, and TikTok Poster**, but do not redefine theme meaning. TikTok Poster shared mechanics are governed by [BUS-52](https://linear.app/bussiness-content-os/issue/BUS-52/satu-dosis-obat-hati-sage-tiktok-poster-production); Burgundy Poster defines only deterministic deltas and Burgundy-specific validation in [BUS-53](https://linear.app/bussiness-content-os/issue/BUS-53/satu-dosis-obat-hati-burgundy-tiktok-poster-production). |
+| Depends On | SDOH — Project Architecture (v1.13, CANONICAL) for canonical Sage / Seri Peluk and Burgundy / Seri Jujur theme semantics, active-format scope, and project-level palette ownership; SDOH — Research Source List (v1.15, CANONICAL) for content-accuracy sourcing; SDOH — Asset Registry (v1.29, CANONICAL) for reusable visual-asset identity, Google Drive-only active persistent-binary locators, checksums, and canonical token lookup. [BUS-49](https://linear.app/bussiness-content-os/issue/BUS-49/satu-dosis-obat-hati-carousel-master-template-system) — Carousel Master Template System (v0.6.0, CANONICAL) for the reusable renderer/master package, Theme Emblem implementation, implementation provenance and fixed/editable contract. Format-specific production rules may add stricter checks for the active formats, **Carousel, Reels, and TikTok Poster**, but do not redefine theme meaning. TikTok Poster shared mechanics are governed by [BUS-52](https://linear.app/bussiness-content-os/issue/BUS-52/satu-dosis-obat-hati-sage-tiktok-poster-production); Burgundy Poster defines only deterministic deltas and Burgundy-specific validation in [BUS-53](https://linear.app/bussiness-content-os/issue/BUS-53/satu-dosis-obat-hati-burgundy-tiktok-poster-production). |
 
 ## Cek Akurasi Konten
 
