@@ -80,6 +80,8 @@ jobs:
         run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-save-first-gate.test.mjs
       - name: Self-test WAD2026 final media archive
         run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-final-media-archive.test.mjs
+      - name: Self-test Christmas 2026 final media archive
+        run: node --test projects/sdoh/runtime/automated-content-production/scripts/christmas2026-final-media-archive.test.mjs
       - name: Self-test WAD2026 seasonal binding
         run: node --test projects/sdoh/runtime/automated-content-production/scripts/wad2026-seasonal-self-test.mjs
       - name: Compile SDOH expression and seasonal adapter
