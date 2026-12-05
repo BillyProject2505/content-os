@@ -1,0 +1,46 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import test from "node:test";
+const read=name=>JSON.parse(fs.readFileSync(new URL("../../seasonal-color/"+name,import.meta.url),"utf8"));
+test("Christmas final media archive locks the approved attempt without release authority",()=>{
+ const a=read("2026-12-christmas-final-media-archive.json");
+ const p=read("2026-12-christmas-editorial-draft.json");
+ const c=read("2026-12-christmas.json");
+ assert.equal(a.decision,"OWNER_FINAL_VISUAL_AND_CAPTION_APPROVED");
+ assert.equal(a.archive_status,"ARCHIVED_AND_SHA256_READBACK_VERIFIED");
+ assert.equal(a.source.run_id,47465502301);
+ assert.equal(a.source.run_attempt,2);
+ assert.equal(a.archive.sha256,"f2a5209d06d4a8d8e821c935a358ec2e2cfb715fa3aecc5cb5a7c099107bf741");
+ assert.equal(a.archive.drive_file_id,"1Ctm_5uWTLblQ56u2CioblhmRqm2_MfCl");
+ assert.equal(a.archive.bytes,5785510);
+ assert.deepEqual(a.publication,{activation_enabled:false,scheduled:false,authorized:false});
+ assert.equal(p.publication_authorized,false);
+ assert.equal(p.scheduling_authorized,false);
+ assert.equal(c.activation.publication_authorized,false);
+ assert.equal(c.activation.scheduling_authorized,false);
+ assert.equal(a.items.length,8);
+ assert.equal(new Set(a.items.map(x=>x.content_id)).size,8);
+ assert.equal(new Set(a.items.map(x=>x.source_artifact_id)).size,8);
+ for(const item of a.items){
+  const x=p.items.find(x=>x.content_id===item.content_id);
+  const b=c.activation.content_bindings.find(b=>b.content_id===item.content_id);
+  assert.ok(x && b);
+  assert.equal(x.quality_review.copy_fingerprint,item.copy_fingerprint);
+  assert.equal(b.copy_fingerprint,item.copy_fingerprint);
+  assert.equal(x.date,item.editorial_date);
+  assert.equal(b.publication_date,item.editorial_date);
+  assert.equal(x.theme,item.theme);
+  assert.equal(x.publication_authorized,false);
+  assert.equal(item.media_approval,a.decision);
+  assert.equal(item.publication_state,"PLANNED_UNSCHEDULED");
+  assert.equal(item.jpeg_count,5);
+  assert.equal(item.package_path_inside_zip,"packages/"+item.content_id+"-review.zip");
+  assert.equal(item.caption_path_inside_zip,"review/"+item.content_id+"-caption.txt");
+  assert.equal(item.jpeg_hash_manifest_path_inside_package,"rendered/render_report.json");
+  for(const hash of [item.package_sha256,item.caption_txt_sha256,item.render_report_sha256])assert.match(hash,/^[0-9a-f]{64}$/);
+ }
+ assert.equal(a.verification.jpeg_verified,40);
+ assert.equal(a.verification.captions_verified,8);
+ assert.equal(a.verification.nested_packages_verified,8);
+ assert.equal(a.verification.copy_fingerprints_verified,8);
+});
