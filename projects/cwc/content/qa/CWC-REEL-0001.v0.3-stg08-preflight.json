@@ -1,0 +1,133 @@
+{
+  "content_item_id": "CWC-REEL-0001",
+  "qa_pass_date": "2026-12-08",
+  "execution": {
+    "actor": "ChatGPT AI review, current session",
+    "method": "AI"
+  },
+  "authority": {
+    "workflow": "DIUA-DIC-000017@1.22",
+    "qa": "DIUA-DIC-000019@1.32",
+    "format": "DIUA-DIC-000030@1.4",
+    "cab": "DIUA-DIC-000015@1.36",
+    "cpb": "DIUA-DIC-000012@2.23",
+    "register": "DIUA-DIC-000027@1.50"
+  },
+  "owner_acceptance": {
+    "scope": "audiovisual review v0.3 only",
+    "verbatim": "Saya approve hasil audiovisual CWC-REEL-0001 v0.3. Lanjutkan penyelesaian STG-08 Formal QA dan persiapan STG-09 Human Approval. Jangan lakukan publikasi.",
+    "stg09": false,
+    "publication_authorized": false
+  },
+  "entry_gate": {
+    "observed_lifecycle": "DEFINED",
+    "required_lifecycle": "READY_FOR_QA",
+    "result": "BLOCKED",
+    "reason": "No formal STG-03 through STG-07 exit reconciliation recorded on main; do not assert STG-08 entry or formal PASS/FAIL verdict."
+  },
+  "media": {
+    "name": "CWC-REEL-0001_review_v0.3.mp4",
+    "sha256": "df121207c33341c14401d91d481fca76ab2f95bdcb74e16de378ffc33b85c710",
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "fps": 30,
+    "video_frames": 900,
+    "duration_seconds": 30,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "integrated_lufs": -17.7,
+    "true_peak_db": -4.9,
+    "full_decode": "PASS",
+    "archive": "conversation-local; no durable media archive asserted"
+  },
+  "verified_source_hashes": {
+    "matched": 8,
+    "expected": 8,
+    "evidence": "Recomputed SHA-256 local raw assets and fonts against main production-review JSON. Matching hashes establish source integrity, not every compositing operation."
+  },
+  "research": {
+    "references": [
+      {
+        "url": "https://www.cdc.gov/hiv/prevention/PrEP.html",
+        "point_of_use": "Reliable US public health source for general prevention claim; not Indonesian facility SOP."
+      },
+      {
+        "url": "https://www.cdc.gov/hivnexus/hcp/prep/",
+        "point_of_use": "Reliable US clinical guidance for efficacy/adherence; no local regimen or clinic protocol inference."
+      },
+      {
+        "url": "https://www.who.int/indonesia/news/publications/other-documents/guidelines-for-oral-pre-expose-prophylaxis-%28prep%29-program-for-people-at-high-risk-of-hiv-infection-in-indonesia",
+        "point_of_use": "Reliable institutional provenance for Indonesian oral PrEP programme context; not verification of current Manado facility rules."
+      }
+    ],
+    "written_claims": [
+      {
+        "claim": "PrEP helps prevent HIV when used as instructed",
+        "classification": "explicit evidence",
+        "scope": "approved written script and caption and visible copy"
+      },
+      {
+        "claim": "Prepare before holidays; contact outreach for information and access",
+        "classification": "non-clinical CTA, no immediate-protection promise"
+      },
+      {
+        "claim": "8–11 Dec 2026 Tue–Thu 14:00 WITA Fri 13:00 WITA start; WA 0822-9255-2915",
+        "classification": "Owner-supplied operational information, not external or clinical verification"
+      }
+    ],
+    "sensitive_claim": true,
+    "actual_audio_transcript": "UNRESOLVED; no local STT model; exact v4 upload not available through ElevenLabs asset search"
+  },
+  "preflight_findings": [
+    {
+      "criteria": [
+        "CORE-QA-08",
+        "ASSET-QA-01"
+      ],
+      "classification": "Content writing defect / Asset defect (missing prior stage conformance records)",
+      "determination": "UNRESOLVED",
+      "evidence": "Register main v1.50 DEFINED; preliminary record only; actual asset hashes available",
+      "route": "Reconcile existing STG-03 to STG-07 outputs; no retroactive PASS or workflow jump."
+    },
+    {
+      "criteria": [
+        "CORE-QA-03",
+        "CORE-QA-09"
+      ],
+      "classification": "Source/evidence defect",
+      "determination": "UNRESOLVED",
+      "evidence": "Owner supplied v4 take; no exact transcript independently verified against approved script. Written claim supported.",
+      "route": "Verify exact voice-over transcript and timing; do not regenerate unnecessarily."
+    },
+    {
+      "criteria": [
+        "CORE-QA-06",
+        "FORMAT-REEL visual color conformance"
+      ],
+      "classification": "Visual defect",
+      "determination": "FAIL in source-raster preflight",
+      "evidence": "Original scene PNGs contain live text fills #FFD56A and #D7E9FF, including gold PrEP headline and light blue supporting copy. CAB AS-003 exact canonical tokens #0B3D9E/#FFFFFF/#FDCF00; no separately governed seasonal token override located. Owner creative direction is not canonical palette amendment.",
+      "route": "Targeted color correction of live text to approved role tokens; preserve exact assets and approved v0.3; review changed candidate."
+    },
+    {
+      "criteria": [
+        "CORE-QA-07",
+        "FORMAT-REEL protected regions"
+      ],
+      "classification": "Canonical/policy conflict or source-gap condition, subject to workflow checkpoint",
+      "determination": "UNRESOLVED",
+      "evidence": "FORMAT-REEL v1.4 §8 numeric overlay safe area UNCONFIRMED — SOURCE GAP (BUS-86); no device overlay evidence. No invented numeric boundary.",
+      "route": "Verify actual Instagram preview without publishing; route unresolved rule to existing human/governance checkpoint."
+    }
+  ],
+  "status": "PREFLIGHT_BLOCKED_NOT_FORMAL_STG08_VERDICT",
+  "stg09_preparation": {
+    "status": "DRAFT_ONLY_BLOCKED",
+    "requires": "formal STG-08 PASS and exact revised/accepted media and caption SHA-256, Owner decision explicitly including SENSITIVE_CLAIM=YES",
+    "no_approval_inferred": true
+  },
+  "publication": "NOT AUTHORIZED; no scheduling, upload to platform or auto-publish"
+}
