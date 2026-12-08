@@ -1,0 +1,283 @@
+{
+  "content_item_id": "CWC-REEL-0001",
+  "qa_pass_date": "2026-12-08",
+  "execution": {
+    "actor": "ChatGPT AI technical/content review + Billy Fernando Mende Owner attestation for spoken-script and Instagram preview",
+    "method": "HYBRID"
+  },
+  "authority": {
+    "qa": "DIUA-DIC-000019@1.32",
+    "workflow": "DIUA-DIC-000017@1.22",
+    "format": "DIUA-DIC-000030@1.4"
+  },
+  "media": {
+    "name": "CWC-REEL-0001_review_v0.4.mp4",
+    "sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+    "bytes": 1445660,
+    "caption_sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+    "caption_bytes": 775,
+    "technical": "Fresh local SHA-256 match for v0.3, v0.4 and caption v0.2; ffprobe H264/YUV420p 1080x1920 30 fps 900 frames 30s, AAC stereo 48kHz 30s; ffmpeg full decode clean"
+  },
+  "applicable_criteria": [
+    {
+      "criterion_id": "CORE-QA-00",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-01",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-02",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-03",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-04",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-05",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-06",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-07",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-08",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "CORE-QA-09",
+      "source": "CORE"
+    },
+    {
+      "criterion_id": "ASSET-QA-01",
+      "source": "ASSET"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-opening-presenter",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-copy",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-gutter",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-presenter-core",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-gesture",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-protected-copy",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-attention",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-framing",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-logo-footer",
+      "source": "FORMAT"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-type-hierarchy",
+      "source": "FORMAT"
+    }
+  ],
+  "checks": [
+    {
+      "criterion_id": "CORE-QA-00",
+      "evidence": "projects/cwc/DIUA-DIC-000019_CWC-QA-Mechanism.md §§7.4,9,10,13,19",
+      "expected_result": "Complete applicable criteria and determinations; explicit verdict",
+      "actual_result": "21 checks; PASS aggregation; no unresolved applicable findings",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-01",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-02/04/05; direct storyboard review",
+      "expected_result": "Dated PrEP navigation purpose",
+      "actual_result": "Five beats route to the specific 8–11 December service window and WhatsApp",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-02",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-02/05",
+      "expected_result": "Audience and language appropriate",
+      "actual_result": "Accessible Indonesian for prospective/current PrEP users; voluntary CTA",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-03",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-03; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json Owner confirmation",
+      "expected_result": "Medical claims have explicit reliable sources; spoken claims match approved script",
+      "actual_result": "General prevention claim supported by CDC/WHO; Owner confirms spoken content matches script",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-04",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-03/05; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "No unsupported clinical promises",
+      "actual_result": "No immediate protection, absolute efficacy, regimen instruction or prescribing claim; start times only",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-05",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-05",
+      "expected_result": "Respectful non-stigmatizing content",
+      "actual_result": "Voluntary protection and service navigation; no moralizing or coercion",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-06",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG-06/07 and candidate",
+      "expected_result": "Canonical identity and asset behavior",
+      "actual_result": "AS-001/004/005 exact reuse; AS-002 BUS-94 derivative; AS-003 corrected exact tokens; 8/8 pinned hashes, source protected pixel differences 0",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-07",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json candidate; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "Legible hierarchy, no essential occlusion",
+      "actual_result": "Source typography floors remediated, contrast clear, Owner attests actual Instagram preview meets safe-area requirement for this artifact",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-08",
+      "evidence": "projects/cwc/DIUA-DIC-000027_CWC-Content-Register.md; projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "All STG-02–07 output contracts evidenced before QA",
+      "actual_result": "Allocation main v1.50; current-date STG03–06 reconciliation main v1.51; STG07 governance resolution and output contract recorded before QA transition in this branch",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "CORE-QA-09",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "Claims and assets traceable; exact package bound",
+      "actual_result": "Source records and current asset pin hashes; MP4 and caption hashes freshly match; exact narration human-verified",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "ASSET-QA-01",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG06",
+      "expected_result": "STG06 asset record valid",
+      "actual_result": "5 CAR identities/modes with lifecycle and source records; BUS-94 reusable accepted presenter; Montserrat pins",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-opening-presenter",
+      "evidence": "projects/cwc/DIUA-DIC-000030_CWC-FORMAT-REEL.md QA attachment; projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG06; direct storyboard",
+      "expected_result": "Opening has AS-002",
+      "actual_result": "Opening contains approved full-body presenter",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-copy",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG05; projects/cwc/DIUA-DIC-000030_CWC-FORMAT-REEL.md",
+      "expected_result": "Left copy x72, maximum 51% width",
+      "actual_result": "Source measured max x501.45 vs approximately x551; opening copy visibly left aligned",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-gutter",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG05/06; projects/cwc/DIUA-DIC-000030_CWC-FORMAT-REEL.md; direct storyboard",
+      "expected_result": "Protected gutter x≈551–605",
+      "actual_result": "No opening copy extends into gutter; only intentional presenter pointing reach",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-presenter-core",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG06/07; source renderer and storyboard",
+      "expected_result": "Core body right-anchored x≈670–1015",
+      "actual_result": "Source placement x488 + .58 scale, visible extent approximately x576–1004; leftward hand only; body on right",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-gesture",
+      "evidence": "projects/cwc/DIUA-DIC-000030_CWC-FORMAT-REEL.md; source renderer; direct storyboard",
+      "expected_result": "Intentional gesture approximately x572–594",
+      "actual_result": "Source visible left edge approximately x576, points toward copy, not over copy",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-protected-copy",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json; direct storyboard",
+      "expected_result": "Gesture does not obscure essential copy/logo/footer/platform-safe areas",
+      "actual_result": "Visual no copy collision; Owner confirms actual Instagram preview readability and safe area",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-attention",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG06; BUS-94; direct storyboard",
+      "expected_result": "Presenter directs attention to copy",
+      "actual_result": "White Jacket / Point Left accepted derivative; visible gesture points toward left copy",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-framing",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG06; direct storyboard",
+      "expected_result": "Permitted right-anchored framing",
+      "actual_result": "Unchanged full body; no cropping of visible subject",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-logo-footer",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json candidate; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "Canonical logo/footer unchanged",
+      "actual_result": "Zero altered source pixels under asset alpha masks; actual preview confirmed by Owner",
+      "determination": "PASS"
+    },
+    {
+      "criterion_id": "FORMAT-REEL-v1.4-QA-type-hierarchy",
+      "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json candidate corrections; projects/cwc/DIUA-DIC-000030_CWC-FORMAT-REEL.md §§4–6; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json",
+      "expected_result": "Montserrat hierarchy and readability floors",
+      "actual_result": "Recorded 76px schedule headline, 92px number, 44px/700 closing CTA; other role sizes in source renderer; 65px campaign tagline is subheadline; legibility confirmed on preview. Exact rendered tracking not independently measured.",
+      "determination": "PASS"
+    }
+  ],
+  "format_conditional": "Separate cover criterion not applicable; none produced (STG-04). No new numerical overlay tolerance.",
+  "sensitive_claim_support_check": {
+    "criterion_id": "SENSITIVE-CLAIM-01",
+    "classification": "YES",
+    "determination": "PASS",
+    "evidence": "projects/cwc/content/reel/CWC-REEL-0001.v0.4-remediation.json STG03 clinical prevention claim; projects/cwc/content/reel/CWC-REEL-0001.stg07-resolution.json script match",
+    "carry_forward_to_stg09": true,
+    "human_signoff_obtained": false
+  },
+  "verdict": "PASS",
+  "findings": [],
+  "verdict_scope": "Item-scoped HYBRID QA; Owner attestation for transcript and actual preview, not independent AI STT or device inspection. Global BUS-86 source gap remains open. Exact tracking not independently measured; visual hierarchy/readability checked. Local schedule Owner-supplied; no independent clinic verification. Not clinical signoff or publication authorization.",
+  "closure": {
+    "F01": "RESOLVED by current-date stage contracts and STG07 exit",
+    "F02": "RESOLVED by explicit Owner script comparison",
+    "F03": "RESOLVED by deterministic correction in v0.4",
+    "F04": "RESOLVED for this item by direct Owner preview; BUS-86 global gap remains open"
+  },
+  "lifecycle_transition": "READY_FOR_QA → IN_QA → READY_FOR_APPROVAL upon merged record",
+  "gates": {
+    "stg08_passed": true,
+    "stg09_owner_sensitive_claim_signoff": false,
+    "stg10_approved_release_identity": false,
+    "publication_authorized": false,
+    "published": false
+  },
+  "archive": "Conversation-local media verified, canonical archive/final lock remains after STG09; no release identity"
+}

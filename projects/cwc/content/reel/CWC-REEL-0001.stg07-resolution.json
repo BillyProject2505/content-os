@@ -1,0 +1,31 @@
+{
+  "content_id": "CWC-REEL-0001",
+  "date": "2026-12-08",
+  "authority": "CWC Production Workflow v1.22 §14.3; FORMAT-REEL v1.4 §8; BUS-86",
+  "owner": "Billy Fernando Mende",
+  "owner_candidate_acceptance": "approve (preceding turn, scoped to v0.4 and caption v0.2)",
+  "owner_confirmation": "Saya mengonfirmasi telah memeriksa voice-over terhadap script dan safe area melalui preview Instagram CWC-REEL-0001 v0.4. Keduanya sesuai. Tutup STG-08 Formal QA dan siapkan STG-09 Human Approval. Jangan lakukan publikasi.",
+  "media_sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+  "caption_sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+  "resolution": "Owner attests the exact v0.4 voice-over matches script and the actual Instagram preview is conformant. Resolve the item-specific human-checkpoint ambiguity by direct preview, not a numeric safe-area rule. No correction to accepted media needed. BUS-86 global coordinate gap remains open.",
+  "affected_outputs": [
+    "STG-07 final composition v0.4; associated human transcript and overlay validation evidence"
+  ],
+  "downstream_invalidation_scope": [],
+  "resume_target_stage": "VISUAL PRODUCTION",
+  "resume_target_lifecycle_state": "IN_VISUAL_PRODUCTION",
+  "external_canonical_update_required": false,
+  "exception_transition": "GOVERNANCE_REVIEW → NONE, same frozen stage/state",
+  "stg07": {
+    "output_contract": "PASS",
+    "evidence": "PR #269 remediation, validated current CAR/CAB/CRS assets, corrected palette and type floors, original AAC packet stream unchanged; Owner accepted v0.4 and caption v0.2 and confirmed direct script and preview check. Recomputed v0.3/v0.4/caption SHA-256 match; full ffmpeg decode v0.4 clean; direct five-scene storyboard review.",
+    "transition": "IN_VISUAL_PRODUCTION → READY_FOR_QA",
+    "no_media_change": true
+  },
+  "limitations": [
+    "Human confirmation is the evidence for spoken-script conformance and actual Instagram preview; AI did not independently transcribe or inspect device UI.",
+    "Global Reel numeric geometry remains UNCONFIRMED; no rule amendment, no reuse of Story or ads geometry.",
+    "Local service schedule and WA remain Owner-supplied, not independently verified with facility."
+  ],
+  "publication_authorized": false
+}
