@@ -1,0 +1,78 @@
+{
+  "schema": "cwc-stg09-owner-approval-v1",
+  "approval_id": "CWC-REEL-0001-STG09-20261208",
+  "content_item_id": "CWC-REEL-0001",
+  "title": "Holiday Ready, PrEP Ready!",
+  "stage": "STG-09",
+  "decision": "APPROVED",
+  "decision_date": "2026-12-08",
+  "timezone": "Asia/Makassar",
+  "approver": {
+    "name": "Billy Fernando Mende",
+    "role": "CWC Domain Owner",
+    "authority": "DIUA-DIC-000017@1.22 STG-09 / §18; DIUA-DIC-000019@1.32 §17.1"
+  },
+  "explicit_human_decision": {
+    "verbatim": "Saya approve STG-09 Human Approval CWC-REEL-0001, audiovisual v0.4, caption v0.2, termasuk SENSITIVE_CLAIM=YES. Lanjutkan Final Media Lock, arsip canonical Google Drive, Approved Release Identity, serta sinkronisasi GitHub dan Linear. Jangan lakukan publikasi atau penjadwalan.",
+    "linear_evidence_issue": "BUS-186",
+    "linear_decision_record_comment_id": "0fa7f287-19d0-4aa8-9c7d-987d558371c1"
+  },
+  "sensitive_claim_signoff": {
+    "classification": "YES",
+    "explicit_owner_signoff": "APPROVED",
+    "claim": "PrEP membantu mencegah HIV jika digunakan sesuai anjuran tenaga kesehatan.",
+    "scope": "Exact approved prevention education and service-navigation media/caption; no guarantee of immediate protection or regimen/eligibility advice.",
+    "clinical_license_or_physician_signoff_claimed": false,
+    "local_service": "Owner-supplied schedule and WA; not independent facility verification"
+  },
+  "approved_package": {
+    "platform": "Instagram Reels",
+    "account": "@cozwecare.id",
+    "media": {
+      "revision": "v0.4",
+      "filename": "CWC-REEL-0001_review_v0.4.mp4",
+      "sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+      "bytes": 1445660,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "duration_seconds": 30,
+      "fps": 30,
+      "order": 1
+    },
+    "caption": {
+      "revision": "v0.2",
+      "filename": "CWC-REEL-0001_caption_v0.2.txt",
+      "sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+      "bytes": 775,
+      "encoding": "UTF-8 with final LF"
+    },
+    "historical_v03": {
+      "sha256": "df121207c33341c14401d91d481fca76ab2f95bdcb74e16de378ffc33b85c710",
+      "preserved": true,
+      "not_release_artifact": true
+    }
+  },
+  "prerequisites": {
+    "qa_record_path": "projects/cwc/content/qa/CWC-REEL-0001.stg08-qa.json",
+    "qa_record_blob_sha": "8dd599344d29fb77cdb404ec5fcea45f887209e9",
+    "qa_verdict": "PASS",
+    "qa_criteria_passed": 21,
+    "method": "HYBRID",
+    "register_version": "1.52",
+    "preapproval_lifecycle": "READY_FOR_APPROVAL",
+    "qa_pr": 270,
+    "post_merge_ci": 47970754892,
+    "duplicate_disposition": "D1 / RELATED CONTENT → ALLOW"
+  },
+  "owner_approval_boundaries": {
+    "approval_invalidated_if_any_bound_artifact_or_caption_changes": true,
+    "publication_authorized": false,
+    "publishing_executed": false,
+    "publishing_scheduled": false,
+    "auto_publish": false
+  },
+  "transition": "READY_FOR_APPROVAL → APPROVED; separate internal release readiness only",
+  "release_record": "projects/cwc/content/reel/CWC-REEL-0001.release.json"
+}
