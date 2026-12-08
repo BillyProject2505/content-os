@@ -1,0 +1,89 @@
+{
+  "content_id": "CWC-REEL-0001",
+  "allocation": "PROPOSED_ON_BRANCH",
+  "tracker": "BUS-186",
+  "date": "2026-12-08",
+  "title": "Holiday Ready, PrEP Ready!",
+  "owner_approval": {
+    "scope": "script, caption, storyboard and creative direction; registration, asset preparation, voice-over, visual production, rendering and QA authorized",
+    "stg09": false,
+    "publication": false
+  },
+  "duplicate": {
+    "classification": "D1",
+    "disposition": "ALLOW",
+    "related": [
+      "CWC-STORY-0002",
+      "CWC-STORY-0003",
+      "CWC-POSTER-0004"
+    ],
+    "legacy": "July PrEP row incomplete; distinct dated service schedule and CTA; reopen if recovered material conflicts"
+  },
+  "sources": [
+    "https://www.cdc.gov/hiv/prevention/PrEP.html",
+    "https://www.cdc.gov/hivnexus/hcp/prep/",
+    "https://www.who.int/indonesia/news/publications/other-documents/guidelines-for-oral-pre-expose-prophylaxis-%28prep%29-program-for-people-at-high-risk-of-hiv-infection-in-indonesia"
+  ],
+  "sensitive_claim": true,
+  "local_service": {
+    "source": "Owner supplied; not independently verified",
+    "window": "2026-12-08–2026-12-11",
+    "tue_thu": "14:00 WITA start",
+    "fri": "13:00 WITA start",
+    "whatsapp": "0822-9255-2915",
+    "closing_time": null,
+    "clinic_location": null
+  },
+  "format": "DIUA-DIC-000030@1.4",
+  "script": "Liburan sudah siap? Perlindungan diri sudah?\nYuk, persiapkan PrEP untuk membantu mencegah HIV sebelum libur Natal dan Tahun Baru.\nMau mulai PrEP atau isi ulang?\nCatat jadwal pelayanan khusus minggu ini!\nSelasa sampai Kamis, mulai pukul dua siang. Jumat, mulai pukul satu siang.\nHubungi kami melalui WhatsApp untuk informasi dan akses layanan PrEP.\nHoliday Ready, PrEP Ready!\nStay Safe. Stay Healthy.",
+  "caption": "🎄 Liburan sudah siap. Perlindungan diri sudah?\n\nJangan lupa persiapkan perlindungan dari HIV sebelum menikmati libur Natal dan Tahun Baru.\n\nPrEP membantu mencegah HIV jika digunakan sesuai anjuran tenaga kesehatan.\n\nMau mulai menggunakan PrEP atau membutuhkan isi ulang sebelum liburan? Yuk, manfaatkan jadwal pelayanan khusus minggu ini!\n\n📅 Jadwal Pelayanan PrEP\n8–11 Desember 2026\n\n• Selasa–Kamis: mulai pukul 14.00 WITA\n• Jumat: mulai pukul 13.00 WITA\n\n📲 Informasi dan akses layanan:\nWhatsApp 0822-9255-2915\n\n✨ Holiday Ready, PrEP Ready!\nStay Safe. Stay Healthy. 💙\n\nSimpan informasi ini, bagikan kepada teman yang membutuhkan, dan follow Coz We Care untuk informasi kesehatan seksual lainnya.\n\n#CozWeCare #PrEP #PencegahanHIV #Manado #HolidayReady",
+  "assets": {
+    "logo": "04f7f7f46f6fc58c5e244b8c8f07e38d30b5f7faaf8179d5696aa55fd366da3a",
+    "presenter": "e0fbb96e5261b7849420df7db8359d9b80d7f1184f32c1cbfce0ceaccc50cf80",
+    "footer": "f38b7e4f07df5c13275fb01e08952db4d7fc45b783cf23f052d4ce8eb64ad4d0",
+    "bottle": "c9bfc2dfe13bace3598f5887fa8297c2755356f56b9ece46663c9a2b0c86d8fc",
+    "blue": "#0B3D9E",
+    "font_bold": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43",
+    "font_medium": "cd161cba3a3cdcf68ad721920fcd164c87e7b7cc9e6bad510278c3fa378d91d2",
+    "font_semibold": "9c4db3814875410e7d64fdc8e69676c3b84968bb15bf3ace8b3944c59fbc56b6",
+    "font_extrabold": "5cf0a23133ccce35f9e115b8dbbf90434201827bc2465d12f9d91bbf02cf9466"
+  },
+  "audio": {
+    "provider": "ElevenLabs",
+    "voice": "Amir - Casual Indonesian",
+    "model": "eleven_flash_v2_5",
+    "flow_id": "58l7DzpcjaloHwRBeh2R",
+    "duration_seconds": 26.01,
+    "credits": 199.5,
+    "transfer": "BLOCKED; audio not muxed"
+  },
+  "candidate": {
+    "name": "CWC-REEL-0001_visual-review_v0.1.mp4",
+    "sha256": "c862fc3928cb94f15c4d5d6d1c6e0ea5c62607b00e10d0c407ec87f2c2ed72fd",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 30,
+    "frames": 900,
+    "codec": "h264",
+    "audio": false,
+    "scene_duration_seconds": [
+      4,
+      4,
+      5,
+      9,
+      8
+    ],
+    "archive": "conversation-local candidate only"
+  },
+  "qa": {
+    "status": "PRELIMINARY_ONLY_NOT_STG08_PASS",
+    "blockers": [
+      "voice-over transfer and sync",
+      "music not incorporated",
+      "numeric Reel platform safe area source gap BUS-86; placement provisional and needs device overlay review",
+      "formal independent QA and STG-09 sensitive claim review pending"
+    ],
+    "publication": "NOT AUTHORIZED"
+  }
+}
