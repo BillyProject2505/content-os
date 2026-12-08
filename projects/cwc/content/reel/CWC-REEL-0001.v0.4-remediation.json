@@ -1,0 +1,289 @@
+{
+  "content_id": "CWC-REEL-0001",
+  "tracker": "BUS-186",
+  "date": "2026-12-08",
+  "record_type": "combined remediation and current-date upstream reconciliation; not a formal STG-08 verdict",
+  "authority": {
+    "workflow": "DIUA-DIC-000017@1.22",
+    "format": "DIUA-DIC-000030@1.4",
+    "qa": "DIUA-DIC-000019@1.32",
+    "cpb": "DIUA-DIC-000012@2.23",
+    "cas": "DIUA-DIC-000013@1.17",
+    "car": "DIUA-DIC-000014@1.18",
+    "cab": "DIUA-DIC-000015@1.36",
+    "crs": "DIUA-DIC-000016@1.23"
+  },
+  "historical": {
+    "v03": {
+      "sha256": "df121207c33341c14401d91d481fca76ab2f95bdcb74e16de378ffc33b85c710",
+      "owner_audiovisual_accepted": true,
+      "bytes_unchanged": true,
+      "scope": "visual/audio acceptance only, not final STG-09"
+    },
+    "prior_preflight": "content/qa/CWC-REEL-0001.v0.3-stg08-preflight.json",
+    "prior_registration": "PR #268 / main v1.50 DEFINED"
+  },
+  "reconciliation": {
+    "date": "2026-12-08",
+    "stg02": {
+      "existing": "allocated on main, D1 ALLOW",
+      "brief": {
+        "objective": "Dated PrEP service navigation before holidays",
+        "audience": "Manado-relevant CWC Instagram audience, prospective and existing PrEP users",
+        "primary_cta": "Contact outreach WhatsApp for information and service access",
+        "scope": "No dosing, eligibility, clinical guarantee or local SOP assertion"
+      }
+    },
+    "stg03": {
+      "result": "PASS for written content, current-date closure; exact spoken audio checked separately before final QA",
+      "claim_coverage": [
+        {
+          "claim": "PrEP helps prevent HIV when used as instructed by health workers",
+          "classification": "explicit evidence",
+          "reference": "CDC HIV Nexus Clinical Guidance for PrEP; WHO Indonesia 2023 Kemenkes oral PrEP programme",
+          "reliability": "institutional public-health guidance, reliable for general prevention claim only; no local 2026 clinic protocol certified"
+        },
+        {
+          "claim": "8–11 December 2026, Tuesday–Thursday 14:00 and Friday 13:00 WITA start; WA 0822-9255-2915",
+          "classification": "explicit Owner-supplied operational evidence",
+          "reliability": "primary production brief; not independently verified with facility"
+        },
+        {
+          "claim": "prepare ahead of holidays; start or refill inquiry and WhatsApp navigation",
+          "classification": "editorial CTA/nonclinical; no guarantee, timing of onset or eligibility asserted"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.cdc.gov/hivnexus/hcp/prep/",
+          "retrieval": "2026-12-08 accessible; point-of-use clinical guidance for prevention"
+        },
+        {
+          "url": "https://www.who.int/indonesia/news/publications/other-documents/guidelines-for-oral-pre-expose-prophylaxis-(prep)-program-for-people-at-high-risk-of-hiv-infection-in-indonesia",
+          "retrieval": "2026-12-08 accessible; WHO landing page dated 2023-10-30, Kemenkes copyright; programme context only"
+        }
+      ],
+      "prior_cdc_public_url": "Prior source recorded; inaccessible on direct reopen; not relied on for this closure",
+      "sensitive_claim": true
+    },
+    "stg04": {
+      "result": "PASS current-date reconciliation",
+      "format": "FORMAT-REEL v1.4",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "plan": [
+        {
+          "beat": "opening hook, AS-002",
+          "seconds": [
+            0,
+            3.1
+          ]
+        },
+        {
+          "beat": "PrEP awareness, AS-005",
+          "seconds": [
+            3.1,
+            8.5
+          ]
+        },
+        {
+          "beat": "service conversion",
+          "seconds": [
+            8.5,
+            10.8
+          ]
+        },
+        {
+          "beat": "schedule",
+          "seconds": [
+            10.8,
+            18
+          ]
+        },
+        {
+          "beat": "WhatsApp CTA",
+          "seconds": [
+            18,
+            30
+          ]
+        }
+      ],
+      "requirements": [
+        "AS-001 logo",
+        "AS-002 presenter",
+        "AS-003 token palette",
+        "AS-004 footer",
+        "AS-005 bottle",
+        "pinned Montserrat dependencies",
+        "Owner-supplied narration and original instrumental; no new CAR assets"
+      ],
+      "scope": "no separate cover produced; safe-area gap explicitly retained, no assumed platform coordinates"
+    },
+    "stg05": {
+      "result": "PASS for finalized written draft and asset requirements; caption revision requires final human approval",
+      "script": "Liburan sudah siap? Perlindungan diri sudah?\nYuk, persiapkan PrEP untuk membantu mencegah HIV sebelum libur Natal dan Tahun Baru.\nMau mulai PrEP atau isi ulang?\nCatat jadwal pelayanan khusus minggu ini!\nSelasa sampai Kamis, mulai pukul dua siang. Jumat, mulai pukul satu siang.\nHubungi kami melalui WhatsApp untuk informasi dan akses layanan PrEP.\nHoliday Ready, PrEP Ready!\nStay Safe. Stay Healthy.",
+      "caption_v02": "🎄 Liburan sudah siap. Perlindungan diri sudah?\n\nJangan lupa persiapkan perlindungan dari HIV sebelum menikmati libur Natal dan Tahun Baru.\n\nPrEP membantu mencegah HIV jika digunakan sesuai anjuran tenaga kesehatan.\n\nMau mulai menggunakan PrEP atau membutuhkan isi ulang sebelum liburan? Yuk, manfaatkan jadwal pelayanan khusus minggu ini!\n\n📅 Jadwal Pelayanan PrEP\n8–11 Desember 2026\n\n• Selasa–Kamis: mulai pukul 14.00 WITA\n• Jumat: mulai pukul 13.00 WITA\n\n📲 Informasi dan akses layanan:\nWhatsApp 0822-9255-2915\n\n✨ Holiday Ready, PrEP Ready!\nStay Safe. Stay Healthy. 💙\n\nSimpan informasi ini, bagikan kepada teman yang membutuhkan, dan follow @cozwecare.id untuk informasi kesehatan seksual lainnya.\n\n#CozWeCare #PrEP #PencegahanHIV #Manado #HolidayReady\n",
+      "caption_sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+      "caption_bytes": 775,
+      "change": "replace follow Coz We Care with follow @cozwecare.id, append one LF for file; previous approved caption preserved in original evidence",
+      "editorial_checks": [
+        "exactly 5 hashtags",
+        "local #Manado",
+        "follow and share invitations after service CTA",
+        "no stigma",
+        "no clinical authority implied",
+        "no new medical claim",
+        "five time-separated beats",
+        "opening text x72, measured max x501.45 < x551"
+      ],
+      "requirements": "AS-001/002/003/004/005 deliberate and final"
+    },
+    "stg06": {
+      "result": "PASS current-date reconciliation; existing approved derivative, not new generation",
+      "assets": [
+        {
+          "id": "CWC-OBJ-000001",
+          "state": "CANONICAL LOCKED",
+          "mode": "EXACT_REUSE",
+          "drive_id": "1If3wZTeAs-HrRHn982H1J6-qPwpt28bC",
+          "sha256": "04f7f7f46f6fc58c5e244b8c8f07e38d30b5f7faaf8179d5696aa55fd366da3a"
+        },
+        {
+          "id": "CWC-OBJ-000002",
+          "state": "CANONICAL LOCKED",
+          "mode": "GENERATIVE_REFERENCE",
+          "execution": "BUS-94 accepted White Jacket/Point Left reusable production derivative",
+          "drive_id": "1Vlh1cORMn5jMBQFmkXh5d9faYYuJaDjF",
+          "sha256": "e0fbb96e5261b7849420df7db8359d9b80d7f1184f32c1cbfce0ceaccc50cf80",
+          "genrefs_metadata_verified": [
+            "112pkwjGgcgPv6PcavOYhe7BWepS1mk-Z",
+            "177lpaZqFHA42F-iTxe0ji-GuhfY1EyU8",
+            "14SXspR2jw035ahSQ_S9AQ8BHuU2sP4RQ"
+          ]
+        },
+        {
+          "id": "CWC-OBJ-000003",
+          "state": "CANONICAL LOCKED",
+          "mode": "TOKEN_CONTROLLED",
+          "tokens": [
+            "#0B3D9E",
+            "#FFFFFF",
+            "#FDCF00"
+          ]
+        },
+        {
+          "id": "CWC-OBJ-000004",
+          "state": "CANONICAL",
+          "mode": "EXACT_REUSE",
+          "drive_id": "1KHhReT_dIUR0d33Lm7mfDr2Ct_2LDYPm",
+          "sha256": "f38b7e4f07df5c13275fb01e08952db4d7fc45b783cf23f052d4ce8eb64ad4d0"
+        },
+        {
+          "id": "CWC-OBJ-000005",
+          "state": "CANONICAL",
+          "mode": "EXACT_REUSE",
+          "drive_id": "1v24A-JvecJ_Y-pWOVDvuqdHGgvywSwno",
+          "sha256": "c9bfc2dfe13bace3598f5887fa8297c2755356f56b9ece46663c9a2b0c86d8fc"
+        }
+      ],
+      "font_hashes": {
+        "bold": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43",
+        "medium": "cd161cba3a3cdcf68ad721920fcd164c87e7b7cc9e6bad510278c3fa378d91d2",
+        "semibold": "9c4db3814875410e7d64fdc8e69676c3b84968bb15bf3ace8b3944c59fbc56b6",
+        "extrabold": "5cf0a23133ccce35f9e115b8dbbf90434201827bc2465d12f9d91bbf02cf9466"
+      },
+      "verified": "CAR/CAB/CRS live readback, BUS-94 acceptance, 3 GENREF metadata and 8/8 local source hash matches; no new generation"
+    },
+    "stg07": {
+      "result": "IN_VISUAL_PRODUCTION; output contract not declared closed",
+      "candidate": "v0.4",
+      "checks": "deterministic color/typography remediation, exact asset preservation, complete decode and stream identity checks; owner reacceptance and transcript/overlay evidence outstanding",
+      "exception": "GOVERNANCE_REVIEW: unresolved Reel safe-area source gap BUS-86; no self-authorized numeric rule",
+      "safe_area_source": "https://secure.facebook.com/business/ads/facebook-instagram-reels-ads",
+      "source_limit": "Ads safe-zone checker is not an established organic Reel numeric coordinate rule; no device preview inspected"
+    }
+  },
+  "candidate": {
+    "name": "CWC-REEL-0001_review_v0.4.mp4",
+    "sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+    "bytes": 1445660,
+    "format": "H264/yuv420p, 1080x1920, 30 fps CFR, 900 frames, 30 s; AAC stereo 48kHz 30s; complete decode PASS",
+    "aac_packet_sha256": "49bdabec4a06a55f3e527b5d01877f177c5a7035a4b5d0f1d34a76da52e856fb",
+    "aac_unchanged_from_v03": true,
+    "scene_boundaries": [
+      0,
+      3.1,
+      8.5,
+      10.8,
+      18,
+      30
+    ],
+    "transition": "recreated 0.30 s blue fades, preserved beat boundaries; not byte-identical video",
+    "corrections": [
+      "live yellow to #FDCF00, pale text to #FFFFFF",
+      "noncanonical decorative fills/strokes to exact palette; no new graphics",
+      "schedule headline 70 to 76 px",
+      "phone key number 66 to 92 px",
+      "tagline 43/600 to 44/700"
+    ],
+    "source_raster_diffs": [
+      29500,
+      22004,
+      133084,
+      49612,
+      88432
+    ],
+    "scene_sha256": [
+      "9016ca0715da6d96d869ed331a74837c08c21a9bea2e54be57863c0eb5cc9d73",
+      "31a33dd295986304abbec3d3addc0f73c1c01b4515984cba894683842b7a3370",
+      "f4abc9be23ade4582b77b69cb00aa00c772902cea8cdd0f535876125bef7a2d7",
+      "8f44037733d67d4ba0aea74e557d0a6eac7cfa2fa26d45373504978dcfd87f66",
+      "c81f839240d52835a78a3683d488a0a9ef7ae814b7d426d13dc8c29733c3a31f"
+    ],
+    "changed_pixels_under_nonzero_asset_alpha": 0,
+    "archive": "conversation-local, no canonical archive asserted",
+    "owner_accepted_v04": false
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "status": "PARTIALLY RESOLVED",
+      "evidence": "STG03–06 current-date records reconciled; STG07 still open, formal STG08 entry prohibited until output contract met."
+    },
+    {
+      "id": "F-02",
+      "status": "UNRESOLVED",
+      "classification": "source/evidence defect",
+      "evidence": "AAC exact packet identity proves approved audio preserved, not its transcript. Local speech-recognition model unavailable; ElevenLabs uploaded exact v4 file not found as available workspace asset. Human transcript comparison or exact-file ASR needed."
+    },
+    {
+      "id": "F-03",
+      "status": "REMEDIATED",
+      "classification": "visual defect",
+      "evidence": "deterministic source token correction, source pixel masks preserve assets; minimum headline/data sizes fixed, exact role tracking not independently measured."
+    },
+    {
+      "id": "F-04",
+      "status": "UNRESOLVED",
+      "classification": "Canonical/policy ambiguity",
+      "evidence": "BUS-86 organic numeric geometry open; Meta ads guidance is not organic numeric authority; no actual device preview.",
+      "route": "human/governance checkpoint with actual nonpublic preview; no new global standard or invented coordinates"
+    }
+  ],
+  "stg08": {
+    "status": "NOT ENTERED; preflight checks only",
+    "reason": "STG07 output contract and safe-area human checkpoint remain unresolved; no READY_FOR_QA",
+    "formal_verdict": null
+  },
+  "stg09": {
+    "status": "CONDITIONAL DRAFT ONLY",
+    "media_sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+    "caption_sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+    "sensitive_claim": "YES",
+    "requires": "formal STG08 PASS, exact candidate acceptance, explicit human approval and sensitive claim sign-off",
+    "publication_authorized": false
+  },
+  "publication": "NOT AUTHORIZED; no schedule or publishing"
+}
