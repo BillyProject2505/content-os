@@ -1,0 +1,70 @@
+{
+  "content_item_id": "CWC-REEL-0001",
+  "issue": "BUS-186",
+  "date": "2026-12-08",
+  "timezone": "Asia/Makassar",
+  "approval": {
+    "stage": "STG-09",
+    "decision": "APPROVE",
+    "authority": "CWC Domain Owner",
+    "record": "projects/cwc/content/approval/CWC-REEL-0001.stg09-approval.json",
+    "sensitive_claim": "YES",
+    "sensitive_claim_signoff": true,
+    "qa": "HYBRID PASS 21/21, PR #270, Register v1.52, post-merge CI #47970754892 SUCCESS",
+    "scope": "Exact v0.4 MP4 and v0.2 caption only; no publication or scheduling authorization"
+  },
+  "release_identity": {
+    "id": "CWC-REEL-0001-R1",
+    "platform": "Instagram Reels",
+    "account": "@cozwecare.id",
+    "visual": {
+      "revision": "v0.4",
+      "filename": "CWC-REEL-0001_Visual-v0.4.mp4",
+      "sha256": "39e5582f23003025bb9e008b689a31aba4531a1c6849871b981c4c70f4c7ae99",
+      "bytes": 1445660,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "duration_seconds": 30,
+      "fps": 30,
+      "frames": 900,
+      "video_codec": "H.264",
+      "pixel_format": "yuv420p",
+      "audio": "AAC stereo 48kHz",
+      "order": 1,
+      "drive_id": "13jv9jXDND_yZnqwjizXJo3MCpVjRRuQA",
+      "url": "https://drive.google.com/file/d/13jv9jXDND_yZnqwjizXJo3MCpVjRRuQA/view?usp=drivesdk"
+    },
+    "caption": {
+      "revision": "v0.2",
+      "filename": "CWC-REEL-0001_Caption-v0.2.txt",
+      "sha256": "d739fd56035992385e5a084478d381bc8921480188079dd9da8833486d78a4e7",
+      "bytes": 775,
+      "encoding": "UTF-8 with final LF",
+      "drive_id": "1JN_P0kPNOoR1zjrSFv7hfben4Qdz6Szk",
+      "url": "https://drive.google.com/file/d/1JN_P0kPNOoR1zjrSFv7hfben4Qdz6Szk/view?usp=drivesdk"
+    },
+    "archive": {
+      "folder_id": "1qIPELmCXU8ouN1FdhdL0Xh1LID5ochgo",
+      "url": "https://drive.google.com/drive/folders/1qIPELmCXU8ouN1FdhdL0Xh1LID5ochgo",
+      "verification": "PASS: source and Drive metadata SHA-256 and byte lengths match; downloaded both raw files and locally recomputed SHA-256 and cmp byte-for-byte equality.",
+      "lock_semantics": "Checksum-bound logical lock; no Drive ACL changes or provider immutability asserted. Reverify exact hashes before execution.",
+      "historical_media": "v0.3 remains unchanged in conversation storage, not part of R1."
+    }
+  },
+  "readiness": {
+    "result": "PASS",
+    "lifecycle_transition": [
+      "READY_FOR_APPROVAL",
+      "APPROVED",
+      "READY_FOR_PUBLICATION"
+    ],
+    "release_execution_authorized": false,
+    "auto_publish": false,
+    "scheduled_at": null,
+    "published": false,
+    "platform_evidence": null,
+    "notes": "Internal release preparation only. No Meta upload, dispatch, schedule or live post. Any change to either bound artifact invalidates approval binding. Reconfirm operational service dates if execution delayed beyond the approved 8–11 Dec 2026 service window. BUS-86 global gap open; exact-item human preview verification recorded in QA."
+  }
+}
