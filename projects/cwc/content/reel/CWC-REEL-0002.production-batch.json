@@ -1,0 +1,277 @@
+{
+  "content_item_id": "CWC-REEL-0002",
+  "tracker": "BUS-187",
+  "date": "2026-12-10",
+  "authority": {
+    "workflow": "DIUA-DIC-000017@1.22",
+    "qa": "DIUA-DIC-000019@1.32",
+    "format": "DIUA-DIC-000030@1.4",
+    "cpb": "DIUA-DIC-000012@2.23",
+    "cab": "DIUA-DIC-000015@1.36",
+    "register_baseline": "DIUA-DIC-000027@1.54"
+  },
+  "owner_production_authorization": {
+    "verbatim": "Saya approve konsep, research, script, caption, storyboard dan creative direction CWC-REEL-0002. Lanjutkan registrasi, voice-over, asset preparation, visual production, rendering dan QA dalam satu production batch. Sederhanakan orkestrasi dan jangan lakukan publikasi.",
+    "stg09": false,
+    "publication_authorized": false
+  },
+  "stages": {
+    "stg01_02": {
+      "result": "PASS on allocation merge",
+      "brief": {
+        "title": "Pentingnya PrEP",
+        "purpose": "Evergreen PrEP prevention motivation/benefit and DM service navigation",
+        "audience": "Manado-relevant Instagram audience considering PrEP, Indonesian language",
+        "primary_cta": "DM @cozwecare.id for information and access navigation, not clinical prescribing"
+      },
+      "duplicate": {
+        "disposition": "D1 / RELATED CONTENT → ALLOW",
+        "related": [
+          "CWC-CRSL-0001",
+          "CWC-POSTER-0004",
+          "CWC-STORY-0002",
+          "CWC-STORY-0003",
+          "CWC-REEL-0001"
+        ],
+        "rationale": "Motivate prevention uptake with qualified risk-reduction evidence rather than explain general definition/boundaries, adherence, initial-step quiz or dated service schedule. Historical partial evidence retained."
+      }
+    },
+    "stg03": {
+      "result": "PASS written claims",
+      "source_coverage": [
+        {
+          "claim": "PrEP prevents HIV before exposure",
+          "classification": "explicit evidence",
+          "source": "https://www.cdc.gov/hiv/prevention/prep.html",
+          "reliability": "CDC public health guidance for definition, not local service availability"
+        },
+        {
+          "claim": "When taken as prescribed, PrEP lowers sexual HIV acquisition risk by about 99%",
+          "classification": "explicit evidence",
+          "source": "https://www.cdc.gov/hivnexus/hcp/prep/",
+          "reliability": "CDC clinical guidance, high reliability for scoped relative risk reduction, not absolute guarantee or injection-exposure estimate; applies to studied appropriate regimens, no local regimen inferred"
+        },
+        {
+          "claim": "Test HIV before initiating, consult qualified health worker",
+          "classification": "explicit evidence",
+          "source": "https://www.cdc.gov/hiv/prevention/prep.html",
+          "reliability": "CDC general guidance; local context WHO Indonesia publication 30 Oct 2023: https://www.who.int/indonesia/news/publications/other-documents/guidelines-for-oral-pre-expose-prophylaxis-(prep)-program-for-people-at-high-risk-of-hiv-infection-in-indonesia. No clinic-specific SOP inferred."
+        },
+        {
+          "claim": "PrEP does not prevent other STIs; condoms and sexual-health screening remain important",
+          "classification": "explicit evidence",
+          "source": "https://www.cdc.gov/hiv/prevention/prep.html; https://www.cdc.gov/hivnexus/hcp/prep/",
+          "reliability": "CDC public/clinical guidance, no guarantee for every STI"
+        },
+        {
+          "claim": "DM CWC for navigation",
+          "classification": "nonclinical editorial CTA",
+          "source": "Owner-approved brief",
+          "reliability": "No promise of availability, pricing, or eligibility"
+        }
+      ],
+      "sensitive_claim": "YES",
+      "retrieved_date": "2026-12-10"
+    },
+    "stg04": {
+      "result": "PASS",
+      "format": "FORMAT-REEL v1.4",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "plan": [
+        {
+          "beat": "hook",
+          "seconds": [
+            0,
+            3.5
+          ],
+          "presenter": "White Jacket / Point Left"
+        },
+        {
+          "beat": "definition",
+          "seconds": [
+            3.5,
+            8
+          ],
+          "asset": "AS-005"
+        },
+        {
+          "beat": "qualified risk reduction",
+          "seconds": [
+            8,
+            16.5
+          ]
+        },
+        {
+          "beat": "empowerment",
+          "seconds": [
+            16.5,
+            20.5
+          ],
+          "presenter": "Blue Jacket / Open Palm"
+        },
+        {
+          "beat": "test, consult, DM",
+          "seconds": [
+            20.5,
+            32
+          ]
+        }
+      ],
+      "timing": "Provisional visual timing pending exact narration transfer and synchronization",
+      "requirements": [
+        "AS-001",
+        "AS-002",
+        "AS-003",
+        "AS-004",
+        "AS-005",
+        "Montserrat",
+        "Amir narration",
+        "original instrumental"
+      ],
+      "cover": "No separate cover",
+      "safe_area": "BUS-86 organic numeric source gap remains; actual preview checkpoint per prior item precedent, no numeric inference"
+    },
+    "stg05": {
+      "result": "PASS written approved copy",
+      "script_v01": "Perlindungan diri bisa dimulai lebih awal.\n\nKenali PrEP, salah satu pilihan untuk mencegah HIV sebelum terpapar.\n\nJika digunakan sesuai anjuran, PrEP dapat menurunkan risiko tertular HIV melalui hubungan seksual sekitar sembilan puluh sembilan persen.\n\nJadikan pencegahan bagian dari hidupmu.\n\nMau mulai PrEP? Lakukan tes HIV dan konsultasikan dengan tenaga kesehatan.\n\nHubungi Coz We Care untuk informasi dan akses layanan.\n\nStay Safe. Stay Healthy.\n",
+      "script_sha256": "b8fe80e594219e945edf6880ce182902ed8a740ae76c6dddd79cee588e06ba60",
+      "script_bytes": 451,
+      "caption_v01": "💙 Perlindungan diri bisa dimulai lebih awal.\n\nPrEP adalah salah satu pilihan pencegahan HIV yang bisa membantu kamu menjaga kesehatan seksual.\n\nJika digunakan sesuai anjuran, PrEP dapat menurunkan risiko tertular HIV melalui hubungan seksual sekitar 99%.\n\nNamun, PrEP tidak mencegah infeksi menular seksual lainnya. Kondom, pemeriksaan kesehatan seksual, dan penggunaan PrEP sesuai anjuran tetap penting.\n\nMau mulai PrEP? Awali dengan tes HIV dan konsultasi bersama tenaga kesehatan.\n\n📩 DM kami untuk informasi dan bantuan mengakses layanan PrEP.\n\nStay Safe. Stay Healthy. 💙\n\nFollow @cozwecare.id dan bagikan informasi ini kepada teman yang membutuhkan.\n\n#CozWeCare #PrEP #PencegahanHIV #KesehatanSeksual #Manado\n",
+      "caption_sha256": "46445e85dc7961faff9a2328719e0a9c4f93ae2307d5305ab6c89eec26c10dce",
+      "caption_bytes": 722,
+      "encoding": "UTF-8, final LF; caption plain text retains wording (display emphasis omitted)",
+      "visual_copy_adaptation": "Opening text condensed from Perlindungan diri bisa dimulai lebih awal to Lindungi diri lebih awal to meet width; no new clinical claim; voice script unchanged. Added supporting Kenali pilihanmu. Source label CDC.",
+      "editorial_checks": "5 hashtags including #Manado; follow/share and single primary DM CTA; sexual route and prescribed use qualifier present together with 99%."
+    },
+    "stg06": {
+      "result": "BLOCKED pending delivery of exact generated narration file; 9/9 brand asset/font hashes verified",
+      "validated_assets": [
+        {
+          "car": "CWC-OBJ-000001",
+          "mode": "EXACT_REUSE",
+          "file": "CWC_Master.svg",
+          "drive_id": "1If3wZTeAs-HrRHn982H1J6-qPwpt28bC",
+          "sha256": "04f7f7f46f6fc58c5e244b8c8f07e38d30b5f7faaf8179d5696aa55fd366da3a"
+        },
+        {
+          "car": "CWC-OBJ-000002",
+          "mode": "GENERATIVE_REFERENCE via BUS-94 previously approved reusable derivative",
+          "file": "CWC_AS002_Kaz_White-Jacket_Point-Left_FullBody_REUSABLE_v1.0.png",
+          "drive_id": "1Vlh1cORMn5jMBQFmkXh5d9faYYuJaDjF",
+          "sha256": "e0fbb96e5261b7849420df7db8359d9b80d7f1184f32c1cbfce0ceaccc50cf80"
+        },
+        {
+          "car": "CWC-OBJ-000002",
+          "mode": "GENERATIVE_REFERENCE via BUS-94 previously approved reusable derivative",
+          "file": "CWC_AS002_Kaz_Blue-Jacket_Open-Palm_FullBody_REUSABLE_v1.0.png",
+          "drive_id": "1ik0nB3ajvhCmu0e5YLl4O9evtnWle6fM",
+          "sha256": "464ea5391aa5a34bba007f8af7fea13a4c481ee95d7993996db86c2557de3ec3"
+        },
+        {
+          "car": "CWC-OBJ-000003",
+          "mode": "TOKEN_CONTROLLED",
+          "tokens": [
+            "#0B3D9E",
+            "#FFFFFF",
+            "#FDCF00"
+          ]
+        },
+        {
+          "car": "CWC-OBJ-000004",
+          "mode": "EXACT_REUSE",
+          "file": "CWC-CRS-AS-004_Footer-White_CANONICAL.svg",
+          "drive_id": "1KHhReT_dIUR0d33Lm7mfDr2Ct_2LDYPm",
+          "sha256": "f38b7e4f07df5c13275fb01e08952db4d7fc45b783cf23f052d4ce8eb64ad4d0"
+        },
+        {
+          "car": "CWC-OBJ-000005",
+          "mode": "EXACT_REUSE",
+          "file": "CWC-CRS-AS-005_PrEP-Bottle_Transparent_v1.0_CANONICAL.png",
+          "drive_id": "1v24A-JvecJ_Y-pWOVDvuqdHGgvywSwno",
+          "sha256": "c9bfc2dfe13bace3598f5887fa8297c2755356f56b9ece46663c9a2b0c86d8fc"
+        }
+      ],
+      "font_pins": {
+        "Bold": "7fa93d7daa5c2f881a6727229c211782de6b76008fbd6346b3d7664e8fc83f43",
+        "Medium": "cd161cba3a3cdcf68ad721920fcd164c87e7b7cc9e6bad510278c3fa378d91d2",
+        "SemiBold": "9c4db3814875410e7d64fdc8e69676c3b84968bb15bf3ace8b3944c59fbc56b6",
+        "ExtraBold": "5cf0a23133ccce35f9e115b8dbbf90434201827bc2465d12f9d91bbf02cf9466"
+      },
+      "narration": {
+        "provider": "ElevenLabs",
+        "voice": "Amir - Casual Indonesian",
+        "voice_id": "r0Mp7VJt12woQ31AENlv",
+        "model": "eleven_v4",
+        "flow_id": "TYGXQy1G5DgB1LVALGzu",
+        "session_id": "WPS1TE0W8bXk141kSy5z",
+        "generation_id": "NaQDjokqaTi0DCx9A7LL",
+        "duration_seconds": 27.84,
+        "generation_status": "COMPLETED",
+        "credits": 450,
+        "estimated_usd": 0.045,
+        "transfer_status": "BLOCKED: direct container download not available and curl DNS failure; no duplicate take; original prompt equals approved script excluding final LF",
+        "flow_url": "https://elevenlabs.io/app/flows/TYGXQy1G5DgB1LVALGzu"
+      },
+      "instrumental": {
+        "filename": "CWC-REEL-0002_music-original.wav",
+        "sha256": "1fae65e1df9a9703df9aead5331c7259ae93f42a694a45db035d2500bc99cd83",
+        "duration": 32,
+        "source": "Locally synthesized original modern uplifting chord/pluck/bass bed, no external samples or added credits"
+      }
+    },
+    "stg07": {
+      "result": "Provisional visual candidate produced outside closed formal STG07, not final audiovisual output",
+      "name": "CWC-REEL-0002_visual-review_v0.1.mp4",
+      "sha256": "6c03d8de21c707989b883a09063186ed99fbda7eb65e306419b52ad74e4d9e10",
+      "bytes": 3077492,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "frames": 960,
+      "duration": 32,
+      "codec": "H264 yuv420p + AAC stereo 48kHz (instrumental only)",
+      "storyboard_sha256": "b71cca509b1abd57861b4eb02b163d63f2fba5d9d95920a9208d38282a2a5ab2",
+      "layout": "Opening left anchor x72, measured copy max x507.8; approved White Jacket source .58 scale at x488/y570, alpha24 visible approx x576–1004, 6px vertical sine movement. Alternate Blue Jacket in scene 4. Exact SVG rasterized unchanged, bottle source uniform scaling only. Live text and graphic tokens canonical. Separate opening typography fade and minimal vertical asset movement.",
+      "archive": "Conversation-local review only; canonical final archive after STG09"
+    },
+    "stg08": {
+      "result": "PRELIMINARY QA only; formal STG08 not entered",
+      "checks": {
+        "full_decode": "PASS",
+        "frame_count": "PASS 960",
+        "resolution": "PASS",
+        "approved_source_hashes": "PASS 9/9",
+        "opening_copy_extent": "PASS x507.8 < x551",
+        "source_palette": "PASS",
+        "typography": "Source sizes verified; exact line tracking not independently measured",
+        "actual_render": "5 extracted MP4 frames directly visually reviewed, no observed clipping",
+        "claim_context": "PASS 99% displayed with sexual acquisition and use-as-directed qualifier; no guarantee",
+        "caption": "PASS exactly five hashtags, official account, DM primary",
+        "music_only_loudness": "-23.1 LUFS, -11.2 dBTP (not final mix target)",
+        "voice_transcript": "NOT CHECKED; exact narration bytes unavailable",
+        "sync": "NOT CHECKED",
+        "instagram_preview": "NOT CHECKED; item-specific owner preview needed; global BUS-86 unresolved"
+      },
+      "formal_verdict": null
+    },
+    "stg09": {
+      "status": "PENDING",
+      "sensitive_claim": "YES",
+      "explicit_human_signoff": false
+    }
+  },
+  "current_lifecycle": "IN_ASSET_PREPARATION",
+  "exception_status": "BLOCKED",
+  "reason": "Pending narration delivery is an asset dependency per Workflow STG06; preliminary visual production and QA do not silently waive stage contract.",
+  "publication": {
+    "authorized": false,
+    "scheduled": false,
+    "published": false,
+    "auto_publish": false
+  }
+}
