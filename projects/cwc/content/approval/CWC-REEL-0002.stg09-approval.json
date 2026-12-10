@@ -1,0 +1,77 @@
+{
+  "schema": "cwc-stg09-owner-approval-v1",
+  "approval_id": "CWC-REEL-0002-STG09-20261210",
+  "content_item_id": "CWC-REEL-0002",
+  "title": "Pentingnya PrEP",
+  "stage": "STG-09",
+  "decision": "APPROVED",
+  "decision_date": "2026-12-10",
+  "timezone": "Asia/Makassar",
+  "approver": {
+    "name": "Billy Fernando Mende",
+    "role": "CWC Domain Owner",
+    "authority": "DIUA-DIC-000017@1.22 STG-09 / §18; DIUA-DIC-000019@1.32 §17.1"
+  },
+  "explicit_human_decision": {
+    "verbatim": "Saya approve STG-09 Human Approval CWC-REEL-0002, audiovisual v0.2, caption v0.1, termasuk SENSITIVE_CLAIM=YES. Lanjutkan Final Media Lock, arsip canonical Google Drive, Approved Release Identity, serta sinkronisasi GitHub dan Linear dalam satu batch. Jangan lakukan publikasi atau penjadwalan.",
+    "linear_evidence_issue": "BUS-187",
+    "linear_decision_record_comment_id": "94c3b731-6871-4387-98c4-c64db9ace6db"
+  },
+  "sensitive_claim_signoff": {
+    "classification": "YES",
+    "explicit_owner_signoff": "APPROVED",
+    "claim": "Jika digunakan sesuai anjuran, PrEP dapat menurunkan risiko tertular HIV melalui hubungan seksual sekitar 99%.",
+    "scope": "Exact final audiovisual and caption, qualified sexual HIV risk reduction, HIV testing and consultation before starting PrEP, and other-STI limitation; no absolute efficacy, individual eligibility, local service availability or regimen guarantee.",
+    "clinical_license_or_physician_signoff_claimed": false
+  },
+  "approved_package": {
+    "platform": "Instagram Reels",
+    "account": "@cozwecare.id",
+    "media": {
+      "revision": "v0.2",
+      "filename": "CWC-REEL-0002_review_v0.2.mp4",
+      "sha256": "49a20b3a260c276aef47fbf0c8be0896f7dfce6fec3f242c96524aff9a98ff16",
+      "bytes": 3417841,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "duration_seconds": 32,
+      "fps": 30,
+      "frames": 960,
+      "order": 1
+    },
+    "caption": {
+      "revision": "v0.1",
+      "filename": "CWC-REEL-0002_caption_v0.1.txt",
+      "sha256": "46445e85dc7961faff9a2328719e0a9c4f93ae2307d5305ab6c89eec26c10dce",
+      "bytes": 722,
+      "encoding": "UTF-8 with final LF"
+    },
+    "historical_v01": {
+      "sha256": "6c03d8de21c707989b883a09063186ed99fbda7eb65e306419b52ad74e4d9e10",
+      "not_release_artifact": true
+    }
+  },
+  "prerequisites": {
+    "qa_record_path": "projects/cwc/content/qa/CWC-REEL-0002.stg08-qa.json",
+    "qa_record_blob_sha": "6f002145e1171bc7399dc791921ea1bb38388715",
+    "qa_verdict": "PASS",
+    "qa_criteria_passed": 21,
+    "method": "HYBRID",
+    "register_version": "1.57",
+    "preapproval_lifecycle": "READY_FOR_APPROVAL",
+    "qa_pr": 275,
+    "post_merge_ci": 48477232292,
+    "duplicate_disposition": "D1 / RELATED CONTENT → ALLOW"
+  },
+  "owner_approval_boundaries": {
+    "approval_invalidated_if_any_bound_artifact_or_caption_changes": true,
+    "publication_authorized": false,
+    "publishing_executed": false,
+    "publishing_scheduled": false,
+    "auto_publish": false
+  },
+  "transition": "READY_FOR_APPROVAL → APPROVED; separate internal release readiness only",
+  "release_record": "projects/cwc/content/reel/CWC-REEL-0002.release.json"
+}
