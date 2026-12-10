@@ -1,0 +1,84 @@
+{
+  "content_item_id": "CWC-REEL-0002",
+  "tracker": "BUS-187",
+  "date": "2026-12-10",
+  "previous_batch": "projects/cwc/content/reel/CWC-REEL-0002.production-batch.json",
+  "previous_register": "DIUA-DIC-000027@1.55",
+  "resolution": {
+    "prior_exception": "BLOCKED",
+    "reason": "Owner supplied two Amir MP3 takes in current conversation. Take A selected; source bytes available. No assertion of identical generation identity to the previously completed ElevenLabs flow because duration differs and no original source hash was available.",
+    "stg06": "PASS asset delivery resolved; approved brand assets and font pins retained; selected Owner-supplied voice-over now available.",
+    "stg07": "IN_VISUAL_PRODUCTION; audiovisual candidate rendered, pending item-specific review and transcript/overlay verification.",
+    "new_exception": "GOVERNANCE_REVIEW",
+    "scope": "BUS-86 item-specific Instagram preview checkpoint; no canonical numerical safe-area geometry invented."
+  },
+  "narration": {
+    "takes": [
+      {
+        "label": "A",
+        "filename": "ElevenLabs_2026-12-10T04_50_20_Amir - Casual Indonesian_pvc_s50_sim75_v4.mp3",
+        "sha256": "95515967808e953439998131cc542d779c35f29e8c327877959887b8ac35b83a",
+        "seconds": 27.872653,
+        "peak_dbfs": -2.1295,
+        "rms_dbfs": -19.2399,
+        "selected": true
+      },
+      {
+        "label": "B",
+        "filename": "ElevenLabs_2026-12-10T04_50_20_Amir - Casual Indonesian_pvc_s50_sim75_v4 2.mp3",
+        "sha256": "d7df2584ff1b9009797d14c8bc5fefb46e39fa1b4e07ded535a382395c464f29",
+        "seconds": 27.637551,
+        "peak_dbfs": -1.5056,
+        "rms_dbfs": -19.1264,
+        "selected": false
+      }
+    ],
+    "selection": "A for greater headroom and slightly longer pauses; no new generation; exact word-level script match requires human confirmation.",
+    "analysis": "20 ms RMS quiet-window analysis, threshold -36 dBFS; pauses at 2.42–2.76, 6.92–7.24, 14.94–15.24, 17.54–17.84, 22.24–22.54, 25.66–26.02 s. Approximate scene alignment, not ASR word timestamps."
+  },
+  "media": {
+    "revision": "v0.2",
+    "filename": "CWC-REEL-0002_review_v0.2.mp4",
+    "sha256": "49a20b3a260c276aef47fbf0c8be0896f7dfce6fec3f242c96524aff9a98ff16",
+    "bytes": 3417841,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 960,
+    "duration_seconds": 32,
+    "video": "H.264 yuv420p",
+    "audio": "AAC stereo 48kHz",
+    "scene_boundaries_seconds": [
+      0,
+      3.1,
+      7.6,
+      15.6,
+      18.2,
+      32
+    ],
+    "method": "Retime original five rendered segments, preserving frames/layout and source assets; 300ms voice delay; highpass 75 Hz; dynamic compression; original music gain 0.24 during speech then ramp to 0.54; 2s music fade; limiter 0.85. No visual regeneration.",
+    "integrated_lufs": -18.4,
+    "true_peak_dbtp": -3.3,
+    "decode": "PASS, no decode warnings",
+    "storyboard_sha256": "a93b4f0e5e13963427b5f3ebda228cfe3c7c0cfe0b6ecc7c71c16d3dcec54189",
+    "historical_v01_sha256": "6c03d8de21c707989b883a09063186ed99fbda7eb65e306419b52ad74e4d9e10",
+    "script_sha256": "b8fe80e594219e945edf6880ce182902ed8a740ae76c6dddd79cee588e06ba60",
+    "caption_sha256": "46445e85dc7961faff9a2328719e0a9c4f93ae2307d5305ab6c89eec26c10dce",
+    "music_sha256": "1fae65e1df9a9703df9aead5331c7259ae93f42a694a45db035d2500bc99cd83"
+  },
+  "qa_preflight": {
+    "technical": "PASS",
+    "five_scene_actual_render_review": "PASS visual readability, qualified 99% claim in one scene, exact earlier copy and visual sources",
+    "transcript": "UNRESOLVED: no independent exact transcript comparison; Owner confirmation needed",
+    "safe_area": "UNRESOLVED: actual nonpublic Instagram preview required, BUS-86 numeric source gap remains",
+    "formal_stg08_verdict": null,
+    "sensitive_claim": "YES"
+  },
+  "state": "IN_VISUAL_PRODUCTION",
+  "publication_authorized": false,
+  "scheduled": false,
+  "published": false,
+  "stg09_approved": false
+}
