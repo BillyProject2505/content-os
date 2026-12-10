@@ -1,0 +1,32 @@
+{
+  "content_item_id": "CWC-REEL-0002",
+  "date": "2026-12-10",
+  "authority": "DIUA-DIC-000017@1.22 §14.3; FORMAT-REEL v1.4; BUS-86",
+  "owner": "Billy Fernando Mende",
+  "owner_confirmation": "Saya approve audiovisual CWC-REEL-0002 v0.2 dan mengonfirmasi kesesuaian voice-over terhadap script serta safe area melalui preview Instagram. Tutup STG-08 Formal QA dan siapkan STG-09 Human Approval. Jangan lakukan publikasi atau penjadwalan.",
+  "media_sha256": "49a20b3a260c276aef47fbf0c8be0896f7dfce6fec3f242c96524aff9a98ff16",
+  "caption_sha256": "46445e85dc7961faff9a2328719e0a9c4f93ae2307d5305ab6c89eec26c10dce",
+  "script_sha256": "b8fe80e594219e945edf6880ce182902ed8a740ae76c6dddd79cee588e06ba60",
+  "resolution": "Owner accepts exact v0.2 audiovisual and confirms direct spoken-script conformity and actual Instagram preview safe area. Item-specific governance checkpoint resolved by human preview, not by a new canonical numeric rule.",
+  "affected_outputs": [
+    "STG-07 v0.2 audiovisual output and associated transcript/overlay evidence"
+  ],
+  "downstream_invalidation_scope": [],
+  "resume_target_stage": "VISUAL PRODUCTION",
+  "resume_target_lifecycle_state": "IN_VISUAL_PRODUCTION",
+  "external_canonical_update_required": false,
+  "exception_transition": "GOVERNANCE_REVIEW → NONE; resume frozen stage/state",
+  "stg07": {
+    "output_contract": "PASS",
+    "transition": "IN_VISUAL_PRODUCTION → READY_FOR_QA",
+    "evidence": "Prior merged batch and AV integration records, freshly matched source and output SHA-256 hashes, 960 frames and complete decode, Owner exact candidate acceptance/script/preview confirmation.",
+    "no_media_change": true
+  },
+  "limitations": [
+    "Transcript and device overlay are Owner-attested; no independent AI speech transcription or device inspection.",
+    "BUS-86 global numeric gap remains open; no canonical change.",
+    "Selected Owner-supplied Take A identity to original ElevenLabs generation is not asserted."
+  ],
+  "publication_authorized": false,
+  "scheduled": false
+}
