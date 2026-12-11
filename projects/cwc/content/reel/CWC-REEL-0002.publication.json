@@ -1,0 +1,63 @@
+{
+  "content_item_id": "CWC-REEL-0002",
+  "release_id": "CWC-REEL-0002-R1",
+  "tracker": "BUS-187",
+  "recorded_date": "2026-12-11",
+  "timezone": "Asia/Makassar",
+  "occurrence": {
+    "type": "ORIGINAL",
+    "platform": "Instagram",
+    "approved_format": "REEL",
+    "account": "@cozwecare.id",
+    "method": "MANUAL_OWNER_REPORTED",
+    "status": "PUBLISHED",
+    "actual_publication_time": "2026-12-10T19:30:00+08:00",
+    "time_precision": "MINUTE",
+    "scheduled_at": null,
+    "permalink": "https://www.instagram.com/p/DgxDR7qj4Bz/",
+    "owner_supplied_url": "https://www.instagram.com/p/DgxDR7qj4Bz/?bqrl=ajRjaGVvZ2E0ejNm",
+    "shortcode": "DgxDR7qj4Bz",
+    "numeric_media_id": null
+  },
+  "evidence": {
+    "source": "Owner direct report, current conversation 2026-12-11",
+    "verbatim": "https://www.instagram.com/p/DgxDR7qj4Bz/?bqrl=ajRjaGVvZ2E0ejNm kemarin 19.30",
+    "verification": "OWNER_CONFIRMED",
+    "independent_platform_verification": "UNAVAILABLE: direct Instagram permalink access failed",
+    "time_basis": "Yesterday relative to 2026-12-11 08:05 WITA means 2026-12-10; 19:30 WITA inferred from established project timezone; seconds not supplied",
+    "release_binding": "Reconciled to immediately preceding approved R1 by conversation context; live binary identity, caption and platform metadata not independently retrieved; /p/ permalink alone does not establish platform media type.",
+    "approved_source": {
+      "record": "projects/cwc/content/reel/CWC-REEL-0002.release.json",
+      "media_revision": "v0.2",
+      "media_sha256": "49a20b3a260c276aef47fbf0c8be0896f7dfce6fec3f242c96524aff9a98ff16",
+      "caption_revision": "v0.1",
+      "caption_sha256": "46445e85dc7961faff9a2328719e0a9c4f93ae2307d5305ab6c89eec26c10dce",
+      "drive_folder": "https://drive.google.com/drive/folders/1I8-wYBZhMDHXEJhk6O3SDqsZr_pvE4O1"
+    },
+    "prior_approval": "STG-09 APPROVED, SENSITIVE_CLAIM=YES, formal hybrid QA PASS 21/21; release PR #276, post-merge CI #48477992236 SUCCESS"
+  },
+  "closure": {
+    "basis": "Existing register precedent CWC-REEL-0001, Owner-confirmed manual publication; independent metadata verification explicitly distinguished",
+    "transition": [
+      "READY_FOR_PUBLICATION",
+      "PUBLISHED",
+      "RECORDED"
+    ],
+    "stg10": "Owner reported manual publication; no assistant publication execution",
+    "stg11": "Record one original occurrence and final lineage; preserve prior release, approval and QA snapshots",
+    "no_new_content_id": true,
+    "no_schedule_created": true,
+    "no_republish": true,
+    "auto_publish": false,
+    "release_readiness_snapshot_preserved": true,
+    "exception_status": "NONE",
+    "unverified": [
+      "live artifact byte identity",
+      "live caption",
+      "platform timestamp",
+      "numeric media ID",
+      "platform account and media type"
+    ],
+    "global_safe_area_gap": "BUS-86 unchanged"
+  }
+}
