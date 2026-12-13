@@ -1,0 +1,187 @@
+{
+  "schema": "sdoh-christmas2026-manual-release-v1",
+  "version": "1.0",
+  "campaign": "CHRISTMAS2026",
+  "tracker": "BUS-182",
+  "status": "MANUAL_RELEASE_AUTHORIZED",
+  "owner_approval": {
+    "date": "2026-12-13",
+    "timezone": "Asia/Makassar",
+    "evidence": "Saya otorisasi publikasi manual seluruh delapan konten Christmas Seasonal Campaign 2026 BUS-182 sesuai tanggal editorial dan pukul 19.30 WITA. Siapkan paket delivery individual, sinkronkan status otorisasi publikasi manual ke GitHub, Linear dan Google Calendar, serta aktifkan reminder kalender. Pertahankan Final Media Lock dan Music Direction v1.0. Jangan aktifkan auto-publishing.",
+    "scope": "Human-operated Instagram upload only at approved editorial dates and times; no machine publication authorization."
+  },
+  "final_media": {
+    "index_blob": "cf1657292dc03c2b1f2640c6bd7eb6a244244feb",
+    "archive_sha256": "f2a5209d06d4a8d8e821c935a358ec2e2cfb715fa3aecc5cb5a7c099107bf741"
+  },
+  "music_direction": {
+    "index_blob": "5e7977bc66c6b475acc72743ab1c64ba2ee29424",
+    "version": "1.0"
+  },
+  "delivery": {
+    "folder_id": "1zg364nZ4vdk-BaW3SaQJBq4kMCd8hFUv",
+    "verification": "Local archive SHA-256 and nested CRC; 40 JPEG byte hashes match original render reports and review package; 8 exact caption bytes; delivery ZIP CRC and Drive SHA-256 metadata 8/8 match."
+  },
+  "manual_release": {
+    "authorized": true,
+    "method": "HUMAN_ONLY",
+    "timezone": "Asia/Makassar",
+    "account": "@satudosisobathati",
+    "calendar_reminder_minutes": 15,
+    "calendar_role": "Human reminder only",
+    "insights_checkpoints_hours": [
+      24,
+      72,
+      168
+    ]
+  },
+  "publication": {
+    "activation_enabled": false,
+    "scheduled": false,
+    "authorized": false
+  },
+  "auto_publish": false,
+  "items": [
+    {
+      "content_id": "SDOH-SAGE-CAR-0026",
+      "theme": "SAGE",
+      "copy_fingerprint": "1a4af4e10f28226256b9f62ee022561fa59f5482e688c95c17d2ff62b305b227",
+      "planned_manual_at": "2026-12-15T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1zdmXqbGA2QAYY1T-Aj9S9OXz2PUPH4tx",
+        "url": "https://drive.google.com/file/d/1zdmXqbGA2QAYY1T-Aj9S9OXz2PUPH4tx/view?usp=drivesdk",
+        "bytes": 459355,
+        "sha256": "37d5f9f48cee4a09a1423ff2be60d653e3a750049dc3631ffd6f999d5ef14f6f",
+        "source_package_sha256": "4ebc310f1e4c85ccfa1506ece2934ade79f2ba46e48d16342ed73f166cb867d0",
+        "caption_sha256": "ce5bd6ef183fc84ee13d3b0492632a69fcfd7ad013dde55beab13028539dc24a"
+      },
+      "calendar_event_id": "7f4f836ae6cd4ee6968ff69707997c02"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0027",
+      "theme": "BURGUNDY",
+      "copy_fingerprint": "e3becd34b6e5b181a2ef36afa75adadfea31671f8cfa819513e477e91346562b",
+      "planned_manual_at": "2026-12-17T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1wUMIeca9eoXmsSyLQE6MfG0hurTfMXeg",
+        "url": "https://drive.google.com/file/d/1wUMIeca9eoXmsSyLQE6MfG0hurTfMXeg/view?usp=drivesdk",
+        "bytes": 458187,
+        "sha256": "c4c35a85f6dc5a4d622d92704a600d25e291423327f71c32f00b7e1f7724fabb",
+        "source_package_sha256": "076a3db4a2e4cf2de7038e2f7878b03fc21e5ae0f9b21d7f41aa754f98714f8e",
+        "caption_sha256": "925cc6dbaa4926f162496718cdc4e4c03ff97215832c537bf570e75446fcc4ec"
+      },
+      "calendar_event_id": "9f76b3596d2949d6a8662ea55717d512"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0027",
+      "theme": "SAGE",
+      "copy_fingerprint": "ca77291d04348e7f71670565690800cf529ad80e2139dc2080c31d5c6fb8f94c",
+      "planned_manual_at": "2026-12-18T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1wz_Kkb4y6YVzuTvsGEHp8sPSEKoefJlq",
+        "url": "https://drive.google.com/file/d/1wz_Kkb4y6YVzuTvsGEHp8sPSEKoefJlq/view?usp=drivesdk",
+        "bytes": 464075,
+        "sha256": "6dca846cc821210cfb01ac983e7a9c269bcd400abd97351dd323359fbd70cc48",
+        "source_package_sha256": "61aa35246aa2cf4a90710a96775ca486cf6662194a3552cf705ba5bf2c6dea9f",
+        "caption_sha256": "859c005a0286f6a77dc2cb8da1344286999b6b1acfa0f266dc657d02e3afa461"
+      },
+      "calendar_event_id": "49ff087ec544476092fab80f1dbb5e6b"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0028",
+      "theme": "BURGUNDY",
+      "copy_fingerprint": "f8dd4fe57a151835f465965aec2f719cf6554912c373814b23ec006aab163ba7",
+      "planned_manual_at": "2026-12-20T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1Uoysqz0w-QOfRs7gigckDDxR15IGg7a9",
+        "url": "https://drive.google.com/file/d/1Uoysqz0w-QOfRs7gigckDDxR15IGg7a9/view?usp=drivesdk",
+        "bytes": 477522,
+        "sha256": "521551a419a7856841eb66d8da8f5b6369d760389e84c05d97ab5e99ae13472a",
+        "source_package_sha256": "9b587d3088bdeed1f6162ddb154b8c6d3faefe040b2fff62e5bd9890771357e9",
+        "caption_sha256": "894f0e932391bcc7bcc31b82bf71d8e08bb14d0166270252cec91eb4a505ece3"
+      },
+      "calendar_event_id": "23de92abac6b4ba5b9de4e63f1ad743b"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0028",
+      "theme": "SAGE",
+      "copy_fingerprint": "b382cdf96d8cd26a4075b19b247b7512758b2eca05a617e6a7db0feb9d86cd7a",
+      "planned_manual_at": "2026-12-22T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "12-p7y8Ign6aXdXqEvaXb192CZj3NAIfD",
+        "url": "https://drive.google.com/file/d/12-p7y8Ign6aXdXqEvaXb192CZj3NAIfD/view?usp=drivesdk",
+        "bytes": 471508,
+        "sha256": "56221600835f594fd33b861d1f13da9ec89825e9142344b72faff272cd9407e5",
+        "source_package_sha256": "51bb202206f6ff227a96d2550b35e01320ec0d844840e2705527b223d5181643",
+        "caption_sha256": "73efb262ad03e43a01775efa07765ff633da9096d2fd8e5f1d9044f232400d33"
+      },
+      "calendar_event_id": "ab258f0ebbf94b65887120196463e9f7"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0029",
+      "theme": "BURGUNDY",
+      "copy_fingerprint": "1ae9a9e33aaa801439ef8f8a1d12f47ad63dfd043ea9d20d74f1807089807ed5",
+      "planned_manual_at": "2026-12-24T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1tKClDeOCcpPZcDSkA3a54qIVr-rdaWma",
+        "url": "https://drive.google.com/file/d/1tKClDeOCcpPZcDSkA3a54qIVr-rdaWma/view?usp=drivesdk",
+        "bytes": 470336,
+        "sha256": "d9c607c2f38fabea1ac393438e30e840bd984c4ae23f980d89f74cdfd186b4d2",
+        "source_package_sha256": "635121a919e49b3cb77f45d080b3c85ed0217d55051078f7c954a5dd1ed8f144",
+        "caption_sha256": "b11734a443b43bcd6a4d08f400e93b850cae8303de30b31ca6dca4e751b446b4"
+      },
+      "calendar_event_id": "7fe2739d10f7498c80d828f9897b40ed"
+    },
+    {
+      "content_id": "SDOH-SAGE-CAR-0029",
+      "theme": "SAGE",
+      "copy_fingerprint": "46adcd3750b9b248e0605725637933fd7694826b5851d493dec7d6084a290486",
+      "planned_manual_at": "2026-12-25T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1v27v7fBg1nuhjv50jtGYnp3qfWaBQmqD",
+        "url": "https://drive.google.com/file/d/1v27v7fBg1nuhjv50jtGYnp3qfWaBQmqD/view?usp=drivesdk",
+        "bytes": 467518,
+        "sha256": "4f0ace4947393c39c5083ea671c4d466a495d143c166d889404e0aa35b1b23c5",
+        "source_package_sha256": "d2d6cff987859daa1bdd993889fd71b970c15eb414ad8ecf585d23475178f38a",
+        "caption_sha256": "5d8eca99ecc04f6bdf6f9907f425ce0ff3d9a330260a565ccdc5ec122b875fba"
+      },
+      "calendar_event_id": "8bd67538e92b4e24ae14dc10440d5ba4"
+    },
+    {
+      "content_id": "SDOH-BURGUNDY-CAR-0030",
+      "theme": "BURGUNDY",
+      "copy_fingerprint": "1db0d3c86cf41d885765fd6501ee90fd8757de79b024dd3d06e9528db0339c11",
+      "planned_manual_at": "2026-12-27T19:30:00+08:00",
+      "manual_state": "AWAITING_MANUAL_PUBLICATION",
+      "actual_publication": null,
+      "delivery": {
+        "drive_file_id": "1tHfmj_-ZBcw43JRgLHQGVDRH-t0dOMxd",
+        "url": "https://drive.google.com/file/d/1tHfmj_-ZBcw43JRgLHQGVDRH-t0dOMxd/view?usp=drivesdk",
+        "bytes": 464837,
+        "sha256": "9a7ee002ba862e37a6b8be288435a8c576c0b0352052f2b07ca078adddfe68a8",
+        "source_package_sha256": "32da1b1e7f57f1e5dd8bfef2c4fae7e8fbeb8d94dce51c4ef399a57d7fcdf8e4",
+        "caption_sha256": "282db8d62a4a463bd31e99b9810e1b398d25934ebe50f83319f66ebeefa4cab2"
+      },
+      "calendar_event_id": "948070495bd748dbb96f3f5b9abebf22"
+    }
+  ],
+  "notes": [
+    "Immutable historical final-media and music indices remain unchanged; this record grants human manual release only.",
+    "Check account, slide order, caption, approved music availability and duplicate publication before uploading. Record permalink and actual WITA time after posting.",
+    "If approved song unavailable or not permitted, do not silently substitute. Obtain approval of alternative; no external audio."
+  ]
+}
