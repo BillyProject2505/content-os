@@ -76,8 +76,20 @@
       "theme": "BURGUNDY",
       "copy_fingerprint": "e3becd34b6e5b181a2ef36afa75adadfea31671f8cfa819513e477e91346562b",
       "planned_manual_at": "2026-12-17T19:30:00+08:00",
-      "manual_state": "AWAITING_MANUAL_PUBLICATION",
-      "actual_publication": null,
+      "manual_state": "PUBLISHED",
+      "actual_publication": {
+        "platform": "Instagram",
+        "account": "@satudosisobathati",
+        "method": "MANUAL_OWNER_REPORTED",
+        "status": "PUBLISHED",
+        "actual_publication_time": "2026-12-17T19:30:00+08:00",
+        "time_precision": "MINUTE",
+        "permalink": "https://www.instagram.com/p/DhDFWFnHVNg/",
+        "owner_supplied_url": "https://www.instagram.com/p/DhDFWFnHVNg/?lqvp=aDc2d2Nra2V1a2Np",
+        "shortcode": "DhDFWFnHVNg",
+        "schedule_compliance": "ON_TIME",
+        "evidence_source": "Owner confirmed content ID, permalink, date and minute; no independent platform/media/music verification."
+      },
       "delivery": {
         "drive_file_id": "1wUMIeca9eoXmsSyLQE6MfG0hurTfMXeg",
         "url": "https://drive.google.com/file/d/1wUMIeca9eoXmsSyLQE6MfG0hurTfMXeg/view?usp=drivesdk",
