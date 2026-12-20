@@ -105,8 +105,20 @@
       "theme": "SAGE",
       "copy_fingerprint": "ca77291d04348e7f71670565690800cf529ad80e2139dc2080c31d5c6fb8f94c",
       "planned_manual_at": "2026-12-18T19:30:00+08:00",
-      "manual_state": "AWAITING_MANUAL_PUBLICATION",
-      "actual_publication": null,
+      "manual_state": "PUBLISHED",
+      "actual_publication": {
+        "platform": "Instagram",
+        "account": "@satudosisobathati",
+        "method": "MANUAL_OWNER_REPORTED",
+        "status": "PUBLISHED",
+        "actual_publication_time": "2026-12-18T19:30:00+08:00",
+        "time_precision": "SCHEDULE_SLOT",
+        "permalink": "https://www.instagram.com/p/DhFpqdrnSwj/",
+        "owner_supplied_url": "https://www.instagram.com/p/DhFpqdrnSwj/?lqvp=MTExdTJnbWF0ZzkzZQ==",
+        "shortcode": "DhFpqdrnSwj",
+        "schedule_compliance": "ON_TIME",
+        "evidence_source": "Owner reported 'on time' for the approved editorial slot; recorded against planned 2026-12-18 19:30 WITA. Actual minute not independently restated; no independent platform/media/caption/music verification."
+      },
       "delivery": {
         "drive_file_id": "1wz_Kkb4y6YVzuTvsGEHp8sPSEKoefJlq",
         "url": "https://drive.google.com/file/d/1wz_Kkb4y6YVzuTvsGEHp8sPSEKoefJlq/view?usp=drivesdk",
