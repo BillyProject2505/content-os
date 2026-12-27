@@ -221,8 +221,20 @@
       "theme": "SAGE",
       "copy_fingerprint": "46adcd3750b9b248e0605725637933fd7694826b5851d493dec7d6084a290486",
       "planned_manual_at": "2026-12-25T19:30:00+08:00",
-      "manual_state": "AWAITING_MANUAL_PUBLICATION",
-      "actual_publication": null,
+      "manual_state": "PUBLISHED",
+      "actual_publication": {
+        "platform": "Instagram",
+        "account": "@satudosisobathati",
+        "method": "MANUAL_OWNER_REPORTED",
+        "status": "PUBLISHED",
+        "actual_publication_time": "2026-12-25T19:30:00+08:00",
+        "time_precision": "SCHEDULE_SLOT",
+        "permalink": "https://www.instagram.com/p/DhXrKp0D9Wo/",
+        "owner_supplied_url": "https://www.instagram.com/p/DhXrKp0D9Wo/?cnvx=MXJtYzRpMG55bTNnMA==",
+        "shortcode": "DhXrKp0D9Wo",
+        "schedule_compliance": "ON_TIME",
+        "evidence_source": "Owner supplied the Instagram permalink and reported 'on time sesuai jadwal' for the approved 2026-12-25 19:30 WITA slot. Actual minute not separately restated; time precision is SCHEDULE_SLOT. Owner-reported evidence only; no independent Instagram, actual media, caption or music verification."
+      },
       "delivery": {
         "drive_file_id": "1v27v7fBg1nuhjv50jtGYnp3qfWaBQmqD",
         "url": "https://drive.google.com/file/d/1v27v7fBg1nuhjv50jtGYnp3qfWaBQmqD/view?usp=drivesdk",
