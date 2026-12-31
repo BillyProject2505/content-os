@@ -104,18 +104,35 @@ def main():
         expected = authority["content_visual_plans"][content["content_id"]]["seasonal"]
         require(seasonal == expected and seasonal["campaign"] == campaign["campaign"], "Seasonal content binding mismatch")
         christmas = campaign["campaign"] == "CHRISTMAS2026"
+        review_only = seasonal.get("review_only") is True
         activation = campaign["activation"]
         if christmas:
             require(campaign["schema"] == "sdoh-christmas2026-seasonal-background-v1", "Christmas schema mismatch")
             require(activation["mode"] == "EXPLICIT_CONTENT_BINDING_REQUIRED" and activation["runtime_integration_enabled"] is True and activation["content_ids_allocated"] is True and activation["editorial_approved"] is True and activation["publication_authorized"] is False and activation["scheduling_authorized"] is False, "Christmas review-only activation drift")
-            bindings = [b for b in activation["content_bindings"] if b["content_id"] == content["content_id"]]
-            require(len(bindings) == 1 and bindings[0]["theme"] == content["theme"] and bindings[0]["publication_date"] == seasonal["publication_date"], "Christmas explicit binding mismatch")
+            if review_only:
+                require(content["content_id"] == "SDOH-SAGE-CAR-0030" and content["theme"] == "SAGE", "Review-only exception content mismatch")
+                bindings = [b for b in activation.get("review_only_bindings", []) if b["authorization_id"] == seasonal.get("authorization_id")]
+                require(len(bindings) == 1 and bindings[0]["content_id"] == content["content_id"] and
+                    bindings[0]["theme"] == content["theme"] and bindings[0]["review_date"] == seasonal.get("review_date") and
+                    bindings[0]["copy_fingerprint"] == seasonal.get("copy_fingerprint") and
+                    bindings[0]["owner_decision"] == "APPROVED_FOR_REVIEW_RENDER_ONLY" and
+                    bindings[0]["publication_authorized"] is False and bindings[0]["scheduling_authorized"] is False and
+                    activation["publication_authorized"] is False and activation["scheduling_authorized"] is False,
+                    "Christmas review-only binding mismatch")
+                require(seasonal.get("publication_date") is None, "Review-only authorization cannot contain a publication date")
+            else:
+                bindings = [b for b in activation["content_bindings"] if b["content_id"] == content["content_id"]]
+                require(len(bindings) == 1 and bindings[0]["theme"] == content["theme"] and bindings[0]["publication_date"] == seasonal["publication_date"], "Christmas explicit binding mismatch")
         else:
-            require(campaign["campaign"] == "WAD2026" and campaign["schema"] == "sdoh-wad2026-seasonal-background-v1", "Unsupported seasonal campaign")
+            require(not review_only and campaign["campaign"] == "WAD2026" and campaign["schema"] == "sdoh-wad2026-seasonal-background-v1", "Unsupported seasonal campaign")
             require(activation == {"mode": "EXPLICIT_CONTENT_BINDING", "publication_authorized": False}, "WAD activation drift")
         from datetime import date
-        target = date.fromisoformat(seasonal["publication_date"])
-        require(date.fromisoformat(campaign["period"]["start"]) <= target <= date.fromisoformat(campaign["period"]["end"]), "Seasonal date outside window")
+        if review_only:
+            target = date.fromisoformat(seasonal["review_date"])
+            require(target == date.fromisoformat("2027-01-01"), "Review-only date mismatch")
+        else:
+            target = date.fromisoformat(seasonal["publication_date"])
+            require(date.fromisoformat(campaign["period"]["start"]) <= target <= date.fromisoformat(campaign["period"]["end"]), "Seasonal date outside window")
         require(campaign["period"]["timezone"] == "Asia/Makassar", "Seasonal timezone mismatch")
         rec = campaign["themes"][content["theme"]]
         bg_path = Path(a.seasonal_background)
