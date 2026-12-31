@@ -19,6 +19,8 @@ test("SDOH-SAGE-CAR-0030 has a single Christmas review-only authorization",()=>{
   assert.equal(matches[0].content_id,copy.content_id);
   assert.equal(matches[0].theme,"SAGE");
   assert.equal(matches[0].copy_fingerprint,copy.copy_fingerprint);
+  assert.equal(matches[0].owner_authorization_evidence.date,"2027-01-01");
+  assert.equal(matches[0].owner_authorization_evidence.recorded_response,"ya");
   assert.equal(matches[0].publication_authorized,false);
   assert.equal(matches[0].scheduling_authorized,false);
   assert.equal(config.activation.publication_authorized,false);
