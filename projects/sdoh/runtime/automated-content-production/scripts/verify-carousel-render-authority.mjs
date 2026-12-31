@@ -82,6 +82,8 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
       assert(matches.length===1 && matches[0].content_id===contentId && matches[0].theme==="SAGE" &&
         matches[0].review_date===seasonal.review_date && matches[0].copy_fingerprint===seasonal.copy_fingerprint &&
         matches[0].owner_decision==="APPROVED_FOR_REVIEW_RENDER_ONLY" &&
+        matches[0].owner_authorization_evidence?.date==="2027-01-01" &&
+        matches[0].owner_authorization_evidence?.recorded_response==="ya" &&
         matches[0].publication_authorized===false && matches[0].scheduling_authorized===false &&
         christmasConfig.activation.publication_authorized===false &&
         christmasConfig.activation.scheduling_authorized===false,contentId+" review-only authorization drift");
