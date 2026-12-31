@@ -1,0 +1,147 @@
+{
+  "content_id": "SDOH-SAGE-CAR-0030",
+  "status": "COPY_APPROVED",
+  "theme": "SAGE",
+  "slides": [
+    {
+      "slide": 1,
+      "copy": "natal tahun ini mungkin terasa berbeda"
+    },
+    {
+      "slide": 2,
+      "copy": "ada rindu yang datang tanpa aba-aba"
+    },
+    {
+      "slide": 3,
+      "copy": "ada hal yang belum selesai di dalam hati"
+    },
+    {
+      "slide": 4,
+      "copy": "kamu boleh menjalani hari ini tanpa berpura-pura"
+    },
+    {
+      "slide": 5,
+      "copy": "harapan kecil pun boleh tumbuh pelan-pelan"
+    }
+  ],
+  "caption_body_paragraphs": [
+    "natal sering membawa banyak kenangan, termasuk hal-hal yang tidak selalu mudah diceritakan.",
+    "mungkin ada seseorang yang kamu rindukan, perubahan yang masih terasa asing, atau cerita yang belum menemukan akhirnya. tidak semua yang kamu rasakan harus selesai atau punya penjelasan hari ini.",
+    "kalau natal kali ini terasa pelan, biarkan saja. kamu tetap boleh menemukan sedikit hangat dalam hal sederhana, tanpa harus memaksa diri merasa bahagia. harapan kadang tumbuh diam-diam, satu hari demi satu hari."
+  ],
+  "guardrails": {
+    "semantic": {
+      "required_slide_anchor_groups": [
+        [
+          "natal tahun ini",
+          "terasa berbeda"
+        ],
+        [
+          "rindu",
+          "aba-aba"
+        ],
+        [
+          "hal yang belum selesai",
+          "di dalam hati"
+        ],
+        [
+          "tanpa berpura-pura"
+        ],
+        [
+          "harapan kecil",
+          "tumbuh pelan-pelan"
+        ]
+      ],
+      "minimum_required_slide_anchor_groups": 5,
+      "forbidden_slide_phrases": [
+        "kamu wajib bahagia",
+        "kamu harus memaafkan",
+        "semua orang harus pulang",
+        "pasti sembuh",
+        "tidak perlu bantuan profesional"
+      ]
+    },
+    "editorial": {
+      "min_words_per_slide": [
+        6,
+        7,
+        8,
+        8,
+        7
+      ],
+      "max_words_per_slide": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "min_total_slide_words": 36,
+      "min_unique_slide_content_words": 22,
+      "max_pairwise_content_similarity": 0.78,
+      "slide_progression": [
+        {
+          "slide": 1,
+          "required_anchor_groups": [
+            [
+              "natal tahun ini",
+              "terasa berbeda"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 2,
+          "required_anchor_groups": [
+            [
+              "rindu",
+              "aba-aba"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 3,
+          "required_anchor_groups": [
+            [
+              "hal yang belum selesai",
+              "di dalam hati"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 4,
+          "required_anchor_groups": [
+            [
+              "tanpa berpura-pura"
+            ]
+          ],
+          "minimum_groups": 1
+        },
+        {
+          "slide": 5,
+          "required_anchor_groups": [
+            [
+              "harapan kecil",
+              "tumbuh pelan-pelan"
+            ]
+          ],
+          "minimum_groups": 1
+        }
+      ],
+      "caption_min_body_words": 50,
+      "caption_max_body_words": 80,
+      "caption_min_body_paragraphs": 3,
+      "caption_required_signature": "satu dosis obat hati",
+      "caption_required_hashtags": [
+        "#satudosisobathati",
+        "#obathati",
+        "#manado",
+        "#mentalhealthmanado",
+        "#pelanpelanaja"
+      ]
+    }
+  },
+  "copy_fingerprint": "f44e4b68e3fb62be3fee6d21ddaf91f78ec22eace61fdcc8f2dbc8997e797742"
+}
