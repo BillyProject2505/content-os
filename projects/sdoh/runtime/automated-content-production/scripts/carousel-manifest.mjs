@@ -71,7 +71,7 @@ function wrapBalancedThreeLines(copy) {
   return best.lines.join("\n");
 }
 
-function assertVisualPlan(plan, label) {
+function assertVisualPlan(plan, label, contentId = null, theme = null) {
   if (!plan || typeof plan !== "object") {
     throw new Error(`${label} visual plan missing`);
   }
@@ -150,7 +150,7 @@ function wrapBurgundyCopy(copy) {
 }
 
 export function assertCanonicalSageVisualPlan(authority) {
-  const plan = assertVisualPlan(authority.sage_default_visual_plan, "Canonical Sage");
+  const plan = assertVisualPlan(authority.sage_default_visual_plan, "Canonical Sage", null, "SAGE");
   if (JSON.stringify(plan.pose_route) !== JSON.stringify(["P02", "P03", "P05", "P06", "P07"])) {
     throw new Error("Canonical Sage visual plan mismatch");
   }
@@ -160,7 +160,7 @@ export function assertCanonicalSageVisualPlan(authority) {
 export function resolveVisualPlan({ contentId, theme, authority, preferInstancePlan = true }) {
   const instancePlan = preferInstancePlan ? authority.content_visual_plans?.[contentId] : null;
   if (instancePlan) {
-    return assertVisualPlan(instancePlan, `${theme} ${contentId}`);
+    return assertVisualPlan(instancePlan, `${theme} ${contentId}`, contentId, theme);
   }
   if (theme === "SAGE") {
     return assertCanonicalSageVisualPlan(authority);
