@@ -8,7 +8,7 @@
   "owner_approval_evidence": {
     "description": "Owner explicitly replied `COPY_APPROVED` in the SDOH conversation after reviewing the five-slide copy and three caption body paragraphs."
   },
-  "copy_fingerprint": "f44e4b68e3fb62be3fee6d21ddaf91f78ec22eace61fdcc8f2dbc8997e797742",
+  "copy_fingerprint": "363e4be4e0737ebe53bacf715c7090ac16c9516312e00d3dac1dec2bf9586a87",
   "approved_scope": [
     "exact_five_slide_text",
     "exact_three_caption_body_paragraphs",
