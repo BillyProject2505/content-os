@@ -92,11 +92,23 @@ function assertVisualPlan(plan, label) {
     plan.expression_route.some(id => id !== null && (typeof id !== "string" || !/^E0[1-8]$/.test(id)))
   )) throw new Error(label + " invalid expression route");
   if (plan.seasonal !== undefined) {
-    const date=plan.seasonal?.publication_date;
-    const valid = plan.seasonal?.campaign === "CHRISTMAS2026"
-      ? /^2026-12-(1[5-9]|2[0-8])$/.test(date)
-      : plan.seasonal?.campaign === "WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(date);
-    if (typeof date !== "string" || !valid) throw new Error(label + " invalid WAD2026 binding or Christmas binding");
+    const seasonal = plan.seasonal;
+    if (seasonal.review_only === true) {
+      const valid = contentId === "SDOH-SAGE-CAR-0030" &&
+        theme === "SAGE" &&
+        seasonal.campaign === "CHRISTMAS2026" &&
+        seasonal.authorization_id === "SDOH-CHRISTMAS-REVIEW-2027-001" &&
+        seasonal.review_date === "2027-01-01" &&
+        seasonal.copy_fingerprint === "363e4be4e0737ebe53bacf715c7090ac16c9516312e00d3dac1dec2bf9586a87" &&
+        seasonal.publication_date === undefined;
+      if (!valid) throw new Error(label + " invalid Christmas review-only authorization");
+    } else {
+      const date=seasonal.publication_date;
+      const valid = seasonal.campaign === "CHRISTMAS2026"
+        ? /^2026-12-(1[5-9]|2[0-8])$/.test(date)
+        : seasonal.campaign === "WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(date);
+      if (typeof date !== "string" || !valid) throw new Error(label + " invalid WAD2026 binding or Christmas binding");
+    }
   }
   if (plan.wad_line_wrap_overrides !== undefined) {
     const entries=Object.entries(plan.wad_line_wrap_overrides ?? {});
