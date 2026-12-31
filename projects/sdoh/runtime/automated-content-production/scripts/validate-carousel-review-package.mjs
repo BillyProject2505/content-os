@@ -61,14 +61,35 @@ assert(JSON.stringify(manifest.seasonal ?? null)===JSON.stringify(expectedSeason
 if (expectedSeasonal) {
   const christmas=expectedSeasonal.campaign==="CHRISTMAS2026";
   const config=JSON.parse(fs.readFileSync(new URL(christmas?"../../seasonal-color/2026-12-christmas.json":"../../seasonal-color/2026-12-world-aids-day.json",import.meta.url),"utf8"));
-  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && config.campaign===expectedSeasonal.campaign &&
-    (christmas?/^2026-12-(1[5-9]|2[0-8])$/:/^2026-12-(0[1-9]|1[0-4])$/).test(expectedSeasonal.publication_date),"Invalid seasonal authority");
+  assert(config.status==="OWNER_APPROVED_CANONICAL_SEASONAL" && config.campaign===expectedSeasonal.campaign,"Invalid seasonal authority");
+  const reviewOnly=expectedSeasonal.review_only===true;
+  if(reviewOnly) {
+    const bindings=config.activation.review_only_bindings ?? [];
+    const matches=bindings.filter(b=>b.authorization_id===expectedSeasonal.authorization_id);
+    assert(christmas && manifest.content_id==="SDOH-SAGE-CAR-0030" && manifest.theme==="SAGE" &&
+      expectedSeasonal.authorization_id==="SDOH-CHRISTMAS-REVIEW-2027-001" &&
+      expectedSeasonal.review_date==="2027-01-01" &&
+      expectedSeasonal.copy_fingerprint===expectedCopyFingerprint &&
+      expectedSeasonal.publication_date===undefined &&
+      matches.length===1 && matches[0].content_id===manifest.content_id && matches[0].theme==="SAGE" &&
+      matches[0].review_date===expectedSeasonal.review_date && matches[0].copy_fingerprint===expectedCopyFingerprint &&
+      matches[0].owner_decision==="APPROVED_FOR_REVIEW_RENDER_ONLY" &&
+      matches[0].publication_authorized===false && matches[0].scheduling_authorized===false &&
+      config.activation.publication_authorized===false && config.activation.scheduling_authorized===false,
+      "Invalid Christmas review-only authorization");
+  } else {
+    assert((christmas?/^2026-12-(1[5-9]|2[0-8])$/:/^2026-12-(0[1-9]|1[0-4])$/).test(expectedSeasonal.publication_date),"Invalid seasonal publication binding");
+  }
   const bg=config.themes[manifest.theme];
   const evidence=report.seasonal;
-  assert(evidence?.campaign===expectedSeasonal.campaign && evidence?.publication_date===expectedSeasonal.publication_date &&
+  const dateEvidence=reviewOnly
+    ? evidence?.review_date===expectedSeasonal.review_date
+    : evidence?.publication_date===expectedSeasonal.publication_date;
+  assert(evidence?.campaign===expectedSeasonal.campaign && dateEvidence &&
     evidence?.background_sha256===bg.sha256 && evidence?.background_drive_file_id===bg.drive_file_id &&
-    evidence?.foreground===bg.foreground && evidence?.signature===config.signature.text,"Seasonal provenance mismatch");
-} else assert(report.seasonal===undefined,"Unexpected WAD seasonal evidence");
+    evidence?.foreground===bg.foreground && evidence?.signature===config.signature.text &&
+    (reviewOnly ? evidence?.review_only===true : evidence?.review_only!==true),"Seasonal provenance mismatch");
+} else assert(report.seasonal===undefined,"Unexpected seasonal evidence");
 assert(report.asset_hashes.font === authority.font.sha256, "Font hash mismatch");
 
 for (const [index, output] of report.outputs.entries()) {
