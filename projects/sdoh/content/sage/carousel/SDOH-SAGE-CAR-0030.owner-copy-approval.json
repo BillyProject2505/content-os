@@ -1,0 +1,25 @@
+{
+  "schema": "sdoh-owner-copy-approval-v1",
+  "content_id": "SDOH-SAGE-CAR-0030",
+  "theme": "SAGE",
+  "campaign": "Christmas Sage — A Season of Gentle Hope",
+  "owner_decision": "APPROVED",
+  "owner_approval_date": "2027-01-01",
+  "owner_approval_evidence": {
+    "description": "Owner explicitly replied `COPY_APPROVED` in the SDOH conversation after reviewing the five-slide copy and three caption body paragraphs."
+  },
+  "copy_fingerprint": "363e4be4e0737ebe53bacf715c7090ac16c9516312e00d3dac1dec2bf9586a87",
+  "approved_scope": [
+    "exact_five_slide_text",
+    "exact_three_caption_body_paragraphs",
+    "project_level_caption_signature_and_hashtags"
+  ],
+  "lifecycle": {
+    "copy_status": "COPY_APPROVED",
+    "visual_render_qa": "NOT_RUN",
+    "owner_content_visual_approval": "NOT_GRANTED",
+    "production_activation": false,
+    "scheduled": false,
+    "published": false
+  }
+}
