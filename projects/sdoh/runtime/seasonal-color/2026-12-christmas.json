@@ -84,7 +84,13 @@
         "owner_decision": "APPROVED_FOR_REVIEW_RENDER_ONLY",
         "scope": "DETERMINISTIC_RENDER_AND_TECHNICAL_QA_FOR_OWNER_VISUAL_REVIEW",
         "publication_authorized": false,
-        "scheduling_authorized": false
+        "scheduling_authorized": false,
+        "owner_authorization_evidence": {
+          "date": "2027-01-01",
+          "source": "Explicit owner confirmation in the SDOH project conversation",
+          "recorded_response": "ya",
+          "scope": "Create a one-off Christmas Sage review-render authorization for SDOH-SAGE-CAR-0030 without changing approved copy; no visual approval, scheduling or publication."
+        }
       }
     ],
     "review_only_authorization_boundary": {
