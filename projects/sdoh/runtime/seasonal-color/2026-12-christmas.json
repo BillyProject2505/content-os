@@ -73,7 +73,32 @@
     "content_ids_allocated": true,
     "editorial_approved": true,
     "publication_authorized": false,
-    "scheduling_authorized": false
+    "scheduling_authorized": false,
+    "review_only_bindings": [
+      {
+        "authorization_id": "SDOH-CHRISTMAS-REVIEW-2027-001",
+        "content_id": "SDOH-SAGE-CAR-0030",
+        "theme": "SAGE",
+        "review_date": "2027-01-01",
+        "copy_fingerprint": "363e4be4e0737ebe53bacf715c7090ac16c9516312e00d3dac1dec2bf9586a87",
+        "owner_decision": "APPROVED_FOR_REVIEW_RENDER_ONLY",
+        "scope": "DETERMINISTIC_RENDER_AND_TECHNICAL_QA_FOR_OWNER_VISUAL_REVIEW",
+        "publication_authorized": false,
+        "scheduling_authorized": false,
+        "owner_authorization_evidence": {
+          "date": "2027-01-01",
+          "source": "Explicit owner confirmation in the SDOH project conversation",
+          "recorded_response": "ya",
+          "scope": "Create a one-off Christmas Sage review-render authorization for SDOH-SAGE-CAR-0030 without changing approved copy; no visual approval, scheduling or publication."
+        }
+      }
+    ],
+    "review_only_authorization_boundary": {
+      "note": "This one-off review exception does not extend the Christmas 2026 editorial period or alter the eight publication-eligible content bindings.",
+      "publication_authorized": false,
+      "scheduling_authorized": false,
+      "auto_publication": false
+    }
   },
   "signature": {
     "text": "A Season of Gentle Hope",

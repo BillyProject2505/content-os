@@ -10,6 +10,10 @@ const registry=fs.readFileSync(
   "projects/sdoh/DIUA-DIC-000011_SDOH-Asset-Registry.md",
   "utf8"
 );
+const christmasConfig=JSON.parse(fs.readFileSync(
+  "projects/sdoh/runtime/seasonal-color/2026-12-christmas.json",
+  "utf8"
+));
 
 function assert(ok,message){ if(!ok) throw new Error(message); }
 
@@ -67,8 +71,26 @@ for (const [contentId, plan] of Object.entries(authority.content_visual_plans ??
   }
   if(plan.seasonal !== undefined) {
     const seasonal=plan.seasonal;
-    const valid=seasonal.campaign==="CHRISTMAS2026" ? /^2026-12-(1[5-9]|2[0-8])$/.test(seasonal.publication_date) : seasonal.campaign==="WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(seasonal.publication_date);
-    assert(typeof seasonal.publication_date==="string" && valid,contentId+" invalid seasonal binding");
+    if(seasonal.review_only===true) {
+      assert(contentId==="SDOH-SAGE-CAR-0030" && seasonal.campaign==="CHRISTMAS2026" &&
+        seasonal.authorization_id==="SDOH-CHRISTMAS-REVIEW-2027-001" &&
+        seasonal.review_date==="2027-01-01" &&
+        seasonal.copy_fingerprint==="363e4be4e0737ebe53bacf715c7090ac16c9516312e00d3dac1dec2bf9586a87" &&
+        seasonal.publication_date===undefined,contentId+" invalid review-only seasonal binding");
+      const bindings=christmasConfig.activation.review_only_bindings ?? [];
+      const matches=bindings.filter(b=>b.authorization_id===seasonal.authorization_id);
+      assert(matches.length===1 && matches[0].content_id===contentId && matches[0].theme==="SAGE" &&
+        matches[0].review_date===seasonal.review_date && matches[0].copy_fingerprint===seasonal.copy_fingerprint &&
+        matches[0].owner_decision==="APPROVED_FOR_REVIEW_RENDER_ONLY" &&
+        matches[0].owner_authorization_evidence?.date==="2027-01-01" &&
+        matches[0].owner_authorization_evidence?.recorded_response==="ya" &&
+        matches[0].publication_authorized===false && matches[0].scheduling_authorized===false &&
+        christmasConfig.activation.publication_authorized===false &&
+        christmasConfig.activation.scheduling_authorized===false,contentId+" review-only authorization drift");
+    } else {
+      const valid=seasonal.campaign==="CHRISTMAS2026" ? /^2026-12-(1[5-9]|2[0-8])$/.test(seasonal.publication_date) : seasonal.campaign==="WAD2026" && /^2026-12-(0[1-9]|1[0-4])$/.test(seasonal.publication_date);
+      assert(typeof seasonal.publication_date==="string" && valid,contentId+" invalid seasonal binding");
+    }
   }
   if (plan.wad_line_wrap_overrides !== undefined) {
     assert(plan.seasonal?.campaign==="WAD2026",contentId+" WAD override outside campaign");
