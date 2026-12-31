@@ -74,6 +74,8 @@ if (expectedSeasonal) {
       matches.length===1 && matches[0].content_id===manifest.content_id && matches[0].theme==="SAGE" &&
       matches[0].review_date===expectedSeasonal.review_date && matches[0].copy_fingerprint===expectedCopyFingerprint &&
       matches[0].owner_decision==="APPROVED_FOR_REVIEW_RENDER_ONLY" &&
+      matches[0].owner_authorization_evidence?.date==="2027-01-01" &&
+      matches[0].owner_authorization_evidence?.recorded_response==="ya" &&
       matches[0].publication_authorized===false && matches[0].scheduling_authorized===false &&
       config.activation.publication_authorized===false && config.activation.scheduling_authorized===false,
       "Invalid Christmas review-only authorization");
